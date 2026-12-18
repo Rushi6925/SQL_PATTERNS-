@@ -1,0 +1,61 @@
+employee_id,employee_name,department,job_title,manager_id,hire_date
+1,Employee 001,Executive,CEO,,2025-03-04
+2,Employee 002,Sales,Director,1,2019-04-02
+3,Employee 003,Operations,Director,1,2018-04-13
+4,Employee 004,Technology,Director,1,2021-01-31
+5,Employee 005,Marketing,Director,1,2020-09-30
+6,Employee 006,Finance,Director,1,2020-07-03
+7,Employee 007,Customer Support,Analyst,3,2025-08-03
+8,Employee 008,Sales,Coordinator,6,2022-09-25
+9,Employee 009,Sales,Analyst,2,2020-06-14
+10,Employee 010,Finance,Coordinator,3,2018-04-19
+11,Employee 011,Operations,Coordinator,6,2022-09-15
+12,Employee 012,Marketing,Coordinator,3,2021-02-13
+13,Employee 013,Operations,Specialist,2,2021-10-25
+14,Employee 014,Operations,Associate,4,2021-10-10
+15,Employee 015,Sales,Specialist,2,2019-02-01
+16,Employee 016,Technology,Coordinator,4,2020-12-19
+17,Employee 017,Customer Support,Specialist,2,2024-01-06
+18,Employee 018,Marketing,Analyst,2,2024-03-11
+19,Employee 019,Customer Support,Coordinator,4,2022-01-21
+20,Employee 020,Operations,Analyst,6,2018-07-07
+21,Employee 021,Technology,Analyst,3,2020-08-11
+22,Employee 022,Marketing,Manager,2,2023-02-01
+23,Employee 023,Operations,Manager,4,2021-12-26
+24,Employee 024,Customer Support,Manager,3,2025-08-31
+25,Employee 025,Finance,Associate,2,2023-12-28
+26,Employee 026,Operations,Specialist,3,2022-04-04
+27,Employee 027,Customer Support,Coordinator,4,2020-06-18
+28,Employee 028,Sales,Associate,4,2018-05-12
+29,Employee 029,Marketing,Manager,4,2018-09-29
+30,Employee 030,Finance,Manager,3,2020-05-20
+31,Employee 031,Marketing,Specialist,5,2019-08-09
+32,Employee 032,Operations,Associate,4,2024-04-18
+33,Employee 033,Technology,Coordinator,6,2022-10-21
+34,Employee 034,Marketing,Manager,6,2020-06-17
+35,Employee 035,Finance,Specialist,3,2019-01-08
+36,Employee 036,Sales,Associate,2,2025-01-14
+37,Employee 037,Customer Support,Specialist,3,2024-09-08
+38,Employee 038,Marketing,Specialist,2,2024-09-06
+39,Employee 039,Finance,Manager,5,2024-03-16
+40,Employee 040,Customer Support,Analyst,2,2025-08-24
+41,Employee 041,Technology,Manager,6,2019-04-02
+42,Employee 042,Marketing,Associate,4,2023-02-02
+43,Employee 043,Customer Support,Manager,2,2023-08-13
+44,Employee 044,Finance,Analyst,3,2025-01-05
+45,Employee 045,Customer Support,Coordinator,4,2024-10-30
+46,Employee 046,Operations,Manager,3,2019-10-24
+47,Employee 047,Finance,Analyst,6,2024-09-19
+48,Employee 048,Marketing,Analyst,4,2019-04-04
+49,Employee 049,Technology,Associate,4,2018-08-26
+50,Employee 050,Finance,Analyst,3,2018-12-17
+51,Employee 051,Sales,Coordinator,5,2019-05-31
+52,Employee 052,Customer Support,Specialist,3,2024-03-01
+53,Employee 053,Technology,Coordinator,3,2024-10-20
+54,Employee 054,Operations,Coordinator,5,2020-04-03
+55,Employee 055,Marketing,Manager,4,2022-11-30
+56,Employee 056,Marketing,Analyst,6,2020-10-12
+57,Employee 057,Sales,Manager,3,2018-03-28
+58,Employee 058,Finance,Associate,6,2024-08-07
+59,Employee 059,Sales,Analyst,3,2025-01-28
+60,Employee 060,Operations,Analyst,2,2018-05-09
