@@ -1,0 +1,2201 @@
+order_id,customer_id,order_timestamp,order_date,order_status,payment_method,sales_channel,shipping_city,discount_amount
+1,128,2026-02-07 17:38:00,2026-02-07,Shipped,Debit Card,Marketplace,Mumbai,423.95
+2,338,2024-09-09 11:33:00,2024-09-09,Delivered,Credit Card,Marketplace,Chennai,147.77
+3,28,2024-05-05 15:24:00,2024-05-05,Delivered,Net Banking,Marketplace,Kolkata,35.51
+4,456,2023-01-25 13:59:00,2023-01-25,Delivered,Net Banking,Marketplace,Chennai,182.71
+5,350,2023-12-20 20:30:00,2023-12-20,Processing,UPI,Website,Kolkata,33.77
+6,135,2024-03-17 08:59:00,2024-03-17,Delivered,Net Banking,Marketplace,Hyderabad,314.29
+7,257,2025-04-30 14:44:00,2025-04-30,Delivered,Wallet,Marketplace,Jaipur,308.02
+8,143,2023-06-21 12:05:00,2023-06-21,Delivered,Credit Card,Website,Jaipur,163.38
+9,301,2026-07-23 20:53:00,2026-07-23,Delivered,Wallet,Website,Hyderabad,349.34
+10,374,2024-05-03 08:15:00,2024-05-03,Delivered,Net Banking,Website,Ahmedabad,306.15
+11,29,2024-09-25 18:47:00,2024-09-25,Delivered,Credit Card,Website,Mumbai,353.95
+12,360,2023-01-24 10:31:00,2023-01-24,Processing,Cash on Delivery,Marketplace,Hyderabad,83.48
+13,65,2024-07-04 19:56:00,2024-07-04,Delivered,UPI,Mobile App,Chennai,135.99
+14,33,2024-06-22 19:36:00,2024-06-22,Delivered,Net Banking,Mobile App,Jaipur,180.06
+15,256,2026-03-06 10:23:00,2026-03-06,Delivered,UPI,Marketplace,Pune,114.2
+16,261,2023-01-06 08:54:00,2023-01-06,Cancelled,Credit Card,Website,Ahmedabad,181.99
+17,472,2023-11-04 10:59:00,2023-11-04,Processing,UPI,Marketplace,Chennai,112.26
+18,128,2025-05-02 22:46:00,2025-05-02,Delivered,UPI,Marketplace,Delhi,59.7
+19,345,2023-04-18 10:14:00,2023-04-18,Cancelled,UPI,Mobile App,Pune,438.5
+20,444,2024-08-01 20:54:00,2024-08-01,Delivered,UPI,Marketplace,Ahmedabad,3.98
+21,103,2024-08-20 17:50:00,2024-08-20,Delivered,Cash on Delivery,Website,Ahmedabad,184.14
+22,498,2025-10-07 20:49:00,2025-10-07,Delivered,Cash on Delivery,Website,Nashik,3.19
+23,210,2023-02-18 11:34:00,2023-02-18,Delivered,Wallet,Website,Delhi,0.73
+24,337,2025-02-09 21:47:00,2025-02-09,Shipped,UPI,Website,Jaipur,491.56
+25,215,2025-10-04 08:09:00,2025-10-04,Shipped,UPI,Website,Bengaluru,448.64
+26,267,2025-04-25 19:57:00,2025-04-25,Delivered,Wallet,Website,Kolkata,47.79
+27,69,2026-07-29 21:25:00,2026-07-29,Delivered,Cash on Delivery,Website,Chennai,331.22
+28,67,2024-04-29 12:16:00,2024-04-29,Cancelled,Net Banking,Marketplace,Delhi,159.03
+29,140,2024-04-23 09:12:00,2024-04-23,Delivered,Cash on Delivery,Website,Nashik,52.83
+30,231,2025-08-12 13:26:00,2025-08-12,Delivered,Debit Card,Website,Ahmedabad,154.15
+31,136,2023-09-03 09:10:00,2023-09-03,Cancelled,Debit Card,Marketplace,Kolkata,20.16
+32,428,2024-11-02 10:05:00,2024-11-02,Shipped,Debit Card,Mobile App,Jaipur,24.48
+33,154,2024-06-16 21:11:00,2024-06-16,Delivered,Net Banking,Mobile App,Jaipur,374.04
+34,128,2023-07-13 15:06:00,2023-07-13,Cancelled,Credit Card,Website,Mumbai,30.83
+35,400,2024-03-31 10:12:00,2024-03-31,Cancelled,Debit Card,Marketplace,Pune,291.16
+36,133,2023-06-03 08:04:00,2023-06-03,Delivered,Wallet,Mobile App,Nashik,45.99
+37,434,2024-11-10 09:02:00,2024-11-10,Processing,UPI,Website,Kolkata,216.58
+38,371,2025-03-19 15:01:00,2025-03-19,Delivered,Net Banking,Website,Delhi,107.36
+39,96,2024-07-17 12:28:00,2024-07-17,Returned,UPI,Marketplace,Kolkata,308.49
+40,332,2024-08-27 15:26:00,2024-08-27,Returned,Net Banking,Website,Pune,139.89
+41,71,2025-05-08 11:41:00,2025-05-08,Returned,Cash on Delivery,Website,Jaipur,397.42
+42,196,2025-01-05 15:34:00,2025-01-05,Shipped,Debit Card,Marketplace,Jaipur,160.8
+43,139,2024-01-04 08:20:00,2024-01-04,Delivered,UPI,Mobile App,Mumbai,404.33
+44,242,2025-12-20 13:49:00,2025-12-20,Delivered,Credit Card,Website,Pune,123.93
+45,124,2024-06-29 16:52:00,2024-06-29,Cancelled,Wallet,Website,Bengaluru,287.85
+46,409,2025-03-06 13:59:00,2025-03-06,Cancelled,Credit Card,Website,Bengaluru,296.26
+47,413,2026-11-29 13:58:00,2026-11-29,Delivered,Wallet,Marketplace,Delhi,473.78
+48,289,2023-10-19 17:12:00,2023-10-19,Cancelled,Net Banking,Marketplace,Hyderabad,87.78
+49,20,2023-07-04 08:14:00,2023-07-04,Delivered,UPI,Marketplace,Ahmedabad,0.34
+50,470,2026-06-11 11:51:00,2026-06-11,Delivered,Wallet,Website,Delhi,29.78
+51,76,2026-04-16 19:58:00,2026-04-16,Delivered,UPI,Marketplace,Delhi,480.28
+52,192,2026-09-18 14:37:00,2026-09-18,Delivered,Debit Card,Mobile App,Nashik,487.93
+53,375,2025-06-13 20:40:00,2025-06-13,Processing,Wallet,Mobile App,Nashik,353.59
+54,288,2026-11-21 22:59:00,2026-11-21,Delivered,Debit Card,Website,Kolkata,407.23
+55,194,2024-09-20 19:44:00,2024-09-20,Delivered,Credit Card,Marketplace,Mumbai,474.39
+56,486,2026-03-19 14:54:00,2026-03-19,Processing,Cash on Delivery,Website,Nashik,301.19
+57,472,2026-06-06 11:40:00,2026-06-06,Delivered,Net Banking,Website,Delhi,372.67
+58,122,2024-12-11 13:10:00,2024-12-11,Delivered,UPI,Marketplace,Delhi,223.31
+59,136,2024-03-05 11:44:00,2024-03-05,Delivered,Debit Card,Website,Mumbai,24.07
+60,225,2025-05-09 10:56:00,2025-05-09,Delivered,Net Banking,Mobile App,Jaipur,187.67
+61,425,2025-09-08 20:55:00,2025-09-08,Delivered,Wallet,Website,Nashik,225.64
+62,410,2023-03-10 12:01:00,2023-03-10,Delivered,UPI,Website,Delhi,85.05
+63,193,2023-11-26 19:04:00,2023-11-26,Delivered,UPI,Mobile App,Kolkata,492.64
+64,458,2025-09-15 19:01:00,2025-09-15,Delivered,Wallet,Website,Kolkata,444.88
+65,81,2023-04-20 09:21:00,2023-04-20,Delivered,Credit Card,Mobile App,Jaipur,361.02
+66,374,2026-01-11 12:42:00,2026-01-11,Delivered,Credit Card,Website,Mumbai,196.45
+67,282,2025-10-02 10:03:00,2025-10-02,Delivered,Net Banking,Website,Hyderabad,411.95
+68,321,2026-05-14 15:12:00,2026-05-14,Delivered,Credit Card,Website,Hyderabad,488.53
+69,243,2023-08-25 12:50:00,2023-08-25,Delivered,Net Banking,Marketplace,Hyderabad,45.57
+70,279,2025-03-04 10:23:00,2025-03-04,Returned,Debit Card,Website,Ahmedabad,22.31
+71,226,2025-08-10 12:14:00,2025-08-10,Cancelled,Cash on Delivery,Website,Nashik,376.12
+72,342,2023-07-18 09:42:00,2023-07-18,Delivered,Cash on Delivery,Mobile App,Kolkata,113.76
+73,32,2025-03-03 21:33:00,2025-03-03,Delivered,Cash on Delivery,Marketplace,Ahmedabad,286.36
+74,121,2025-09-02 12:05:00,2025-09-02,Delivered,Wallet,Website,Jaipur,285.61
+75,265,2026-03-16 18:39:00,2026-03-16,Delivered,Net Banking,Website,Nashik,486.08
+76,414,2024-01-30 10:02:00,2024-01-30,Delivered,Wallet,Mobile App,Bengaluru,498.63
+77,322,2023-10-30 21:38:00,2023-10-30,Delivered,Wallet,Website,Pune,194.05
+78,204,2026-02-04 13:54:00,2026-02-04,Delivered,Net Banking,Website,Kolkata,293.79
+79,401,2025-05-09 09:26:00,2025-05-09,Delivered,Cash on Delivery,Marketplace,Kolkata,379.19
+80,482,2023-07-25 22:06:00,2023-07-25,Delivered,UPI,Mobile App,Jaipur,440.07
+81,450,2025-04-21 12:24:00,2025-04-21,Delivered,Cash on Delivery,Marketplace,Ahmedabad,18.73
+82,142,2025-04-05 10:39:00,2025-04-05,Delivered,Wallet,Mobile App,Mumbai,197.9
+83,451,2024-11-09 19:15:00,2024-11-09,Delivered,Net Banking,Mobile App,Delhi,10.12
+84,419,2024-09-12 12:17:00,2024-09-12,Cancelled,Wallet,Marketplace,Pune,486.25
+85,117,2023-10-03 12:47:00,2023-10-03,Delivered,Debit Card,Mobile App,Chennai,302.49
+86,46,2024-01-20 15:13:00,2024-01-20,Returned,Net Banking,Marketplace,Ahmedabad,379.75
+87,445,2025-02-04 21:03:00,2025-02-04,Delivered,Credit Card,Website,Hyderabad,354.78
+88,207,2023-10-05 20:54:00,2023-10-05,Delivered,Cash on Delivery,Website,Nashik,96.38
+89,427,2024-02-16 21:03:00,2024-02-16,Delivered,Net Banking,Website,Delhi,352.32
+90,141,2025-01-24 21:29:00,2025-01-24,Delivered,Wallet,Website,Mumbai,120.97
+91,251,2026-05-01 15:11:00,2026-05-01,Processing,Net Banking,Marketplace,Jaipur,174.88
+92,84,2024-06-13 19:53:00,2024-06-13,Shipped,Debit Card,Website,Chennai,24.83
+93,438,2026-03-17 20:13:00,2026-03-17,Cancelled,Wallet,Website,Bengaluru,134.54
+94,210,2025-11-17 08:55:00,2025-11-17,Shipped,Wallet,Website,Ahmedabad,455.76
+95,332,2023-12-21 17:51:00,2023-12-21,Delivered,Debit Card,Marketplace,Hyderabad,356.37
+96,364,2026-08-09 12:27:00,2026-08-09,Returned,Debit Card,Mobile App,Hyderabad,109.1
+97,155,2026-10-18 16:52:00,2026-10-18,Delivered,Cash on Delivery,Website,Mumbai,255.76
+98,340,2025-02-05 16:41:00,2025-02-05,Delivered,Debit Card,Mobile App,Pune,240.87
+99,173,2024-07-20 18:20:00,2024-07-20,Cancelled,Debit Card,Marketplace,Hyderabad,94.18
+100,265,2024-05-07 22:03:00,2024-05-07,Cancelled,Cash on Delivery,Mobile App,Delhi,340.38
+101,370,2023-02-22 18:31:00,2023-02-22,Processing,Debit Card,Mobile App,Chennai,194.14
+102,19,2026-04-09 19:36:00,2026-04-09,Cancelled,Debit Card,Marketplace,Bengaluru,343.16
+103,327,2025-09-01 22:42:00,2025-09-01,Delivered,Debit Card,Website,Jaipur,90.57
+104,50,2025-08-22 10:47:00,2025-08-22,Delivered,Cash on Delivery,Website,Delhi,327.22
+105,114,2024-12-28 11:47:00,2024-12-28,Cancelled,Net Banking,Mobile App,Delhi,130.28
+106,151,2025-08-07 21:07:00,2025-08-07,Delivered,Wallet,Marketplace,Kolkata,472.15
+107,37,2025-08-25 22:12:00,2025-08-25,Delivered,Wallet,Mobile App,Jaipur,149.18
+108,28,2023-11-05 10:12:00,2023-11-05,Delivered,Cash on Delivery,Mobile App,Nashik,158.19
+109,367,2024-01-05 20:05:00,2024-01-05,Delivered,Wallet,Website,Delhi,317.25
+110,3,2025-07-14 12:13:00,2025-07-14,Shipped,Credit Card,Marketplace,Nashik,244.79
+111,391,2023-06-30 10:39:00,2023-06-30,Delivered,Net Banking,Mobile App,Chennai,482.66
+112,197,2023-01-10 08:34:00,2023-01-10,Delivered,Debit Card,Website,Delhi,378.42
+113,272,2024-01-26 08:43:00,2024-01-26,Delivered,Wallet,Website,Bengaluru,346.76
+114,177,2024-10-01 10:06:00,2024-10-01,Delivered,Cash on Delivery,Mobile App,Nashik,32.64
+115,24,2024-09-02 12:29:00,2024-09-02,Shipped,Cash on Delivery,Marketplace,Delhi,216.83
+116,352,2023-10-02 13:57:00,2023-10-02,Delivered,Credit Card,Website,Chennai,9.56
+117,115,2023-09-26 11:46:00,2023-09-26,Delivered,Cash on Delivery,Website,Pune,183.3
+118,334,2023-03-18 14:56:00,2023-03-18,Delivered,Cash on Delivery,Marketplace,Mumbai,296.96
+119,25,2026-09-17 09:41:00,2026-09-17,Cancelled,UPI,Marketplace,Pune,208.39
+120,195,2023-09-11 16:16:00,2023-09-11,Delivered,Credit Card,Website,Mumbai,150.56
+121,339,2023-07-26 18:33:00,2023-07-26,Delivered,Cash on Delivery,Marketplace,Nashik,209.41
+122,461,2023-08-03 16:46:00,2023-08-03,Delivered,Debit Card,Website,Pune,248.87
+123,312,2024-02-14 20:16:00,2024-02-14,Cancelled,Credit Card,Mobile App,Chennai,147.68
+124,21,2026-01-27 15:58:00,2026-01-27,Delivered,Net Banking,Mobile App,Bengaluru,1.37
+125,344,2023-07-02 22:07:00,2023-07-02,Cancelled,Wallet,Mobile App,Nashik,474.72
+126,400,2025-11-13 09:46:00,2025-11-13,Shipped,Debit Card,Marketplace,Bengaluru,228.38
+127,152,2024-06-24 15:03:00,2024-06-24,Delivered,Credit Card,Website,Hyderabad,180.11
+128,347,2024-10-02 14:47:00,2024-10-02,Delivered,UPI,Website,Nashik,331.68
+129,88,2024-11-04 13:57:00,2024-11-04,Delivered,Cash on Delivery,Mobile App,Pune,186.31
+130,176,2024-01-10 09:25:00,2024-01-10,Delivered,Net Banking,Mobile App,Chennai,344.95
+131,245,2025-05-13 18:56:00,2025-05-13,Cancelled,UPI,Website,Mumbai,490.78
+132,433,2023-11-23 09:26:00,2023-11-23,Returned,Net Banking,Marketplace,Ahmedabad,90.63
+133,195,2025-01-04 17:01:00,2025-01-04,Cancelled,Wallet,Website,Ahmedabad,460.2
+134,58,2025-04-22 15:02:00,2025-04-22,Delivered,Wallet,Mobile App,Mumbai,352.28
+135,348,2025-12-10 20:47:00,2025-12-10,Delivered,Cash on Delivery,Website,Delhi,259.55
+136,353,2026-06-20 09:27:00,2026-06-20,Shipped,Credit Card,Mobile App,Delhi,331.86
+137,329,2025-02-27 10:53:00,2025-02-27,Cancelled,Cash on Delivery,Website,Mumbai,321.7
+138,81,2025-11-01 21:30:00,2025-11-01,Cancelled,Credit Card,Website,Ahmedabad,160.32
+139,170,2024-07-23 08:32:00,2024-07-23,Delivered,Wallet,Mobile App,Chennai,408.55
+140,41,2025-07-29 15:51:00,2025-07-29,Delivered,UPI,Mobile App,Ahmedabad,158.03
+141,255,2026-08-31 08:06:00,2026-08-31,Delivered,UPI,Marketplace,Jaipur,0.08
+142,47,2026-05-22 17:40:00,2026-05-22,Delivered,Cash on Delivery,Marketplace,Bengaluru,327.3
+143,234,2024-11-29 13:52:00,2024-11-29,Delivered,Credit Card,Mobile App,Delhi,280.08
+144,318,2026-05-13 15:45:00,2026-05-13,Delivered,Wallet,Mobile App,Pune,48.72
+145,338,2024-03-30 08:21:00,2024-03-30,Delivered,Wallet,Mobile App,Jaipur,260.99
+146,360,2023-08-06 08:57:00,2023-08-06,Delivered,Credit Card,Marketplace,Chennai,53.48
+147,313,2024-02-06 11:07:00,2024-02-06,Returned,Net Banking,Website,Ahmedabad,412.28
+148,98,2024-11-23 09:48:00,2024-11-23,Delivered,Wallet,Marketplace,Kolkata,61.61
+149,457,2025-07-11 15:42:00,2025-07-11,Delivered,Cash on Delivery,Website,Ahmedabad,2.17
+150,377,2023-04-10 16:59:00,2023-04-10,Delivered,Cash on Delivery,Mobile App,Jaipur,390.54
+151,467,2023-12-29 19:37:00,2023-12-29,Delivered,Credit Card,Website,Chennai,328.76
+152,311,2024-10-21 16:56:00,2024-10-21,Delivered,Cash on Delivery,Marketplace,Bengaluru,136.8
+153,494,2024-12-03 12:28:00,2024-12-03,Cancelled,Credit Card,Mobile App,Kolkata,350.01
+154,384,2025-11-15 12:53:00,2025-11-15,Shipped,Debit Card,Marketplace,Jaipur,316.29
+155,103,2024-03-05 17:45:00,2024-03-05,Delivered,Debit Card,Marketplace,Nashik,490.67
+156,333,2023-12-31 16:34:00,2023-12-31,Shipped,Debit Card,Marketplace,Pune,380.39
+157,288,2025-09-10 17:36:00,2025-09-10,Processing,Wallet,Mobile App,Jaipur,142.96
+158,434,2025-05-15 20:00:00,2025-05-15,Delivered,UPI,Mobile App,Nashik,26.53
+159,29,2024-02-14 12:48:00,2024-02-14,Shipped,Debit Card,Marketplace,Hyderabad,73.21
+160,32,2026-11-15 20:18:00,2026-11-15,Delivered,Cash on Delivery,Website,Delhi,407.01
+161,53,2026-06-15 21:43:00,2026-06-15,Shipped,Credit Card,Marketplace,Jaipur,194.44
+162,262,2026-11-26 12:44:00,2026-11-26,Shipped,Net Banking,Mobile App,Chennai,478.35
+163,500,2026-11-04 13:35:00,2026-11-04,Delivered,Wallet,Mobile App,Bengaluru,310.28
+164,400,2025-06-26 21:14:00,2025-06-26,Returned,Wallet,Marketplace,Delhi,377.55
+165,280,2026-05-20 11:49:00,2026-05-20,Shipped,Credit Card,Mobile App,Ahmedabad,88.71
+166,350,2023-06-02 10:11:00,2023-06-02,Shipped,UPI,Mobile App,Mumbai,214.25
+167,285,2024-06-25 10:10:00,2024-06-25,Delivered,Debit Card,Website,Delhi,233.17
+168,480,2023-11-14 08:09:00,2023-11-14,Returned,Cash on Delivery,Website,Kolkata,421.57
+169,155,2025-10-01 20:36:00,2025-10-01,Delivered,UPI,Marketplace,Delhi,262.7
+170,490,2024-01-12 16:04:00,2024-01-12,Shipped,Credit Card,Mobile App,Jaipur,268.52
+171,48,2024-12-16 11:56:00,2024-12-16,Delivered,Debit Card,Mobile App,Delhi,146.79
+172,487,2026-06-20 16:30:00,2026-06-20,Processing,Wallet,Website,Pune,334.47
+173,229,2024-05-07 22:41:00,2024-05-07,Delivered,Cash on Delivery,Website,Mumbai,341.28
+174,165,2025-02-20 22:50:00,2025-02-20,Processing,Net Banking,Mobile App,Jaipur,361.99
+175,13,2025-11-24 21:49:00,2025-11-24,Delivered,Cash on Delivery,Mobile App,Ahmedabad,21.93
+176,460,2026-08-27 11:20:00,2026-08-27,Delivered,UPI,Website,Jaipur,266.6
+177,321,2023-05-15 11:42:00,2023-05-15,Delivered,Credit Card,Marketplace,Chennai,417.83
+178,106,2026-01-06 21:44:00,2026-01-06,Cancelled,Wallet,Mobile App,Pune,373.45
+179,79,2023-02-18 15:45:00,2023-02-18,Delivered,UPI,Website,Mumbai,89.0
+180,129,2026-02-16 09:36:00,2026-02-16,Cancelled,Debit Card,Mobile App,Chennai,225.56
+181,208,2025-06-05 13:01:00,2025-06-05,Delivered,UPI,Marketplace,Mumbai,320.71
+182,317,2023-05-10 20:47:00,2023-05-10,Delivered,Wallet,Website,Delhi,464.02
+183,55,2024-08-16 20:43:00,2024-08-16,Delivered,UPI,Mobile App,Ahmedabad,190.71
+184,421,2026-09-15 08:30:00,2026-09-15,Delivered,Credit Card,Website,Chennai,398.39
+185,435,2026-01-22 12:40:00,2026-01-22,Delivered,Wallet,Marketplace,Delhi,478.7
+186,6,2026-02-07 21:35:00,2026-02-07,Delivered,UPI,Website,Kolkata,298.33
+187,276,2026-01-26 09:19:00,2026-01-26,Delivered,Wallet,Marketplace,Delhi,105.87
+188,464,2026-08-15 21:32:00,2026-08-15,Delivered,Credit Card,Website,Kolkata,417.37
+189,100,2023-08-23 10:42:00,2023-08-23,Cancelled,UPI,Marketplace,Ahmedabad,322.34
+190,38,2024-08-18 18:04:00,2024-08-18,Delivered,Credit Card,Marketplace,Kolkata,243.6
+191,170,2025-01-01 10:42:00,2025-01-01,Delivered,UPI,Mobile App,Kolkata,34.9
+192,100,2024-10-12 15:28:00,2024-10-12,Delivered,Wallet,Mobile App,Kolkata,76.2
+193,291,2025-01-16 20:20:00,2025-01-16,Processing,Credit Card,Website,Delhi,123.09
+194,114,2026-08-05 14:17:00,2026-08-05,Cancelled,Credit Card,Marketplace,Delhi,438.94
+195,237,2025-07-01 13:49:00,2025-07-01,Delivered,Cash on Delivery,Website,Nashik,322.78
+196,42,2024-07-28 21:52:00,2024-07-28,Delivered,Cash on Delivery,Website,Hyderabad,366.77
+197,321,2023-06-06 19:04:00,2023-06-06,Returned,Cash on Delivery,Marketplace,Mumbai,406.32
+198,297,2025-04-09 20:37:00,2025-04-09,Delivered,UPI,Marketplace,Hyderabad,271.73
+199,277,2025-08-24 18:49:00,2025-08-24,Delivered,Net Banking,Website,Kolkata,366.61
+200,149,2023-10-02 15:32:00,2023-10-02,Delivered,Net Banking,Mobile App,Jaipur,5.3
+201,123,2026-06-11 18:10:00,2026-06-11,Shipped,Credit Card,Mobile App,Nashik,89.57
+202,486,2026-03-04 18:55:00,2026-03-04,Processing,Wallet,Marketplace,Ahmedabad,469.59
+203,21,2024-03-24 20:31:00,2024-03-24,Delivered,Debit Card,Mobile App,Bengaluru,21.4
+204,106,2025-11-26 22:50:00,2025-11-26,Delivered,Net Banking,Mobile App,Mumbai,19.95
+205,333,2024-10-25 09:45:00,2024-10-25,Processing,Wallet,Mobile App,Hyderabad,289.32
+206,292,2023-12-23 14:41:00,2023-12-23,Delivered,Cash on Delivery,Marketplace,Pune,258.33
+207,193,2024-04-01 16:25:00,2024-04-01,Delivered,Debit Card,Mobile App,Ahmedabad,443.59
+208,4,2025-10-24 22:08:00,2025-10-24,Delivered,Credit Card,Website,Jaipur,321.74
+209,109,2023-11-04 10:10:00,2023-11-04,Delivered,Wallet,Website,Bengaluru,207.31
+210,170,2023-08-21 15:43:00,2023-08-21,Delivered,Credit Card,Marketplace,Nashik,323.63
+211,211,2023-02-15 11:02:00,2023-02-15,Delivered,Cash on Delivery,Website,Nashik,314.77
+212,21,2026-03-18 10:03:00,2026-03-18,Delivered,Credit Card,Marketplace,Chennai,299.68
+213,289,2026-07-29 08:56:00,2026-07-29,Shipped,Wallet,Mobile App,Pune,108.3
+214,311,2025-08-23 21:30:00,2025-08-23,Delivered,Net Banking,Marketplace,Nashik,397.31
+215,421,2024-01-08 17:42:00,2024-01-08,Delivered,Credit Card,Marketplace,Delhi,461.18
+216,306,2026-04-24 09:14:00,2026-04-24,Delivered,Credit Card,Website,Mumbai,101.17
+217,441,2025-10-29 18:26:00,2025-10-29,Cancelled,Cash on Delivery,Website,Nashik,237.93
+218,315,2026-05-13 08:56:00,2026-05-13,Shipped,Cash on Delivery,Website,Pune,241.12
+219,67,2026-05-20 16:52:00,2026-05-20,Delivered,Wallet,Marketplace,Chennai,261.02
+220,190,2023-03-30 19:33:00,2023-03-30,Delivered,Net Banking,Mobile App,Delhi,294.52
+221,380,2026-11-27 17:06:00,2026-11-27,Delivered,Debit Card,Mobile App,Bengaluru,455.04
+222,43,2024-08-03 17:56:00,2024-08-03,Delivered,Debit Card,Website,Mumbai,354.57
+223,405,2023-01-15 17:33:00,2023-01-15,Delivered,UPI,Mobile App,Bengaluru,343.88
+224,162,2025-04-17 13:06:00,2025-04-17,Delivered,Wallet,Marketplace,Hyderabad,130.65
+225,275,2025-05-17 17:23:00,2025-05-17,Delivered,Wallet,Mobile App,Bengaluru,206.61
+226,402,2026-02-15 15:11:00,2026-02-15,Delivered,Cash on Delivery,Mobile App,Hyderabad,494.25
+227,296,2024-12-06 20:45:00,2024-12-06,Delivered,Credit Card,Marketplace,Pune,373.91
+228,229,2023-11-28 09:13:00,2023-11-28,Delivered,Debit Card,Marketplace,Kolkata,348.53
+229,362,2023-04-17 10:24:00,2023-04-17,Processing,UPI,Website,Nashik,235.83
+230,308,2025-06-10 09:04:00,2025-06-10,Delivered,Debit Card,Website,Kolkata,18.88
+231,197,2025-03-31 17:41:00,2025-03-31,Delivered,Wallet,Marketplace,Mumbai,472.86
+232,420,2023-12-25 18:31:00,2023-12-25,Delivered,Credit Card,Marketplace,Jaipur,143.0
+233,18,2026-05-12 16:33:00,2026-05-12,Shipped,Cash on Delivery,Website,Mumbai,179.87
+234,336,2023-01-01 10:05:00,2023-01-01,Processing,Net Banking,Mobile App,Chennai,202.73
+235,103,2025-11-26 08:47:00,2025-11-26,Shipped,UPI,Marketplace,Hyderabad,363.07
+236,287,2026-04-08 13:22:00,2026-04-08,Processing,Debit Card,Website,Kolkata,481.53
+237,233,2025-04-07 17:00:00,2025-04-07,Delivered,Net Banking,Marketplace,Pune,279.32
+238,258,2024-08-25 13:07:00,2024-08-25,Cancelled,Debit Card,Marketplace,Kolkata,125.07
+239,227,2025-02-11 17:30:00,2025-02-11,Shipped,Debit Card,Mobile App,Ahmedabad,448.26
+240,442,2023-02-26 15:07:00,2023-02-26,Delivered,Net Banking,Marketplace,Bengaluru,338.46
+241,118,2024-10-08 14:22:00,2024-10-08,Delivered,UPI,Marketplace,Hyderabad,124.13
+242,48,2025-03-28 18:47:00,2025-03-28,Cancelled,UPI,Marketplace,Nashik,238.28
+243,182,2024-03-23 22:36:00,2024-03-23,Delivered,Wallet,Marketplace,Bengaluru,249.5
+244,103,2024-04-25 19:15:00,2024-04-25,Cancelled,Credit Card,Website,Bengaluru,417.47
+245,429,2026-06-20 13:09:00,2026-06-20,Shipped,UPI,Website,Ahmedabad,306.91
+246,392,2026-01-13 08:54:00,2026-01-13,Delivered,Cash on Delivery,Mobile App,Ahmedabad,449.06
+247,452,2026-03-22 21:17:00,2026-03-22,Delivered,Cash on Delivery,Mobile App,Chennai,111.05
+248,296,2023-09-20 08:33:00,2023-09-20,Cancelled,Net Banking,Marketplace,Mumbai,251.24
+249,202,2026-11-06 20:11:00,2026-11-06,Delivered,UPI,Marketplace,Jaipur,230.04
+250,353,2023-01-18 08:43:00,2023-01-18,Delivered,Cash on Delivery,Website,Delhi,180.8
+251,442,2024-06-15 10:35:00,2024-06-15,Delivered,Debit Card,Mobile App,Kolkata,171.55
+252,95,2025-10-18 14:13:00,2025-10-18,Delivered,Debit Card,Mobile App,Chennai,139.81
+253,93,2026-03-16 10:36:00,2026-03-16,Shipped,UPI,Marketplace,Hyderabad,402.04
+254,285,2025-06-04 21:24:00,2025-06-04,Delivered,Wallet,Website,Ahmedabad,402.83
+255,91,2025-05-13 15:08:00,2025-05-13,Processing,Wallet,Marketplace,Jaipur,360.28
+256,403,2025-09-23 12:16:00,2025-09-23,Delivered,Cash on Delivery,Website,Chennai,49.49
+257,84,2023-05-03 11:52:00,2023-05-03,Delivered,Wallet,Website,Ahmedabad,372.3
+258,134,2025-01-09 13:35:00,2025-01-09,Delivered,Debit Card,Mobile App,Mumbai,205.88
+259,180,2026-10-23 17:12:00,2026-10-23,Delivered,Wallet,Marketplace,Jaipur,87.27
+260,400,2024-08-05 13:20:00,2024-08-05,Shipped,Net Banking,Marketplace,Ahmedabad,444.82
+261,196,2026-06-10 12:29:00,2026-06-10,Delivered,Credit Card,Website,Delhi,210.91
+262,314,2026-03-16 14:54:00,2026-03-16,Returned,UPI,Website,Delhi,114.11
+263,163,2026-08-30 12:45:00,2026-08-30,Delivered,Wallet,Mobile App,Hyderabad,443.85
+264,400,2025-01-13 19:37:00,2025-01-13,Delivered,Net Banking,Mobile App,Nashik,91.94
+265,12,2023-09-14 19:15:00,2023-09-14,Shipped,Wallet,Marketplace,Pune,105.29
+266,204,2023-07-30 09:04:00,2023-07-30,Returned,Net Banking,Marketplace,Mumbai,13.18
+267,204,2025-12-09 20:05:00,2025-12-09,Delivered,Cash on Delivery,Website,Pune,327.42
+268,454,2025-03-09 12:14:00,2025-03-09,Delivered,Debit Card,Mobile App,Nashik,65.64
+269,430,2023-12-16 08:02:00,2023-12-16,Shipped,Debit Card,Mobile App,Ahmedabad,487.49
+270,277,2024-07-11 16:28:00,2024-07-11,Delivered,Wallet,Marketplace,Nashik,295.42
+271,234,2026-07-16 19:40:00,2026-07-16,Cancelled,Net Banking,Marketplace,Jaipur,154.83
+272,178,2025-09-13 16:14:00,2025-09-13,Cancelled,Net Banking,Mobile App,Delhi,206.1
+273,80,2024-09-13 08:00:00,2024-09-13,Delivered,Credit Card,Mobile App,Hyderabad,234.6
+274,5,2026-11-09 22:31:00,2026-11-09,Processing,Net Banking,Mobile App,Mumbai,382.93
+275,409,2024-08-22 17:14:00,2024-08-22,Cancelled,Cash on Delivery,Mobile App,Bengaluru,205.87
+276,288,2025-06-14 14:15:00,2025-06-14,Delivered,Wallet,Marketplace,Chennai,414.21
+277,113,2024-06-22 09:27:00,2024-06-22,Delivered,Cash on Delivery,Marketplace,Hyderabad,142.34
+278,381,2025-12-25 20:17:00,2025-12-25,Delivered,UPI,Website,Nashik,144.8
+279,327,2025-07-21 17:28:00,2025-07-21,Delivered,Cash on Delivery,Mobile App,Bengaluru,160.32
+280,78,2023-04-12 16:01:00,2023-04-12,Delivered,UPI,Mobile App,Hyderabad,62.52
+281,225,2023-01-17 11:05:00,2023-01-17,Delivered,Net Banking,Website,Delhi,210.12
+282,403,2025-10-17 13:29:00,2025-10-17,Shipped,UPI,Mobile App,Pune,421.77
+283,488,2023-10-27 08:17:00,2023-10-27,Shipped,UPI,Marketplace,Ahmedabad,90.8
+284,459,2024-05-27 21:24:00,2024-05-27,Cancelled,UPI,Marketplace,Bengaluru,192.4
+285,500,2025-06-26 11:47:00,2025-06-26,Processing,Credit Card,Mobile App,Pune,260.57
+286,107,2025-08-26 14:43:00,2025-08-26,Processing,Debit Card,Website,Mumbai,372.36
+287,282,2025-12-02 09:16:00,2025-12-02,Delivered,Debit Card,Website,Delhi,443.76
+288,443,2026-09-27 11:07:00,2026-09-27,Delivered,Net Banking,Mobile App,Mumbai,83.68
+289,142,2026-04-12 09:25:00,2026-04-12,Shipped,UPI,Website,Kolkata,391.74
+290,244,2026-11-10 17:09:00,2026-11-10,Delivered,UPI,Website,Nashik,249.96
+291,352,2026-06-20 13:59:00,2026-06-20,Processing,Wallet,Website,Mumbai,177.76
+292,79,2026-01-03 20:06:00,2026-01-03,Delivered,Credit Card,Mobile App,Jaipur,394.28
+293,388,2024-12-12 20:57:00,2024-12-12,Delivered,Credit Card,Website,Chennai,179.08
+294,69,2024-05-28 22:02:00,2024-05-28,Delivered,Net Banking,Marketplace,Hyderabad,271.37
+295,251,2024-01-24 17:11:00,2024-01-24,Delivered,Debit Card,Marketplace,Ahmedabad,137.66
+296,426,2026-05-11 22:55:00,2026-05-11,Delivered,UPI,Marketplace,Nashik,224.69
+297,420,2024-06-23 16:23:00,2024-06-23,Delivered,Wallet,Marketplace,Chennai,366.83
+298,453,2023-02-08 17:54:00,2023-02-08,Delivered,Cash on Delivery,Website,Delhi,360.5
+299,338,2026-01-08 21:24:00,2026-01-08,Delivered,Wallet,Mobile App,Jaipur,77.07
+300,145,2024-10-22 14:41:00,2024-10-22,Delivered,UPI,Marketplace,Pune,21.89
+301,481,2023-09-23 10:55:00,2023-09-23,Delivered,UPI,Mobile App,Bengaluru,49.38
+302,293,2026-08-07 21:24:00,2026-08-07,Delivered,Cash on Delivery,Marketplace,Kolkata,127.97
+303,188,2024-03-28 17:45:00,2024-03-28,Delivered,Credit Card,Marketplace,Ahmedabad,464.2
+304,427,2023-06-13 15:51:00,2023-06-13,Delivered,Debit Card,Marketplace,Chennai,411.01
+305,407,2023-04-30 21:39:00,2023-04-30,Delivered,UPI,Marketplace,Pune,417.23
+306,40,2024-03-18 16:06:00,2024-03-18,Delivered,Credit Card,Marketplace,Chennai,94.73
+307,270,2026-09-07 11:36:00,2026-09-07,Delivered,Credit Card,Marketplace,Jaipur,207.59
+308,55,2026-07-31 17:22:00,2026-07-31,Shipped,Wallet,Marketplace,Chennai,441.41
+309,86,2024-01-05 16:25:00,2024-01-05,Delivered,Wallet,Website,Jaipur,499.22
+310,227,2024-12-22 22:20:00,2024-12-22,Delivered,Debit Card,Mobile App,Chennai,382.09
+311,221,2024-10-24 17:15:00,2024-10-24,Delivered,Credit Card,Mobile App,Jaipur,463.07
+312,131,2025-01-07 15:28:00,2025-01-07,Processing,UPI,Marketplace,Mumbai,491.48
+313,306,2023-02-03 16:08:00,2023-02-03,Processing,Debit Card,Website,Hyderabad,492.2
+314,110,2024-10-06 08:49:00,2024-10-06,Cancelled,Wallet,Mobile App,Jaipur,255.64
+315,293,2026-03-16 10:06:00,2026-03-16,Delivered,Debit Card,Website,Nashik,132.49
+316,456,2026-04-07 11:14:00,2026-04-07,Delivered,Debit Card,Website,Kolkata,199.9
+317,470,2024-03-21 19:04:00,2024-03-21,Shipped,Net Banking,Website,Ahmedabad,412.85
+318,354,2026-03-26 21:58:00,2026-03-26,Delivered,Wallet,Mobile App,Mumbai,365.39
+319,296,2025-02-20 09:49:00,2025-02-20,Delivered,Debit Card,Mobile App,Chennai,208.26
+320,445,2023-09-04 21:49:00,2023-09-04,Delivered,Wallet,Marketplace,Mumbai,316.94
+321,324,2025-02-22 08:19:00,2025-02-22,Delivered,Debit Card,Marketplace,Kolkata,74.79
+322,258,2026-11-30 11:09:00,2026-11-30,Delivered,Wallet,Mobile App,Ahmedabad,376.42
+323,295,2025-10-30 09:14:00,2025-10-30,Delivered,Net Banking,Website,Nashik,168.08
+324,244,2026-03-16 19:03:00,2026-03-16,Delivered,Debit Card,Website,Chennai,250.91
+325,397,2026-11-30 10:48:00,2026-11-30,Delivered,Cash on Delivery,Website,Ahmedabad,197.66
+326,293,2024-02-06 16:39:00,2024-02-06,Processing,Cash on Delivery,Website,Bengaluru,35.82
+327,398,2025-05-30 13:43:00,2025-05-30,Returned,UPI,Website,Chennai,211.77
+328,179,2024-01-26 13:22:00,2024-01-26,Delivered,UPI,Mobile App,Nashik,493.83
+329,316,2025-06-24 17:09:00,2025-06-24,Delivered,Credit Card,Website,Delhi,78.0
+330,373,2023-06-25 09:47:00,2023-06-25,Delivered,Cash on Delivery,Website,Hyderabad,6.87
+331,356,2023-08-16 12:28:00,2023-08-16,Delivered,Debit Card,Website,Jaipur,105.94
+332,280,2025-12-07 20:16:00,2025-12-07,Delivered,Cash on Delivery,Marketplace,Nashik,347.54
+333,343,2023-02-07 14:37:00,2023-02-07,Returned,Cash on Delivery,Website,Hyderabad,85.16
+334,146,2024-02-16 20:44:00,2024-02-16,Delivered,UPI,Mobile App,Mumbai,33.3
+335,339,2024-07-09 18:54:00,2024-07-09,Returned,Debit Card,Website,Mumbai,146.25
+336,453,2026-08-22 14:14:00,2026-08-22,Processing,Cash on Delivery,Marketplace,Pune,451.94
+337,249,2026-05-07 16:05:00,2026-05-07,Delivered,Cash on Delivery,Mobile App,Jaipur,463.17
+338,12,2023-03-23 11:59:00,2023-03-23,Delivered,Debit Card,Mobile App,Chennai,372.2
+339,10,2024-12-11 18:22:00,2024-12-11,Delivered,Debit Card,Website,Jaipur,137.94
+340,32,2026-07-05 12:56:00,2026-07-05,Delivered,UPI,Marketplace,Hyderabad,112.79
+341,175,2025-03-15 18:08:00,2025-03-15,Delivered,Net Banking,Marketplace,Kolkata,436.35
+342,352,2024-04-10 14:15:00,2024-04-10,Delivered,Net Banking,Mobile App,Kolkata,164.64
+343,278,2023-09-27 11:41:00,2023-09-27,Delivered,Cash on Delivery,Marketplace,Bengaluru,431.29
+344,159,2026-11-11 19:57:00,2026-11-11,Delivered,Credit Card,Mobile App,Nashik,328.12
+345,290,2023-11-20 13:04:00,2023-11-20,Delivered,Wallet,Website,Nashik,158.8
+346,451,2023-10-26 19:01:00,2023-10-26,Shipped,Net Banking,Mobile App,Hyderabad,221.5
+347,479,2026-07-28 22:47:00,2026-07-28,Delivered,Credit Card,Website,Nashik,92.37
+348,391,2026-06-07 17:17:00,2026-06-07,Delivered,Cash on Delivery,Website,Kolkata,116.09
+349,352,2023-02-23 13:05:00,2023-02-23,Shipped,Net Banking,Website,Jaipur,423.07
+350,241,2026-08-23 13:11:00,2026-08-23,Cancelled,Net Banking,Mobile App,Nashik,81.89
+351,116,2023-03-08 14:48:00,2023-03-08,Processing,Debit Card,Mobile App,Bengaluru,371.18
+352,104,2024-02-23 09:11:00,2024-02-23,Returned,Net Banking,Marketplace,Ahmedabad,343.93
+353,444,2025-07-26 22:15:00,2025-07-26,Delivered,UPI,Marketplace,Chennai,360.1
+354,202,2026-06-06 19:36:00,2026-06-06,Delivered,Cash on Delivery,Marketplace,Mumbai,260.32
+355,232,2025-07-24 21:56:00,2025-07-24,Delivered,Credit Card,Marketplace,Jaipur,197.81
+356,377,2023-03-22 16:24:00,2023-03-22,Delivered,Wallet,Website,Bengaluru,145.59
+357,204,2024-09-15 20:52:00,2024-09-15,Delivered,Credit Card,Mobile App,Hyderabad,306.57
+358,28,2026-11-14 16:57:00,2026-11-14,Delivered,Wallet,Mobile App,Pune,361.32
+359,58,2024-01-04 20:37:00,2024-01-04,Returned,Wallet,Marketplace,Nashik,196.53
+360,166,2025-07-12 08:11:00,2025-07-12,Delivered,Wallet,Website,Ahmedabad,45.09
+361,166,2026-11-17 18:58:00,2026-11-17,Shipped,Credit Card,Marketplace,Pune,45.6
+362,362,2025-07-09 18:23:00,2025-07-09,Delivered,Wallet,Mobile App,Jaipur,306.04
+363,82,2025-02-14 16:24:00,2025-02-14,Delivered,Credit Card,Mobile App,Kolkata,435.65
+364,442,2023-11-04 10:55:00,2023-11-04,Delivered,Wallet,Website,Chennai,154.03
+365,374,2025-07-02 12:40:00,2025-07-02,Delivered,Credit Card,Website,Mumbai,311.28
+366,130,2023-01-26 15:31:00,2023-01-26,Cancelled,Cash on Delivery,Website,Kolkata,441.35
+367,122,2024-03-20 17:42:00,2024-03-20,Delivered,Net Banking,Mobile App,Pune,300.61
+368,4,2024-05-16 22:35:00,2024-05-16,Delivered,Wallet,Marketplace,Bengaluru,24.46
+369,76,2023-04-23 18:22:00,2023-04-23,Delivered,UPI,Marketplace,Kolkata,419.01
+370,153,2024-11-09 22:05:00,2024-11-09,Delivered,Net Banking,Website,Nashik,336.05
+371,313,2026-09-15 19:44:00,2026-09-15,Delivered,Cash on Delivery,Website,Ahmedabad,374.67
+372,185,2023-03-15 09:49:00,2023-03-15,Delivered,Debit Card,Mobile App,Pune,379.22
+373,432,2026-02-01 09:18:00,2026-02-01,Delivered,UPI,Marketplace,Hyderabad,164.6
+374,212,2025-12-10 11:44:00,2025-12-10,Delivered,UPI,Website,Kolkata,364.86
+375,323,2025-12-19 09:30:00,2025-12-19,Shipped,Cash on Delivery,Marketplace,Hyderabad,213.53
+376,435,2024-10-10 12:33:00,2024-10-10,Delivered,Cash on Delivery,Mobile App,Nashik,307.14
+377,255,2025-11-30 19:40:00,2025-11-30,Delivered,Credit Card,Marketplace,Bengaluru,354.29
+378,100,2023-01-04 09:01:00,2023-01-04,Delivered,UPI,Marketplace,Bengaluru,399.78
+379,213,2025-04-27 08:21:00,2025-04-27,Delivered,Wallet,Website,Mumbai,320.31
+380,354,2024-07-30 12:50:00,2024-07-30,Delivered,Debit Card,Marketplace,Jaipur,161.96
+381,4,2023-08-22 18:21:00,2023-08-22,Delivered,Wallet,Marketplace,Kolkata,480.06
+382,427,2023-12-26 11:21:00,2023-12-26,Cancelled,Wallet,Mobile App,Ahmedabad,398.63
+383,331,2023-10-06 15:09:00,2023-10-06,Delivered,Cash on Delivery,Mobile App,Ahmedabad,391.99
+384,212,2023-04-25 21:33:00,2023-04-25,Delivered,Wallet,Marketplace,Delhi,277.59
+385,10,2024-03-02 17:43:00,2024-03-02,Delivered,Debit Card,Website,Nashik,140.23
+386,16,2024-11-25 14:40:00,2024-11-25,Delivered,Credit Card,Marketplace,Kolkata,194.78
+387,305,2023-08-28 21:50:00,2023-08-28,Shipped,Wallet,Mobile App,Mumbai,135.75
+388,45,2025-10-14 22:15:00,2025-10-14,Delivered,Debit Card,Website,Jaipur,151.16
+389,58,2025-02-05 20:02:00,2025-02-05,Shipped,UPI,Mobile App,Jaipur,12.47
+390,248,2025-10-21 10:12:00,2025-10-21,Delivered,Net Banking,Marketplace,Jaipur,155.18
+391,168,2023-10-21 20:55:00,2023-10-21,Delivered,Cash on Delivery,Marketplace,Nashik,102.59
+392,19,2025-07-29 14:45:00,2025-07-29,Cancelled,UPI,Website,Hyderabad,466.17
+393,352,2026-05-02 21:05:00,2026-05-02,Delivered,UPI,Website,Jaipur,383.09
+394,382,2024-10-01 08:36:00,2024-10-01,Shipped,Wallet,Website,Delhi,100.28
+395,147,2024-07-20 16:20:00,2024-07-20,Shipped,Wallet,Website,Hyderabad,74.66
+396,141,2023-08-23 08:39:00,2023-08-23,Delivered,UPI,Website,Jaipur,175.16
+397,164,2024-07-09 10:45:00,2024-07-09,Cancelled,Cash on Delivery,Website,Nashik,35.62
+398,314,2024-11-24 16:28:00,2024-11-24,Delivered,UPI,Mobile App,Mumbai,52.96
+399,28,2023-06-26 14:25:00,2023-06-26,Delivered,Cash on Delivery,Marketplace,Ahmedabad,308.16
+400,160,2024-11-11 21:12:00,2024-11-11,Shipped,Wallet,Marketplace,Pune,486.84
+401,387,2025-08-11 17:08:00,2025-08-11,Delivered,Wallet,Mobile App,Pune,227.79
+402,351,2026-08-12 19:49:00,2026-08-12,Delivered,Credit Card,Website,Nashik,430.55
+403,316,2024-06-12 22:23:00,2024-06-12,Delivered,Wallet,Marketplace,Delhi,394.39
+404,452,2024-10-27 15:31:00,2024-10-27,Delivered,Net Banking,Website,Delhi,239.33
+405,434,2023-12-16 12:49:00,2023-12-16,Delivered,Cash on Delivery,Website,Jaipur,51.47
+406,419,2023-08-08 13:35:00,2023-08-08,Delivered,Debit Card,Marketplace,Ahmedabad,200.41
+407,212,2024-05-03 17:15:00,2024-05-03,Delivered,Net Banking,Mobile App,Pune,170.36
+408,417,2026-11-22 17:27:00,2026-11-22,Shipped,Net Banking,Marketplace,Delhi,272.26
+409,121,2023-12-21 18:42:00,2023-12-21,Delivered,Wallet,Marketplace,Ahmedabad,57.16
+410,306,2025-08-06 13:35:00,2025-08-06,Delivered,Net Banking,Website,Hyderabad,477.94
+411,36,2026-05-10 09:43:00,2026-05-10,Cancelled,Net Banking,Mobile App,Ahmedabad,322.49
+412,32,2023-07-05 11:52:00,2023-07-05,Delivered,Cash on Delivery,Marketplace,Mumbai,378.54
+413,339,2023-11-02 15:34:00,2023-11-02,Delivered,Cash on Delivery,Marketplace,Ahmedabad,97.83
+414,349,2024-10-10 12:36:00,2024-10-10,Cancelled,Wallet,Mobile App,Chennai,358.9
+415,469,2024-12-06 09:37:00,2024-12-06,Delivered,Cash on Delivery,Mobile App,Nashik,426.25
+416,32,2025-01-26 22:35:00,2025-01-26,Processing,UPI,Marketplace,Jaipur,410.38
+417,184,2023-08-13 21:18:00,2023-08-13,Cancelled,Credit Card,Mobile App,Kolkata,197.13
+418,163,2025-02-22 14:24:00,2025-02-22,Delivered,Credit Card,Marketplace,Nashik,237.44
+419,97,2026-02-11 14:53:00,2026-02-11,Returned,Net Banking,Website,Hyderabad,498.73
+420,344,2023-09-15 10:00:00,2023-09-15,Delivered,UPI,Website,Ahmedabad,328.96
+421,500,2023-10-06 09:08:00,2023-10-06,Delivered,Net Banking,Mobile App,Kolkata,465.16
+422,320,2024-01-04 15:32:00,2024-01-04,Delivered,Net Banking,Mobile App,Delhi,112.87
+423,218,2026-05-23 08:36:00,2026-05-23,Delivered,Wallet,Website,Jaipur,134.63
+424,475,2026-01-23 17:23:00,2026-01-23,Delivered,UPI,Marketplace,Ahmedabad,352.44
+425,58,2026-04-03 15:44:00,2026-04-03,Delivered,Wallet,Marketplace,Jaipur,491.79
+426,385,2024-07-26 15:33:00,2024-07-26,Delivered,Cash on Delivery,Website,Bengaluru,236.23
+427,380,2026-09-21 18:04:00,2026-09-21,Shipped,Cash on Delivery,Marketplace,Hyderabad,306.52
+428,463,2024-12-04 16:49:00,2024-12-04,Delivered,Net Banking,Marketplace,Ahmedabad,286.98
+429,170,2025-05-12 13:51:00,2025-05-12,Delivered,Credit Card,Website,Kolkata,374.71
+430,373,2026-02-28 12:03:00,2026-02-28,Delivered,Cash on Delivery,Website,Kolkata,25.81
+431,150,2026-07-02 08:18:00,2026-07-02,Delivered,Credit Card,Marketplace,Pune,425.72
+432,143,2024-05-31 10:39:00,2024-05-31,Delivered,Debit Card,Website,Pune,301.91
+433,466,2026-04-26 19:09:00,2026-04-26,Delivered,Debit Card,Website,Hyderabad,391.26
+434,121,2025-09-20 10:51:00,2025-09-20,Delivered,UPI,Mobile App,Pune,483.67
+435,305,2023-11-12 21:31:00,2023-11-12,Shipped,Net Banking,Mobile App,Bengaluru,330.33
+436,372,2026-07-29 10:13:00,2026-07-29,Delivered,Debit Card,Website,Hyderabad,377.74
+437,60,2023-04-18 10:29:00,2023-04-18,Delivered,Debit Card,Mobile App,Jaipur,116.83
+438,350,2025-03-09 15:16:00,2025-03-09,Delivered,Net Banking,Website,Hyderabad,463.61
+439,230,2025-02-21 18:20:00,2025-02-21,Processing,Wallet,Website,Pune,458.86
+440,327,2024-12-25 21:27:00,2024-12-25,Delivered,Wallet,Mobile App,Delhi,135.16
+441,411,2023-07-21 12:41:00,2023-07-21,Delivered,Net Banking,Marketplace,Bengaluru,367.16
+442,302,2024-02-04 16:21:00,2024-02-04,Shipped,Credit Card,Mobile App,Jaipur,5.29
+443,5,2023-05-20 08:26:00,2023-05-20,Delivered,UPI,Marketplace,Ahmedabad,175.76
+444,372,2024-08-03 12:12:00,2024-08-03,Delivered,Cash on Delivery,Website,Mumbai,469.25
+445,337,2024-03-20 17:40:00,2024-03-20,Delivered,UPI,Website,Kolkata,64.95
+446,337,2026-08-19 17:51:00,2026-08-19,Processing,UPI,Marketplace,Nashik,126.67
+447,240,2026-09-14 22:04:00,2026-09-14,Delivered,Debit Card,Mobile App,Delhi,128.67
+448,400,2023-06-01 12:49:00,2023-06-01,Delivered,Net Banking,Mobile App,Mumbai,129.12
+449,417,2024-06-26 10:28:00,2024-06-26,Delivered,Credit Card,Marketplace,Chennai,89.22
+450,252,2023-08-11 10:34:00,2023-08-11,Shipped,Credit Card,Marketplace,Pune,456.3
+451,367,2024-06-14 09:02:00,2024-06-14,Delivered,Cash on Delivery,Marketplace,Hyderabad,388.62
+452,10,2025-10-16 10:41:00,2025-10-16,Delivered,UPI,Marketplace,Chennai,133.22
+453,359,2024-11-06 22:25:00,2024-11-06,Delivered,Cash on Delivery,Marketplace,Ahmedabad,239.07
+454,207,2023-05-24 16:14:00,2023-05-24,Delivered,Wallet,Mobile App,Pune,283.62
+455,479,2025-01-05 13:43:00,2025-01-05,Delivered,UPI,Marketplace,Pune,182.68
+456,437,2024-11-27 09:53:00,2024-11-27,Delivered,Debit Card,Marketplace,Bengaluru,88.31
+457,21,2025-02-25 18:12:00,2025-02-25,Delivered,Net Banking,Website,Delhi,243.25
+458,454,2026-07-19 15:47:00,2026-07-19,Delivered,UPI,Website,Mumbai,359.87
+459,304,2024-05-03 15:24:00,2024-05-03,Delivered,Cash on Delivery,Marketplace,Hyderabad,249.84
+460,495,2025-07-09 08:02:00,2025-07-09,Delivered,Debit Card,Marketplace,Mumbai,202.75
+461,109,2026-09-01 18:33:00,2026-09-01,Delivered,Wallet,Marketplace,Nashik,370.53
+462,120,2023-05-28 08:47:00,2023-05-28,Delivered,Wallet,Website,Ahmedabad,453.59
+463,317,2023-04-04 11:44:00,2023-04-04,Delivered,UPI,Website,Mumbai,452.33
+464,421,2023-07-19 15:39:00,2023-07-19,Delivered,Cash on Delivery,Website,Pune,57.09
+465,305,2026-06-14 11:04:00,2026-06-14,Cancelled,Net Banking,Mobile App,Chennai,162.12
+466,500,2026-11-02 17:34:00,2026-11-02,Delivered,Credit Card,Website,Kolkata,86.72
+467,33,2023-09-05 12:09:00,2023-09-05,Shipped,Credit Card,Marketplace,Delhi,276.7
+468,225,2024-05-13 22:37:00,2024-05-13,Delivered,UPI,Marketplace,Kolkata,188.07
+469,81,2023-02-02 22:31:00,2023-02-02,Delivered,UPI,Website,Pune,353.37
+470,304,2024-08-04 14:44:00,2024-08-04,Cancelled,Net Banking,Marketplace,Nashik,103.08
+471,328,2024-07-08 16:28:00,2024-07-08,Delivered,Credit Card,Marketplace,Mumbai,298.14
+472,368,2025-10-20 17:05:00,2025-10-20,Delivered,Debit Card,Mobile App,Chennai,2.29
+473,121,2024-01-29 09:33:00,2024-01-29,Processing,Cash on Delivery,Mobile App,Jaipur,253.77
+474,238,2026-07-06 18:13:00,2026-07-06,Delivered,Credit Card,Website,Nashik,342.62
+475,496,2025-08-29 15:11:00,2025-08-29,Delivered,UPI,Website,Delhi,142.53
+476,223,2024-05-29 13:39:00,2024-05-29,Cancelled,Net Banking,Website,Pune,370.21
+477,474,2026-01-05 10:10:00,2026-01-05,Shipped,Net Banking,Marketplace,Pune,35.43
+478,121,2025-06-29 17:37:00,2025-06-29,Delivered,Credit Card,Marketplace,Delhi,115.03
+479,57,2024-10-29 11:06:00,2024-10-29,Delivered,Net Banking,Website,Chennai,445.68
+480,38,2025-08-22 17:31:00,2025-08-22,Delivered,Net Banking,Website,Bengaluru,463.94
+481,233,2023-12-31 14:23:00,2023-12-31,Delivered,Wallet,Website,Delhi,487.78
+482,104,2024-11-18 10:02:00,2024-11-18,Shipped,UPI,Mobile App,Nashik,55.55
+483,239,2025-07-28 14:10:00,2025-07-28,Shipped,Credit Card,Mobile App,Kolkata,78.39
+484,407,2026-07-30 17:57:00,2026-07-30,Delivered,Cash on Delivery,Website,Pune,205.85
+485,268,2025-09-28 21:13:00,2025-09-28,Delivered,Net Banking,Mobile App,Mumbai,365.01
+486,377,2024-05-20 11:20:00,2024-05-20,Delivered,Credit Card,Marketplace,Nashik,456.88
+487,460,2023-01-11 14:02:00,2023-01-11,Delivered,Net Banking,Marketplace,Jaipur,16.81
+488,272,2025-03-18 15:51:00,2025-03-18,Cancelled,UPI,Mobile App,Ahmedabad,120.26
+489,286,2023-01-26 19:46:00,2023-01-26,Delivered,Credit Card,Website,Delhi,147.9
+490,332,2023-07-05 08:30:00,2023-07-05,Shipped,Credit Card,Marketplace,Ahmedabad,428.96
+491,383,2026-04-10 08:29:00,2026-04-10,Delivered,Credit Card,Marketplace,Chennai,92.47
+492,447,2025-01-28 18:29:00,2025-01-28,Shipped,UPI,Marketplace,Pune,192.44
+493,354,2024-11-12 16:02:00,2024-11-12,Delivered,Debit Card,Marketplace,Kolkata,271.22
+494,407,2024-02-29 20:43:00,2024-02-29,Delivered,Debit Card,Marketplace,Mumbai,257.37
+495,466,2026-10-13 13:56:00,2026-10-13,Delivered,Net Banking,Mobile App,Ahmedabad,309.57
+496,188,2025-01-20 10:41:00,2025-01-20,Delivered,UPI,Marketplace,Bengaluru,69.2
+497,172,2024-05-03 16:07:00,2024-05-03,Delivered,Wallet,Marketplace,Bengaluru,376.59
+498,390,2024-04-06 13:22:00,2024-04-06,Returned,Cash on Delivery,Marketplace,Chennai,138.57
+499,33,2025-02-02 13:28:00,2025-02-02,Delivered,Cash on Delivery,Website,Ahmedabad,354.91
+500,348,2025-12-27 22:18:00,2025-12-27,Delivered,Debit Card,Marketplace,Pune,94.18
+501,453,2025-07-26 09:05:00,2025-07-26,Delivered,Credit Card,Mobile App,Pune,54.68
+502,142,2023-08-18 19:09:00,2023-08-18,Delivered,Credit Card,Marketplace,Mumbai,146.58
+503,497,2026-10-29 16:59:00,2026-10-29,Delivered,Debit Card,Mobile App,Ahmedabad,368.85
+504,11,2024-08-20 11:04:00,2024-08-20,Delivered,Credit Card,Marketplace,Delhi,205.85
+505,176,2026-09-04 18:50:00,2026-09-04,Delivered,Cash on Delivery,Marketplace,Jaipur,420.95
+506,228,2025-07-26 12:36:00,2025-07-26,Delivered,Debit Card,Website,Hyderabad,113.39
+507,191,2024-08-13 20:54:00,2024-08-13,Delivered,Debit Card,Mobile App,Ahmedabad,478.11
+508,317,2023-11-26 19:34:00,2023-11-26,Delivered,Credit Card,Marketplace,Nashik,80.63
+509,60,2023-03-26 13:36:00,2023-03-26,Delivered,Debit Card,Mobile App,Nashik,102.58
+510,363,2023-03-13 18:20:00,2023-03-13,Processing,Credit Card,Mobile App,Ahmedabad,269.93
+511,84,2025-12-28 12:07:00,2025-12-28,Returned,Net Banking,Mobile App,Nashik,473.89
+512,476,2024-10-17 10:00:00,2024-10-17,Processing,Cash on Delivery,Marketplace,Delhi,323.62
+513,152,2025-08-28 22:18:00,2025-08-28,Processing,Cash on Delivery,Marketplace,Nashik,399.79
+514,374,2025-06-24 13:44:00,2025-06-24,Delivered,Net Banking,Website,Nashik,339.0
+515,60,2024-09-22 08:25:00,2024-09-22,Delivered,Credit Card,Mobile App,Delhi,46.24
+516,29,2026-05-30 18:12:00,2026-05-30,Delivered,Credit Card,Mobile App,Bengaluru,11.27
+517,276,2025-07-01 18:42:00,2025-07-01,Processing,Cash on Delivery,Mobile App,Bengaluru,245.23
+518,309,2026-05-24 16:03:00,2026-05-24,Returned,Debit Card,Mobile App,Nashik,357.98
+519,219,2025-01-27 14:23:00,2025-01-27,Delivered,Debit Card,Mobile App,Hyderabad,488.76
+520,448,2026-02-22 09:13:00,2026-02-22,Shipped,Net Banking,Marketplace,Chennai,401.84
+521,148,2023-12-02 20:46:00,2023-12-02,Processing,Net Banking,Marketplace,Chennai,69.78
+522,301,2026-05-09 09:09:00,2026-05-09,Delivered,Net Banking,Marketplace,Delhi,33.06
+523,492,2026-04-24 20:24:00,2026-04-24,Delivered,Net Banking,Marketplace,Hyderabad,207.26
+524,285,2025-08-04 19:36:00,2025-08-04,Shipped,Credit Card,Website,Nashik,416.14
+525,149,2026-02-08 15:02:00,2026-02-08,Cancelled,Debit Card,Marketplace,Hyderabad,247.05
+526,379,2025-08-07 11:01:00,2025-08-07,Cancelled,Credit Card,Mobile App,Hyderabad,478.01
+527,428,2026-07-27 15:07:00,2026-07-27,Delivered,Debit Card,Mobile App,Nashik,245.94
+528,353,2026-08-13 11:01:00,2026-08-13,Delivered,Debit Card,Mobile App,Pune,299.45
+529,186,2026-04-05 15:36:00,2026-04-05,Delivered,Debit Card,Marketplace,Ahmedabad,487.13
+530,419,2023-09-02 13:32:00,2023-09-02,Shipped,UPI,Mobile App,Nashik,290.83
+531,75,2024-10-16 15:56:00,2024-10-16,Shipped,Debit Card,Website,Mumbai,136.34
+532,215,2026-07-27 22:22:00,2026-07-27,Delivered,Debit Card,Marketplace,Pune,256.93
+533,393,2026-07-10 10:48:00,2026-07-10,Delivered,Credit Card,Marketplace,Delhi,436.22
+534,424,2026-11-03 20:19:00,2026-11-03,Delivered,Wallet,Marketplace,Delhi,47.92
+535,297,2024-12-21 21:09:00,2024-12-21,Delivered,Cash on Delivery,Mobile App,Delhi,389.4
+536,211,2024-11-27 22:58:00,2024-11-27,Delivered,Credit Card,Website,Jaipur,110.56
+537,97,2026-02-18 17:44:00,2026-02-18,Cancelled,Cash on Delivery,Marketplace,Jaipur,351.13
+538,411,2023-08-22 14:29:00,2023-08-22,Returned,UPI,Website,Mumbai,239.76
+539,160,2026-11-16 13:08:00,2026-11-16,Cancelled,Cash on Delivery,Marketplace,Delhi,86.1
+540,156,2023-02-28 19:52:00,2023-02-28,Delivered,Credit Card,Marketplace,Nashik,344.02
+541,158,2023-09-14 11:08:00,2023-09-14,Processing,Net Banking,Marketplace,Pune,38.87
+542,397,2025-09-18 20:27:00,2025-09-18,Delivered,UPI,Website,Jaipur,296.59
+543,241,2023-09-01 22:16:00,2023-09-01,Delivered,Debit Card,Marketplace,Mumbai,377.28
+544,401,2023-09-11 22:38:00,2023-09-11,Delivered,Credit Card,Website,Delhi,14.63
+545,75,2024-07-22 17:22:00,2024-07-22,Delivered,Cash on Delivery,Marketplace,Kolkata,120.91
+546,292,2023-05-20 09:52:00,2023-05-20,Delivered,UPI,Marketplace,Bengaluru,357.91
+547,494,2024-07-31 10:57:00,2024-07-31,Shipped,UPI,Marketplace,Pune,462.12
+548,472,2025-10-29 21:45:00,2025-10-29,Delivered,Wallet,Marketplace,Nashik,219.83
+549,491,2023-08-08 10:53:00,2023-08-08,Delivered,Net Banking,Mobile App,Bengaluru,257.13
+550,209,2023-08-20 20:20:00,2023-08-20,Delivered,UPI,Marketplace,Nashik,247.91
+551,185,2024-08-13 16:46:00,2024-08-13,Delivered,Debit Card,Mobile App,Pune,192.39
+552,234,2026-05-14 19:19:00,2026-05-14,Shipped,Net Banking,Website,Jaipur,203.64
+553,438,2025-05-26 11:54:00,2025-05-26,Delivered,Net Banking,Marketplace,Delhi,89.65
+554,346,2025-10-03 18:06:00,2025-10-03,Delivered,Cash on Delivery,Marketplace,Pune,59.61
+555,203,2025-03-31 19:37:00,2025-03-31,Processing,Wallet,Website,Pune,181.85
+556,102,2024-11-24 11:38:00,2024-11-24,Cancelled,Net Banking,Website,Bengaluru,419.05
+557,372,2025-10-19 12:48:00,2025-10-19,Shipped,Cash on Delivery,Marketplace,Hyderabad,378.15
+558,411,2026-08-11 14:22:00,2026-08-11,Delivered,Cash on Delivery,Mobile App,Ahmedabad,255.71
+559,76,2025-07-20 09:07:00,2025-07-20,Delivered,Net Banking,Website,Nashik,14.86
+560,378,2023-04-19 21:04:00,2023-04-19,Delivered,UPI,Website,Chennai,302.29
+561,168,2023-11-09 12:39:00,2023-11-09,Delivered,UPI,Marketplace,Jaipur,383.79
+562,406,2025-08-12 11:18:00,2025-08-12,Shipped,Net Banking,Marketplace,Hyderabad,271.22
+563,415,2026-01-12 16:01:00,2026-01-12,Processing,UPI,Mobile App,Pune,191.81
+564,162,2025-02-09 15:29:00,2025-02-09,Delivered,Credit Card,Marketplace,Hyderabad,442.35
+565,85,2025-10-03 14:08:00,2025-10-03,Delivered,Net Banking,Mobile App,Pune,284.43
+566,252,2026-09-13 16:43:00,2026-09-13,Delivered,Net Banking,Mobile App,Jaipur,427.18
+567,260,2023-04-25 14:16:00,2023-04-25,Delivered,Net Banking,Marketplace,Delhi,383.24
+568,146,2024-10-18 08:01:00,2024-10-18,Delivered,Credit Card,Mobile App,Delhi,404.78
+569,299,2023-02-25 20:57:00,2023-02-25,Delivered,Net Banking,Website,Chennai,172.57
+570,183,2025-04-23 13:03:00,2025-04-23,Shipped,Credit Card,Website,Hyderabad,296.27
+571,467,2026-11-10 09:55:00,2026-11-10,Delivered,Debit Card,Website,Mumbai,269.21
+572,20,2025-08-01 18:55:00,2025-08-01,Delivered,Cash on Delivery,Mobile App,Hyderabad,10.2
+573,241,2026-04-19 08:20:00,2026-04-19,Delivered,Net Banking,Mobile App,Kolkata,48.86
+574,251,2023-07-24 19:43:00,2023-07-24,Delivered,Net Banking,Marketplace,Delhi,83.31
+575,154,2025-01-14 14:12:00,2025-01-14,Delivered,UPI,Marketplace,Bengaluru,143.68
+576,25,2024-08-31 17:25:00,2024-08-31,Cancelled,Cash on Delivery,Marketplace,Pune,358.85
+577,297,2023-07-14 17:21:00,2023-07-14,Delivered,Cash on Delivery,Marketplace,Ahmedabad,213.55
+578,178,2023-06-07 18:52:00,2023-06-07,Delivered,Debit Card,Mobile App,Jaipur,156.68
+579,213,2025-04-03 12:39:00,2025-04-03,Delivered,Wallet,Marketplace,Nashik,440.45
+580,322,2025-11-23 21:11:00,2025-11-23,Delivered,Credit Card,Marketplace,Ahmedabad,133.97
+581,327,2025-12-27 20:39:00,2025-12-27,Cancelled,Net Banking,Marketplace,Mumbai,261.13
+582,187,2025-08-05 10:15:00,2025-08-05,Delivered,Wallet,Mobile App,Chennai,205.13
+583,441,2023-05-12 18:13:00,2023-05-12,Cancelled,Debit Card,Mobile App,Nashik,128.22
+584,308,2024-04-28 14:15:00,2024-04-28,Delivered,Credit Card,Website,Bengaluru,398.52
+585,159,2025-08-08 15:35:00,2025-08-08,Processing,Net Banking,Marketplace,Mumbai,101.0
+586,140,2023-10-07 08:16:00,2023-10-07,Shipped,Debit Card,Marketplace,Jaipur,87.99
+587,437,2023-03-28 19:31:00,2023-03-28,Shipped,UPI,Website,Delhi,300.8
+588,444,2023-05-11 22:26:00,2023-05-11,Returned,Wallet,Marketplace,Pune,198.45
+589,430,2023-10-15 11:07:00,2023-10-15,Delivered,Cash on Delivery,Website,Jaipur,332.11
+590,298,2025-12-11 12:31:00,2025-12-11,Returned,Credit Card,Marketplace,Pune,386.6
+591,161,2024-11-05 21:37:00,2024-11-05,Shipped,Wallet,Marketplace,Bengaluru,467.75
+592,112,2023-10-23 09:11:00,2023-10-23,Delivered,Debit Card,Mobile App,Chennai,127.15
+593,302,2023-04-25 15:34:00,2023-04-25,Delivered,UPI,Mobile App,Jaipur,211.89
+594,350,2024-05-19 12:56:00,2024-05-19,Shipped,Credit Card,Mobile App,Ahmedabad,357.84
+595,421,2024-09-23 08:41:00,2024-09-23,Processing,Cash on Delivery,Website,Mumbai,345.34
+596,404,2026-10-07 11:16:00,2026-10-07,Delivered,Debit Card,Marketplace,Delhi,451.58
+597,351,2023-09-07 16:55:00,2023-09-07,Delivered,Net Banking,Mobile App,Mumbai,454.89
+598,202,2024-06-07 12:05:00,2024-06-07,Returned,Credit Card,Mobile App,Bengaluru,429.71
+599,83,2025-06-17 18:20:00,2025-06-17,Cancelled,Wallet,Mobile App,Mumbai,137.02
+600,42,2025-10-03 15:47:00,2025-10-03,Delivered,Debit Card,Marketplace,Chennai,438.38
+601,420,2023-07-25 21:10:00,2023-07-25,Shipped,Cash on Delivery,Website,Delhi,210.44
+602,374,2026-01-26 19:20:00,2026-01-26,Delivered,UPI,Website,Nashik,315.08
+603,406,2026-08-05 10:00:00,2026-08-05,Delivered,Wallet,Mobile App,Delhi,287.9
+604,57,2023-11-20 11:33:00,2023-11-20,Shipped,Wallet,Website,Kolkata,342.88
+605,406,2024-10-16 15:30:00,2024-10-16,Cancelled,Credit Card,Mobile App,Nashik,343.73
+606,424,2024-11-01 20:18:00,2024-11-01,Delivered,Net Banking,Mobile App,Nashik,196.75
+607,194,2026-03-14 11:01:00,2026-03-14,Processing,Cash on Delivery,Marketplace,Kolkata,313.31
+608,465,2023-07-02 15:12:00,2023-07-02,Delivered,Credit Card,Website,Chennai,309.0
+609,308,2024-06-16 10:05:00,2024-06-16,Processing,Credit Card,Marketplace,Pune,7.06
+610,270,2025-06-10 20:58:00,2025-06-10,Returned,Wallet,Mobile App,Pune,112.24
+611,105,2024-01-26 21:52:00,2024-01-26,Shipped,Debit Card,Marketplace,Ahmedabad,191.04
+612,221,2024-02-28 17:13:00,2024-02-28,Processing,Debit Card,Marketplace,Bengaluru,209.17
+613,210,2023-10-26 08:18:00,2023-10-26,Processing,Credit Card,Marketplace,Ahmedabad,453.66
+614,190,2026-04-08 18:41:00,2026-04-08,Delivered,UPI,Mobile App,Nashik,435.72
+615,499,2026-11-20 14:43:00,2026-11-20,Delivered,Net Banking,Marketplace,Chennai,368.05
+616,132,2023-05-30 09:35:00,2023-05-30,Delivered,Debit Card,Website,Ahmedabad,454.11
+617,311,2026-10-05 20:38:00,2026-10-05,Shipped,UPI,Website,Hyderabad,252.27
+618,196,2024-09-11 14:42:00,2024-09-11,Delivered,Cash on Delivery,Website,Kolkata,89.69
+619,87,2025-10-28 15:59:00,2025-10-28,Delivered,Net Banking,Website,Pune,158.66
+620,272,2025-06-05 10:16:00,2025-06-05,Delivered,UPI,Website,Ahmedabad,435.84
+621,428,2024-07-29 19:23:00,2024-07-29,Returned,Debit Card,Mobile App,Kolkata,414.79
+622,475,2024-06-24 16:20:00,2024-06-24,Delivered,Credit Card,Mobile App,Ahmedabad,381.84
+623,78,2026-02-12 21:59:00,2026-02-12,Delivered,Net Banking,Website,Bengaluru,74.31
+624,118,2024-01-11 08:30:00,2024-01-11,Delivered,Wallet,Mobile App,Chennai,58.01
+625,459,2025-10-10 08:28:00,2025-10-10,Delivered,Wallet,Marketplace,Ahmedabad,228.88
+626,58,2023-10-31 09:22:00,2023-10-31,Delivered,Debit Card,Website,Nashik,374.97
+627,422,2024-07-12 17:57:00,2024-07-12,Shipped,Credit Card,Marketplace,Mumbai,263.01
+628,293,2024-01-05 14:58:00,2024-01-05,Delivered,Net Banking,Marketplace,Pune,443.68
+629,14,2024-08-05 18:43:00,2024-08-05,Delivered,Debit Card,Marketplace,Pune,418.49
+630,79,2023-03-01 09:29:00,2023-03-01,Cancelled,Wallet,Mobile App,Ahmedabad,314.18
+631,138,2026-05-01 18:00:00,2026-05-01,Delivered,UPI,Marketplace,Kolkata,475.45
+632,167,2026-03-11 10:13:00,2026-03-11,Cancelled,Wallet,Mobile App,Delhi,399.07
+633,381,2023-05-25 16:38:00,2023-05-25,Delivered,Net Banking,Mobile App,Nashik,120.04
+634,395,2025-03-27 09:01:00,2025-03-27,Cancelled,Credit Card,Mobile App,Chennai,142.47
+635,386,2026-09-01 10:07:00,2026-09-01,Delivered,Net Banking,Marketplace,Hyderabad,451.87
+636,309,2023-09-26 13:42:00,2023-09-26,Delivered,Debit Card,Marketplace,Bengaluru,244.81
+637,454,2025-03-05 15:17:00,2025-03-05,Delivered,Net Banking,Website,Chennai,405.5
+638,315,2024-01-17 14:40:00,2024-01-17,Delivered,UPI,Marketplace,Delhi,486.64
+639,347,2024-04-04 18:43:00,2024-04-04,Shipped,Net Banking,Marketplace,Jaipur,41.99
+640,240,2025-06-14 09:58:00,2025-06-14,Cancelled,Debit Card,Website,Nashik,342.16
+641,154,2024-05-24 16:27:00,2024-05-24,Delivered,UPI,Marketplace,Pune,458.65
+642,263,2023-08-09 16:27:00,2023-08-09,Delivered,Net Banking,Marketplace,Kolkata,406.41
+643,182,2024-06-05 17:05:00,2024-06-05,Shipped,UPI,Website,Ahmedabad,89.78
+644,94,2025-03-15 08:05:00,2025-03-15,Delivered,Wallet,Mobile App,Delhi,293.6
+645,233,2026-10-04 15:39:00,2026-10-04,Cancelled,Debit Card,Website,Bengaluru,92.54
+646,383,2026-05-22 12:55:00,2026-05-22,Shipped,Net Banking,Marketplace,Mumbai,2.92
+647,60,2023-01-28 10:41:00,2023-01-28,Delivered,Wallet,Mobile App,Kolkata,362.96
+648,156,2026-06-20 21:39:00,2026-06-20,Delivered,Wallet,Marketplace,Chennai,402.32
+649,45,2023-09-14 10:00:00,2023-09-14,Delivered,UPI,Marketplace,Bengaluru,429.51
+650,108,2025-09-12 18:09:00,2025-09-12,Delivered,Net Banking,Marketplace,Jaipur,95.46
+651,155,2025-08-07 10:30:00,2025-08-07,Delivered,UPI,Website,Nashik,369.39
+652,228,2025-09-20 15:01:00,2025-09-20,Cancelled,Cash on Delivery,Website,Bengaluru,147.42
+653,425,2025-03-13 08:21:00,2025-03-13,Delivered,Wallet,Marketplace,Chennai,489.74
+654,435,2025-10-12 19:37:00,2025-10-12,Delivered,Cash on Delivery,Mobile App,Mumbai,243.75
+655,249,2025-11-17 17:46:00,2025-11-17,Delivered,Wallet,Mobile App,Bengaluru,357.15
+656,271,2023-02-08 14:36:00,2023-02-08,Delivered,UPI,Mobile App,Chennai,444.57
+657,60,2025-10-10 17:41:00,2025-10-10,Delivered,Wallet,Mobile App,Mumbai,80.67
+658,372,2024-01-29 15:22:00,2024-01-29,Delivered,Cash on Delivery,Website,Kolkata,454.54
+659,174,2026-05-18 21:53:00,2026-05-18,Shipped,Net Banking,Website,Hyderabad,361.5
+660,200,2025-05-03 21:43:00,2025-05-03,Delivered,Debit Card,Mobile App,Nashik,310.92
+661,145,2026-11-15 19:05:00,2026-11-15,Shipped,Credit Card,Website,Bengaluru,78.16
+662,252,2023-07-26 20:26:00,2023-07-26,Processing,Net Banking,Mobile App,Bengaluru,104.72
+663,25,2023-02-07 13:56:00,2023-02-07,Delivered,Wallet,Website,Nashik,413.97
+664,458,2025-10-28 08:51:00,2025-10-28,Delivered,Net Banking,Website,Kolkata,113.35
+665,288,2024-04-03 15:16:00,2024-04-03,Processing,Debit Card,Website,Jaipur,133.75
+666,78,2026-11-14 21:32:00,2026-11-14,Delivered,UPI,Marketplace,Mumbai,463.32
+667,225,2025-07-25 21:48:00,2025-07-25,Delivered,UPI,Marketplace,Kolkata,391.08
+668,486,2023-07-28 21:35:00,2023-07-28,Delivered,UPI,Website,Pune,435.43
+669,467,2025-01-10 10:46:00,2025-01-10,Delivered,Net Banking,Marketplace,Ahmedabad,366.28
+670,51,2023-11-12 18:23:00,2023-11-12,Delivered,Credit Card,Website,Bengaluru,219.55
+671,213,2023-01-14 11:53:00,2023-01-14,Cancelled,Debit Card,Mobile App,Jaipur,85.63
+672,137,2025-02-01 19:48:00,2025-02-01,Delivered,Wallet,Marketplace,Bengaluru,75.81
+673,386,2025-12-20 14:50:00,2025-12-20,Delivered,Net Banking,Mobile App,Chennai,449.03
+674,488,2025-11-23 20:43:00,2025-11-23,Delivered,UPI,Mobile App,Nashik,385.08
+675,368,2025-11-25 09:05:00,2025-11-25,Delivered,Net Banking,Website,Chennai,30.73
+676,389,2023-03-17 18:59:00,2023-03-17,Delivered,Cash on Delivery,Website,Jaipur,486.33
+677,215,2025-04-03 22:43:00,2025-04-03,Shipped,Debit Card,Marketplace,Delhi,454.62
+678,5,2024-07-26 22:33:00,2024-07-26,Delivered,Credit Card,Marketplace,Chennai,223.09
+679,106,2026-01-19 17:50:00,2026-01-19,Delivered,Net Banking,Marketplace,Delhi,443.84
+680,401,2026-08-21 14:49:00,2026-08-21,Delivered,Debit Card,Website,Mumbai,268.72
+681,200,2023-09-16 16:34:00,2023-09-16,Delivered,UPI,Marketplace,Jaipur,156.13
+682,175,2026-07-25 10:01:00,2026-07-25,Delivered,Cash on Delivery,Marketplace,Hyderabad,120.67
+683,397,2024-09-14 19:27:00,2024-09-14,Processing,UPI,Marketplace,Mumbai,420.79
+684,133,2026-07-08 16:22:00,2026-07-08,Delivered,Wallet,Website,Ahmedabad,148.98
+685,378,2023-01-11 15:21:00,2023-01-11,Processing,Wallet,Marketplace,Kolkata,357.32
+686,481,2026-07-09 18:34:00,2026-07-09,Cancelled,Credit Card,Mobile App,Hyderabad,142.27
+687,402,2026-03-19 18:08:00,2026-03-19,Shipped,Cash on Delivery,Marketplace,Bengaluru,52.61
+688,265,2026-04-07 11:52:00,2026-04-07,Shipped,Net Banking,Website,Nashik,355.82
+689,425,2025-04-23 09:05:00,2025-04-23,Delivered,Credit Card,Mobile App,Bengaluru,223.08
+690,190,2026-10-18 16:25:00,2026-10-18,Delivered,Cash on Delivery,Mobile App,Hyderabad,292.15
+691,326,2025-05-17 15:44:00,2025-05-17,Returned,Net Banking,Marketplace,Chennai,411.91
+692,74,2025-11-01 10:31:00,2025-11-01,Shipped,Credit Card,Marketplace,Jaipur,431.64
+693,61,2026-11-23 11:29:00,2026-11-23,Delivered,Wallet,Website,Jaipur,184.67
+694,488,2023-09-01 17:54:00,2023-09-01,Delivered,UPI,Mobile App,Kolkata,144.8
+695,268,2023-11-10 09:23:00,2023-11-10,Delivered,Debit Card,Mobile App,Hyderabad,242.96
+696,406,2023-10-20 10:50:00,2023-10-20,Delivered,UPI,Mobile App,Hyderabad,107.79
+697,420,2025-09-28 08:07:00,2025-09-28,Delivered,UPI,Website,Chennai,240.59
+698,159,2026-03-04 15:57:00,2026-03-04,Delivered,Net Banking,Mobile App,Kolkata,66.4
+699,71,2025-10-30 18:29:00,2025-10-30,Shipped,Wallet,Mobile App,Nashik,433.17
+700,167,2023-07-02 20:39:00,2023-07-02,Shipped,Net Banking,Mobile App,Bengaluru,450.12
+701,174,2026-01-12 08:42:00,2026-01-12,Returned,Wallet,Mobile App,Pune,432.98
+702,363,2023-02-20 17:40:00,2023-02-20,Cancelled,Wallet,Mobile App,Jaipur,322.58
+703,330,2026-02-19 09:12:00,2026-02-19,Processing,Cash on Delivery,Marketplace,Mumbai,478.65
+704,268,2024-01-23 20:30:00,2024-01-23,Delivered,UPI,Website,Jaipur,89.87
+705,10,2024-07-17 20:13:00,2024-07-17,Delivered,Wallet,Marketplace,Ahmedabad,42.32
+706,274,2026-05-27 13:25:00,2026-05-27,Delivered,Net Banking,Website,Delhi,218.51
+707,213,2023-02-19 21:33:00,2023-02-19,Delivered,Debit Card,Website,Pune,489.89
+708,278,2023-12-11 12:09:00,2023-12-11,Delivered,UPI,Website,Hyderabad,476.08
+709,348,2023-12-13 08:39:00,2023-12-13,Processing,Credit Card,Website,Mumbai,149.01
+710,51,2024-10-17 10:26:00,2024-10-17,Returned,Debit Card,Mobile App,Pune,25.94
+711,123,2026-05-07 17:15:00,2026-05-07,Delivered,Cash on Delivery,Mobile App,Pune,134.64
+712,163,2025-08-09 16:26:00,2025-08-09,Delivered,UPI,Mobile App,Bengaluru,456.87
+713,10,2024-07-05 16:37:00,2024-07-05,Shipped,Credit Card,Marketplace,Nashik,152.31
+714,209,2025-07-02 09:54:00,2025-07-02,Delivered,Credit Card,Website,Delhi,270.22
+715,87,2024-05-17 16:27:00,2024-05-17,Processing,Cash on Delivery,Mobile App,Mumbai,0.5
+716,238,2026-06-25 12:41:00,2026-06-25,Processing,UPI,Website,Ahmedabad,136.65
+717,129,2026-10-24 14:22:00,2026-10-24,Cancelled,Credit Card,Marketplace,Jaipur,140.66
+718,83,2025-12-29 17:04:00,2025-12-29,Delivered,Net Banking,Marketplace,Pune,415.25
+719,372,2026-02-13 12:56:00,2026-02-13,Delivered,Cash on Delivery,Marketplace,Delhi,441.97
+720,485,2024-12-02 18:16:00,2024-12-02,Processing,Wallet,Mobile App,Hyderabad,122.96
+721,165,2024-11-30 11:29:00,2024-11-30,Processing,Debit Card,Website,Nashik,323.22
+722,2,2026-05-31 15:00:00,2026-05-31,Returned,Wallet,Website,Chennai,277.9
+723,357,2025-09-28 20:25:00,2025-09-28,Delivered,Wallet,Marketplace,Pune,269.32
+724,457,2026-10-07 15:43:00,2026-10-07,Delivered,Net Banking,Marketplace,Delhi,193.38
+725,430,2026-11-28 08:07:00,2026-11-28,Delivered,Credit Card,Mobile App,Mumbai,110.76
+726,11,2024-07-29 18:58:00,2024-07-29,Shipped,Credit Card,Website,Kolkata,312.62
+727,414,2024-03-28 11:31:00,2024-03-28,Processing,UPI,Mobile App,Ahmedabad,452.25
+728,362,2026-05-26 11:00:00,2026-05-26,Delivered,Wallet,Mobile App,Pune,434.96
+729,292,2025-10-21 15:10:00,2025-10-21,Delivered,Wallet,Marketplace,Kolkata,336.09
+730,309,2026-03-03 10:04:00,2026-03-03,Delivered,Wallet,Website,Nashik,129.81
+731,292,2024-04-11 22:33:00,2024-04-11,Shipped,Debit Card,Website,Mumbai,495.98
+732,355,2026-10-20 16:39:00,2026-10-20,Delivered,Cash on Delivery,Mobile App,Mumbai,468.95
+733,329,2026-10-10 18:03:00,2026-10-10,Cancelled,Debit Card,Mobile App,Chennai,137.02
+734,349,2025-11-27 15:31:00,2025-11-27,Delivered,UPI,Marketplace,Bengaluru,23.48
+735,471,2025-05-10 16:28:00,2025-05-10,Delivered,Net Banking,Website,Delhi,40.9
+736,293,2023-02-21 19:14:00,2023-02-21,Processing,Net Banking,Website,Bengaluru,98.44
+737,169,2024-09-28 09:40:00,2024-09-28,Delivered,UPI,Mobile App,Chennai,404.03
+738,304,2026-07-06 22:21:00,2026-07-06,Cancelled,Credit Card,Website,Ahmedabad,119.18
+739,175,2023-04-22 21:21:00,2023-04-22,Delivered,Credit Card,Website,Kolkata,309.78
+740,392,2023-07-15 18:28:00,2023-07-15,Delivered,UPI,Website,Mumbai,188.7
+741,456,2026-11-21 09:50:00,2026-11-21,Delivered,Net Banking,Website,Hyderabad,305.37
+742,222,2023-05-15 09:43:00,2023-05-15,Delivered,UPI,Mobile App,Chennai,200.84
+743,317,2025-04-21 11:55:00,2025-04-21,Delivered,Wallet,Marketplace,Mumbai,226.71
+744,238,2025-05-26 22:39:00,2025-05-26,Delivered,Debit Card,Marketplace,Mumbai,227.04
+745,169,2026-04-18 11:06:00,2026-04-18,Delivered,Cash on Delivery,Marketplace,Pune,296.44
+746,431,2024-02-01 22:36:00,2024-02-01,Delivered,Cash on Delivery,Mobile App,Delhi,210.5
+747,372,2026-06-25 15:11:00,2026-06-25,Delivered,UPI,Website,Nashik,155.83
+748,224,2025-11-16 18:48:00,2025-11-16,Delivered,Cash on Delivery,Marketplace,Nashik,73.7
+749,159,2026-05-20 13:18:00,2026-05-20,Delivered,UPI,Marketplace,Kolkata,328.84
+750,75,2023-04-28 11:32:00,2023-04-28,Cancelled,Cash on Delivery,Website,Chennai,171.91
+751,500,2024-02-15 18:58:00,2024-02-15,Delivered,UPI,Mobile App,Bengaluru,333.93
+752,356,2026-11-17 15:38:00,2026-11-17,Shipped,Cash on Delivery,Marketplace,Delhi,308.05
+753,215,2024-11-04 10:06:00,2024-11-04,Delivered,UPI,Mobile App,Bengaluru,459.98
+754,328,2024-04-01 19:14:00,2024-04-01,Delivered,Credit Card,Website,Ahmedabad,367.29
+755,488,2024-11-09 20:47:00,2024-11-09,Delivered,Net Banking,Website,Mumbai,181.41
+756,38,2025-01-02 08:35:00,2025-01-02,Delivered,Debit Card,Mobile App,Bengaluru,315.67
+757,468,2025-01-07 08:01:00,2025-01-07,Delivered,Debit Card,Website,Bengaluru,442.69
+758,369,2023-12-23 13:54:00,2023-12-23,Delivered,Credit Card,Website,Mumbai,88.04
+759,135,2023-07-27 08:53:00,2023-07-27,Shipped,Net Banking,Marketplace,Pune,169.19
+760,108,2024-09-16 15:15:00,2024-09-16,Delivered,Debit Card,Marketplace,Nashik,470.58
+761,410,2026-06-30 22:27:00,2026-06-30,Cancelled,UPI,Website,Nashik,441.36
+762,67,2024-01-24 11:34:00,2024-01-24,Delivered,Debit Card,Mobile App,Kolkata,214.77
+763,326,2024-05-15 22:02:00,2024-05-15,Shipped,Cash on Delivery,Website,Jaipur,147.09
+764,77,2024-11-02 11:03:00,2024-11-02,Delivered,Debit Card,Website,Jaipur,484.19
+765,454,2025-09-28 11:46:00,2025-09-28,Delivered,Net Banking,Marketplace,Kolkata,32.44
+766,261,2025-03-05 20:56:00,2025-03-05,Delivered,Cash on Delivery,Mobile App,Ahmedabad,259.45
+767,92,2024-10-21 19:23:00,2024-10-21,Delivered,Net Banking,Marketplace,Ahmedabad,236.88
+768,298,2025-04-01 18:58:00,2025-04-01,Cancelled,Wallet,Website,Bengaluru,109.76
+769,104,2025-07-14 21:15:00,2025-07-14,Delivered,Debit Card,Mobile App,Chennai,285.69
+770,479,2025-02-05 12:35:00,2025-02-05,Delivered,UPI,Mobile App,Ahmedabad,259.41
+771,118,2026-04-10 08:29:00,2026-04-10,Delivered,Debit Card,Mobile App,Ahmedabad,233.78
+772,210,2025-01-22 20:31:00,2025-01-22,Delivered,Net Banking,Website,Nashik,220.84
+773,136,2026-08-14 09:22:00,2026-08-14,Returned,Debit Card,Marketplace,Jaipur,273.33
+774,41,2024-07-20 22:14:00,2024-07-20,Delivered,UPI,Mobile App,Mumbai,273.01
+775,171,2024-02-07 18:21:00,2024-02-07,Delivered,Wallet,Marketplace,Hyderabad,95.32
+776,310,2023-10-10 21:48:00,2023-10-10,Shipped,Cash on Delivery,Mobile App,Mumbai,385.04
+777,145,2024-12-10 20:25:00,2024-12-10,Processing,Cash on Delivery,Marketplace,Mumbai,236.0
+778,263,2023-11-02 21:25:00,2023-11-02,Delivered,Wallet,Marketplace,Bengaluru,237.22
+779,265,2026-04-17 20:35:00,2026-04-17,Shipped,Wallet,Mobile App,Delhi,395.96
+780,161,2024-01-20 14:49:00,2024-01-20,Processing,Net Banking,Website,Ahmedabad,224.99
+781,286,2023-03-03 13:08:00,2023-03-03,Delivered,Credit Card,Mobile App,Mumbai,249.9
+782,338,2024-12-27 13:14:00,2024-12-27,Delivered,Wallet,Mobile App,Jaipur,149.82
+783,301,2023-02-17 17:50:00,2023-02-17,Delivered,Credit Card,Website,Delhi,284.1
+784,410,2026-05-19 22:38:00,2026-05-19,Delivered,Net Banking,Mobile App,Bengaluru,474.35
+785,33,2025-12-30 14:12:00,2025-12-30,Delivered,Debit Card,Marketplace,Ahmedabad,319.5
+786,156,2023-07-10 10:06:00,2023-07-10,Shipped,Credit Card,Website,Kolkata,244.31
+787,96,2024-02-12 09:58:00,2024-02-12,Processing,Debit Card,Website,Bengaluru,145.55
+788,269,2023-05-24 15:03:00,2023-05-24,Delivered,UPI,Website,Delhi,429.85
+789,211,2025-03-11 10:07:00,2025-03-11,Delivered,Net Banking,Mobile App,Pune,194.5
+790,463,2024-02-27 10:55:00,2024-02-27,Delivered,Net Banking,Marketplace,Ahmedabad,79.39
+791,295,2024-09-27 17:12:00,2024-09-27,Delivered,Wallet,Mobile App,Hyderabad,100.85
+792,74,2025-07-01 09:52:00,2025-07-01,Delivered,Credit Card,Marketplace,Delhi,455.15
+793,451,2025-10-02 15:29:00,2025-10-02,Delivered,Wallet,Website,Hyderabad,323.15
+794,471,2025-07-23 13:44:00,2025-07-23,Cancelled,Debit Card,Mobile App,Kolkata,411.71
+795,436,2023-12-25 14:15:00,2023-12-25,Delivered,Cash on Delivery,Marketplace,Chennai,228.91
+796,467,2026-09-11 10:44:00,2026-09-11,Delivered,Net Banking,Marketplace,Mumbai,119.85
+797,446,2023-11-20 12:56:00,2023-11-20,Delivered,Debit Card,Marketplace,Pune,349.02
+798,370,2024-03-20 22:31:00,2024-03-20,Delivered,Cash on Delivery,Website,Delhi,38.27
+799,54,2025-10-30 20:49:00,2025-10-30,Delivered,Net Banking,Website,Hyderabad,103.69
+800,23,2025-08-04 08:04:00,2025-08-04,Delivered,Wallet,Marketplace,Ahmedabad,190.58
+801,382,2025-03-28 21:12:00,2025-03-28,Delivered,UPI,Mobile App,Pune,354.55
+802,70,2024-10-31 18:47:00,2024-10-31,Delivered,Net Banking,Website,Pune,274.21
+803,125,2025-06-15 10:30:00,2025-06-15,Cancelled,Credit Card,Website,Mumbai,303.49
+804,91,2024-08-25 09:34:00,2024-08-25,Shipped,Credit Card,Website,Mumbai,338.69
+805,79,2025-06-21 13:11:00,2025-06-21,Delivered,UPI,Marketplace,Jaipur,108.08
+806,357,2023-04-08 21:40:00,2023-04-08,Cancelled,Wallet,Marketplace,Pune,195.31
+807,158,2025-06-28 08:38:00,2025-06-28,Delivered,Net Banking,Website,Bengaluru,187.32
+808,123,2024-02-14 09:01:00,2024-02-14,Delivered,UPI,Mobile App,Bengaluru,339.98
+809,33,2024-03-27 22:06:00,2024-03-27,Cancelled,Wallet,Website,Nashik,22.01
+810,263,2023-08-09 21:20:00,2023-08-09,Delivered,Wallet,Website,Kolkata,103.56
+811,278,2025-03-20 14:07:00,2025-03-20,Delivered,UPI,Mobile App,Delhi,86.81
+812,206,2026-09-01 13:00:00,2026-09-01,Delivered,Net Banking,Website,Pune,328.98
+813,143,2026-08-24 17:23:00,2026-08-24,Delivered,Credit Card,Mobile App,Hyderabad,383.77
+814,256,2023-07-28 19:34:00,2023-07-28,Cancelled,Cash on Delivery,Website,Hyderabad,479.52
+815,308,2024-10-26 18:44:00,2024-10-26,Delivered,Wallet,Website,Delhi,87.67
+816,390,2026-11-09 13:54:00,2026-11-09,Shipped,UPI,Mobile App,Mumbai,304.27
+817,300,2025-07-08 14:32:00,2025-07-08,Delivered,Credit Card,Marketplace,Kolkata,352.31
+818,7,2024-04-21 08:39:00,2024-04-21,Shipped,UPI,Mobile App,Bengaluru,368.96
+819,388,2024-05-13 17:05:00,2024-05-13,Delivered,Debit Card,Mobile App,Hyderabad,101.01
+820,193,2024-02-23 18:02:00,2024-02-23,Delivered,Wallet,Marketplace,Ahmedabad,369.63
+821,169,2023-10-02 12:20:00,2023-10-02,Delivered,UPI,Marketplace,Chennai,324.02
+822,148,2023-02-18 11:54:00,2023-02-18,Shipped,Debit Card,Website,Bengaluru,269.66
+823,465,2026-09-23 11:51:00,2026-09-23,Shipped,Wallet,Website,Kolkata,436.35
+824,267,2024-10-20 10:28:00,2024-10-20,Delivered,UPI,Mobile App,Pune,476.83
+825,27,2026-07-23 10:13:00,2026-07-23,Delivered,Credit Card,Marketplace,Jaipur,415.61
+826,478,2024-02-23 11:32:00,2024-02-23,Delivered,Wallet,Mobile App,Hyderabad,82.08
+827,102,2024-05-16 14:11:00,2024-05-16,Delivered,Debit Card,Mobile App,Kolkata,224.14
+828,326,2024-02-17 12:55:00,2024-02-17,Shipped,UPI,Mobile App,Chennai,188.86
+829,242,2025-06-22 14:32:00,2025-06-22,Delivered,Net Banking,Website,Ahmedabad,9.91
+830,196,2025-05-25 21:05:00,2025-05-25,Shipped,Debit Card,Marketplace,Jaipur,76.4
+831,373,2023-12-26 12:24:00,2023-12-26,Delivered,Net Banking,Mobile App,Chennai,281.07
+832,247,2023-05-28 13:08:00,2023-05-28,Shipped,Credit Card,Website,Bengaluru,2.09
+833,442,2025-10-22 19:46:00,2025-10-22,Delivered,Net Banking,Mobile App,Chennai,485.25
+834,192,2025-02-25 15:19:00,2025-02-25,Delivered,Cash on Delivery,Website,Chennai,442.5
+835,472,2023-09-12 14:59:00,2023-09-12,Delivered,Credit Card,Mobile App,Hyderabad,385.64
+836,385,2024-12-14 16:45:00,2024-12-14,Delivered,Wallet,Mobile App,Mumbai,325.45
+837,475,2025-05-18 19:15:00,2025-05-18,Delivered,UPI,Mobile App,Mumbai,348.74
+838,331,2023-10-30 12:38:00,2023-10-30,Delivered,Wallet,Website,Hyderabad,123.71
+839,297,2026-09-19 21:10:00,2026-09-19,Delivered,UPI,Marketplace,Chennai,198.83
+840,301,2023-06-14 16:58:00,2023-06-14,Delivered,Net Banking,Website,Chennai,126.44
+841,155,2025-10-22 16:42:00,2025-10-22,Returned,Cash on Delivery,Mobile App,Chennai,376.23
+842,474,2023-07-02 09:40:00,2023-07-02,Delivered,Debit Card,Website,Hyderabad,374.37
+843,477,2025-03-26 19:19:00,2025-03-26,Delivered,Credit Card,Mobile App,Mumbai,48.44
+844,397,2026-11-27 14:33:00,2026-11-27,Delivered,Debit Card,Marketplace,Chennai,85.32
+845,192,2024-01-17 19:08:00,2024-01-17,Delivered,Credit Card,Marketplace,Pune,225.33
+846,417,2024-03-11 10:12:00,2024-03-11,Delivered,Credit Card,Website,Hyderabad,491.47
+847,447,2025-04-17 15:40:00,2025-04-17,Returned,UPI,Marketplace,Nashik,39.9
+848,44,2025-02-12 09:17:00,2025-02-12,Delivered,UPI,Marketplace,Bengaluru,238.95
+849,345,2023-07-26 08:03:00,2023-07-26,Delivered,UPI,Marketplace,Kolkata,394.6
+850,22,2023-07-18 11:33:00,2023-07-18,Cancelled,Net Banking,Marketplace,Jaipur,493.45
+851,390,2024-06-28 22:31:00,2024-06-28,Delivered,Debit Card,Marketplace,Chennai,168.28
+852,350,2024-12-03 13:52:00,2024-12-03,Delivered,Debit Card,Marketplace,Chennai,189.22
+853,30,2024-12-30 21:21:00,2024-12-30,Cancelled,UPI,Mobile App,Chennai,362.61
+854,455,2023-10-12 08:38:00,2023-10-12,Delivered,Cash on Delivery,Mobile App,Bengaluru,184.21
+855,317,2026-11-06 18:55:00,2026-11-06,Delivered,Net Banking,Marketplace,Bengaluru,1.56
+856,327,2024-10-21 08:40:00,2024-10-21,Delivered,UPI,Marketplace,Delhi,338.96
+857,120,2026-05-27 15:25:00,2026-05-27,Shipped,UPI,Mobile App,Chennai,469.54
+858,483,2025-09-02 18:54:00,2025-09-02,Shipped,UPI,Marketplace,Chennai,146.93
+859,100,2023-10-21 21:33:00,2023-10-21,Cancelled,Wallet,Marketplace,Mumbai,63.93
+860,408,2023-06-28 12:53:00,2023-06-28,Shipped,Cash on Delivery,Mobile App,Nashik,448.2
+861,489,2023-08-25 15:42:00,2023-08-25,Delivered,Credit Card,Website,Nashik,376.63
+862,338,2023-07-03 09:27:00,2023-07-03,Processing,UPI,Website,Delhi,451.32
+863,393,2024-07-28 11:46:00,2024-07-28,Delivered,Net Banking,Marketplace,Pune,332.74
+864,473,2025-12-30 18:46:00,2025-12-30,Delivered,Wallet,Mobile App,Bengaluru,465.89
+865,393,2026-05-15 09:41:00,2026-05-15,Delivered,Wallet,Marketplace,Chennai,326.96
+866,402,2026-02-24 21:27:00,2026-02-24,Cancelled,Credit Card,Mobile App,Pune,145.49
+867,58,2023-07-02 13:47:00,2023-07-02,Delivered,Credit Card,Marketplace,Pune,286.42
+868,66,2024-10-03 14:36:00,2024-10-03,Shipped,Debit Card,Website,Kolkata,267.8
+869,434,2025-03-05 14:20:00,2025-03-05,Shipped,Wallet,Website,Jaipur,331.87
+870,303,2024-03-30 09:25:00,2024-03-30,Delivered,Net Banking,Mobile App,Nashik,408.07
+871,152,2024-03-24 15:43:00,2024-03-24,Delivered,Cash on Delivery,Mobile App,Nashik,373.53
+872,435,2023-03-12 17:20:00,2023-03-12,Delivered,Wallet,Website,Hyderabad,498.42
+873,362,2026-03-21 15:40:00,2026-03-21,Cancelled,Net Banking,Mobile App,Chennai,29.41
+874,415,2024-11-13 10:52:00,2024-11-13,Shipped,Wallet,Website,Mumbai,461.58
+875,398,2024-01-02 21:31:00,2024-01-02,Shipped,Debit Card,Marketplace,Nashik,495.53
+876,281,2025-03-14 13:27:00,2025-03-14,Shipped,Debit Card,Mobile App,Chennai,35.91
+877,373,2024-08-02 12:44:00,2024-08-02,Returned,Wallet,Marketplace,Chennai,48.66
+878,166,2026-04-03 21:51:00,2026-04-03,Delivered,Wallet,Mobile App,Ahmedabad,327.32
+879,296,2023-10-09 15:44:00,2023-10-09,Delivered,Credit Card,Website,Bengaluru,402.18
+880,101,2026-08-26 08:23:00,2026-08-26,Shipped,Cash on Delivery,Website,Nashik,188.28
+881,219,2026-10-23 21:10:00,2026-10-23,Returned,UPI,Mobile App,Ahmedabad,89.82
+882,27,2023-08-29 16:41:00,2023-08-29,Delivered,Net Banking,Website,Chennai,122.5
+883,61,2024-05-08 14:31:00,2024-05-08,Delivered,Cash on Delivery,Website,Chennai,387.92
+884,408,2026-10-05 18:05:00,2026-10-05,Shipped,Wallet,Mobile App,Hyderabad,316.17
+885,228,2025-01-22 08:07:00,2025-01-22,Delivered,UPI,Mobile App,Jaipur,112.47
+886,301,2026-03-19 17:30:00,2026-03-19,Delivered,Wallet,Website,Kolkata,90.55
+887,248,2026-08-13 19:27:00,2026-08-13,Delivered,Credit Card,Website,Delhi,31.75
+888,466,2026-01-05 10:25:00,2026-01-05,Cancelled,UPI,Mobile App,Jaipur,408.73
+889,402,2025-12-21 15:04:00,2025-12-21,Delivered,Cash on Delivery,Marketplace,Pune,376.75
+890,107,2026-09-10 22:07:00,2026-09-10,Delivered,Cash on Delivery,Marketplace,Nashik,2.66
+891,229,2024-10-05 09:02:00,2024-10-05,Delivered,Credit Card,Marketplace,Nashik,43.91
+892,132,2023-03-13 09:07:00,2023-03-13,Delivered,Debit Card,Marketplace,Nashik,211.53
+893,484,2026-09-09 08:15:00,2026-09-09,Delivered,Cash on Delivery,Mobile App,Jaipur,222.46
+894,296,2025-10-01 19:20:00,2025-10-01,Delivered,Debit Card,Marketplace,Jaipur,255.3
+895,353,2023-07-22 18:52:00,2023-07-22,Delivered,UPI,Website,Nashik,149.85
+896,427,2024-03-16 10:38:00,2024-03-16,Delivered,Cash on Delivery,Mobile App,Hyderabad,64.25
+897,319,2025-05-14 09:35:00,2025-05-14,Delivered,Net Banking,Marketplace,Nashik,200.03
+898,43,2024-06-04 18:27:00,2024-06-04,Processing,Credit Card,Marketplace,Bengaluru,35.28
+899,376,2024-07-05 18:44:00,2024-07-05,Delivered,Wallet,Mobile App,Kolkata,328.66
+900,421,2025-11-13 17:10:00,2025-11-13,Delivered,Credit Card,Mobile App,Chennai,189.47
+901,494,2026-05-21 11:04:00,2026-05-21,Delivered,Cash on Delivery,Website,Jaipur,203.39
+902,169,2026-08-04 09:23:00,2026-08-04,Returned,Debit Card,Website,Bengaluru,136.82
+903,51,2025-02-11 11:24:00,2025-02-11,Processing,UPI,Website,Jaipur,364.16
+904,157,2026-04-20 21:51:00,2026-04-20,Delivered,Cash on Delivery,Mobile App,Kolkata,432.7
+905,283,2024-07-09 17:06:00,2024-07-09,Returned,Credit Card,Mobile App,Chennai,90.34
+906,413,2026-10-20 20:34:00,2026-10-20,Delivered,Net Banking,Mobile App,Kolkata,63.79
+907,5,2026-11-07 16:45:00,2026-11-07,Delivered,Credit Card,Website,Chennai,283.78
+908,137,2023-04-19 22:46:00,2023-04-19,Delivered,Debit Card,Marketplace,Bengaluru,339.11
+909,215,2025-07-26 10:28:00,2025-07-26,Processing,Net Banking,Marketplace,Hyderabad,137.91
+910,220,2025-12-02 19:56:00,2025-12-02,Returned,Credit Card,Mobile App,Pune,473.73
+911,209,2024-10-02 21:05:00,2024-10-02,Delivered,UPI,Marketplace,Bengaluru,472.43
+912,85,2026-03-24 08:05:00,2026-03-24,Shipped,Cash on Delivery,Mobile App,Mumbai,481.08
+913,218,2026-10-18 16:59:00,2026-10-18,Shipped,Net Banking,Mobile App,Jaipur,342.56
+914,347,2025-12-26 19:07:00,2025-12-26,Delivered,Cash on Delivery,Website,Mumbai,357.08
+915,360,2025-12-30 19:22:00,2025-12-30,Delivered,Wallet,Marketplace,Jaipur,342.04
+916,22,2026-05-28 15:10:00,2026-05-28,Shipped,Cash on Delivery,Website,Nashik,37.56
+917,430,2023-10-01 16:22:00,2023-10-01,Processing,Net Banking,Mobile App,Chennai,85.24
+918,497,2023-08-20 13:58:00,2023-08-20,Shipped,Cash on Delivery,Website,Hyderabad,149.59
+919,151,2024-06-26 11:00:00,2024-06-26,Shipped,Cash on Delivery,Mobile App,Bengaluru,461.53
+920,476,2026-08-09 16:52:00,2026-08-09,Returned,Net Banking,Marketplace,Ahmedabad,28.75
+921,4,2026-06-14 15:21:00,2026-06-14,Delivered,UPI,Website,Delhi,445.1
+922,96,2025-04-03 13:00:00,2025-04-03,Delivered,Net Banking,Website,Pune,264.55
+923,461,2023-11-11 14:07:00,2023-11-11,Returned,UPI,Website,Hyderabad,113.05
+924,203,2025-02-05 12:23:00,2025-02-05,Delivered,Credit Card,Marketplace,Hyderabad,54.35
+925,225,2026-09-06 21:28:00,2026-09-06,Delivered,Debit Card,Marketplace,Chennai,2.91
+926,453,2024-02-11 09:12:00,2024-02-11,Delivered,Credit Card,Mobile App,Chennai,371.96
+927,462,2023-03-06 10:42:00,2023-03-06,Delivered,Net Banking,Marketplace,Hyderabad,59.4
+928,251,2026-01-31 15:51:00,2026-01-31,Shipped,Credit Card,Mobile App,Chennai,250.93
+929,473,2025-03-07 10:07:00,2025-03-07,Processing,UPI,Website,Nashik,172.06
+930,7,2026-11-02 11:03:00,2026-11-02,Shipped,Debit Card,Mobile App,Kolkata,368.72
+931,223,2025-09-10 12:18:00,2025-09-10,Delivered,Net Banking,Website,Kolkata,76.25
+932,262,2024-01-18 11:17:00,2024-01-18,Shipped,Debit Card,Marketplace,Bengaluru,333.17
+933,220,2024-02-11 15:45:00,2024-02-11,Shipped,UPI,Marketplace,Jaipur,305.55
+934,97,2026-04-25 18:40:00,2026-04-25,Delivered,UPI,Website,Chennai,19.18
+935,99,2023-10-27 14:01:00,2023-10-27,Delivered,UPI,Website,Chennai,203.65
+936,157,2026-07-21 11:14:00,2026-07-21,Delivered,Net Banking,Website,Jaipur,213.54
+937,27,2024-09-15 09:17:00,2024-09-15,Delivered,Debit Card,Marketplace,Chennai,123.48
+938,459,2023-04-08 10:02:00,2023-04-08,Delivered,Wallet,Marketplace,Delhi,105.99
+939,242,2024-07-27 22:38:00,2024-07-27,Delivered,Credit Card,Mobile App,Ahmedabad,181.79
+940,156,2023-08-17 09:42:00,2023-08-17,Delivered,Cash on Delivery,Website,Delhi,180.28
+941,415,2025-01-10 19:49:00,2025-01-10,Delivered,Cash on Delivery,Mobile App,Bengaluru,325.12
+942,108,2026-04-11 14:05:00,2026-04-11,Returned,Credit Card,Marketplace,Kolkata,60.18
+943,301,2026-09-02 21:12:00,2026-09-02,Delivered,Net Banking,Website,Pune,470.91
+944,317,2024-12-03 12:46:00,2024-12-03,Delivered,Credit Card,Marketplace,Nashik,21.91
+945,99,2025-05-06 16:45:00,2025-05-06,Delivered,Cash on Delivery,Mobile App,Delhi,224.24
+946,368,2023-08-29 22:27:00,2023-08-29,Delivered,Net Banking,Marketplace,Jaipur,395.44
+947,86,2026-05-12 12:44:00,2026-05-12,Processing,Debit Card,Website,Kolkata,30.4
+948,498,2026-11-21 11:47:00,2026-11-21,Cancelled,Net Banking,Marketplace,Jaipur,435.13
+949,498,2023-06-03 10:28:00,2023-06-03,Shipped,Net Banking,Marketplace,Chennai,200.42
+950,140,2024-02-28 10:00:00,2024-02-28,Delivered,Credit Card,Marketplace,Mumbai,439.58
+951,405,2025-11-16 15:32:00,2025-11-16,Shipped,Cash on Delivery,Mobile App,Hyderabad,426.24
+952,152,2024-07-03 16:07:00,2024-07-03,Delivered,UPI,Marketplace,Bengaluru,145.92
+953,328,2023-10-31 22:17:00,2023-10-31,Returned,Debit Card,Website,Bengaluru,494.77
+954,108,2025-12-30 09:00:00,2025-12-30,Delivered,Wallet,Marketplace,Delhi,162.28
+955,485,2026-01-29 12:46:00,2026-01-29,Delivered,Cash on Delivery,Mobile App,Delhi,492.63
+956,321,2023-01-22 21:22:00,2023-01-22,Delivered,Debit Card,Website,Hyderabad,485.8
+957,276,2026-09-08 21:49:00,2026-09-08,Returned,Cash on Delivery,Website,Chennai,472.83
+958,132,2026-07-06 18:38:00,2026-07-06,Delivered,Net Banking,Website,Delhi,134.4
+959,298,2026-07-13 20:54:00,2026-07-13,Shipped,Credit Card,Mobile App,Bengaluru,364.91
+960,223,2025-01-24 10:57:00,2025-01-24,Delivered,Net Banking,Website,Ahmedabad,92.51
+961,442,2023-12-27 11:36:00,2023-12-27,Delivered,Wallet,Website,Hyderabad,10.52
+962,84,2023-12-30 21:25:00,2023-12-30,Shipped,Credit Card,Website,Nashik,36.02
+963,126,2025-07-20 22:41:00,2025-07-20,Processing,UPI,Marketplace,Jaipur,68.65
+964,385,2023-01-25 17:06:00,2023-01-25,Delivered,UPI,Website,Mumbai,381.72
+965,330,2023-03-31 10:15:00,2023-03-31,Shipped,Debit Card,Website,Kolkata,6.75
+966,495,2023-01-20 20:06:00,2023-01-20,Delivered,Debit Card,Marketplace,Pune,101.16
+967,246,2026-02-26 22:28:00,2026-02-26,Cancelled,Debit Card,Mobile App,Ahmedabad,77.26
+968,29,2026-01-18 19:17:00,2026-01-18,Delivered,UPI,Website,Mumbai,51.41
+969,152,2023-07-30 16:56:00,2023-07-30,Cancelled,Credit Card,Website,Bengaluru,12.0
+970,219,2025-02-28 10:22:00,2025-02-28,Delivered,Credit Card,Marketplace,Chennai,343.38
+971,367,2023-08-19 15:10:00,2023-08-19,Processing,Credit Card,Website,Hyderabad,178.65
+972,316,2024-11-14 09:23:00,2024-11-14,Returned,UPI,Website,Kolkata,75.55
+973,220,2025-12-22 13:38:00,2025-12-22,Delivered,Net Banking,Website,Hyderabad,312.38
+974,147,2024-12-14 22:06:00,2024-12-14,Delivered,Net Banking,Marketplace,Delhi,466.44
+975,416,2023-06-06 20:00:00,2023-06-06,Cancelled,Credit Card,Marketplace,Nashik,160.13
+976,200,2025-07-03 19:50:00,2025-07-03,Shipped,Net Banking,Website,Pune,288.92
+977,492,2024-07-24 10:05:00,2024-07-24,Delivered,Credit Card,Website,Chennai,176.3
+978,254,2025-05-18 15:44:00,2025-05-18,Processing,Cash on Delivery,Marketplace,Delhi,69.11
+979,484,2026-09-01 22:15:00,2026-09-01,Delivered,Cash on Delivery,Mobile App,Jaipur,266.89
+980,273,2026-01-03 21:14:00,2026-01-03,Delivered,Cash on Delivery,Marketplace,Chennai,263.47
+981,398,2026-11-21 20:47:00,2026-11-21,Delivered,UPI,Website,Delhi,1.43
+982,436,2023-02-05 13:35:00,2023-02-05,Delivered,Credit Card,Website,Mumbai,455.68
+983,185,2023-10-13 12:29:00,2023-10-13,Delivered,Cash on Delivery,Mobile App,Bengaluru,105.37
+984,115,2023-04-25 19:08:00,2023-04-25,Delivered,Wallet,Marketplace,Nashik,188.73
+985,14,2026-11-26 14:23:00,2026-11-26,Delivered,UPI,Marketplace,Kolkata,36.89
+986,429,2026-05-01 21:10:00,2026-05-01,Delivered,Debit Card,Website,Pune,122.52
+987,7,2026-03-11 21:52:00,2026-03-11,Delivered,Credit Card,Mobile App,Nashik,374.05
+988,358,2024-09-05 15:26:00,2024-09-05,Shipped,Net Banking,Marketplace,Mumbai,143.38
+989,80,2023-05-03 22:41:00,2023-05-03,Delivered,Credit Card,Marketplace,Nashik,5.43
+990,427,2025-05-17 18:56:00,2025-05-17,Delivered,Wallet,Mobile App,Kolkata,250.94
+991,364,2024-04-10 14:59:00,2024-04-10,Delivered,UPI,Marketplace,Chennai,488.96
+992,65,2024-03-09 14:39:00,2024-03-09,Delivered,Net Banking,Website,Jaipur,302.54
+993,40,2026-11-19 15:30:00,2026-11-19,Delivered,Wallet,Mobile App,Chennai,82.41
+994,412,2025-01-30 18:27:00,2025-01-30,Delivered,UPI,Website,Pune,181.35
+995,399,2024-11-18 08:15:00,2024-11-18,Delivered,Cash on Delivery,Website,Pune,105.95
+996,6,2024-09-25 11:35:00,2024-09-25,Delivered,UPI,Website,Hyderabad,42.52
+997,292,2026-03-02 08:36:00,2026-03-02,Processing,Net Banking,Website,Mumbai,157.29
+998,484,2024-09-24 08:22:00,2024-09-24,Shipped,Net Banking,Marketplace,Bengaluru,157.24
+999,201,2024-12-29 10:44:00,2024-12-29,Shipped,Debit Card,Mobile App,Jaipur,50.5
+1000,414,2023-11-04 08:37:00,2023-11-04,Cancelled,Net Banking,Marketplace,Mumbai,145.06
+1001,78,2026-10-29 15:05:00,2026-10-29,Returned,UPI,Marketplace,Bengaluru,442.2
+1002,414,2026-10-27 18:09:00,2026-10-27,Shipped,Credit Card,Marketplace,Jaipur,496.14
+1003,312,2026-08-27 16:59:00,2026-08-27,Shipped,Net Banking,Website,Delhi,145.42
+1004,320,2025-06-01 08:57:00,2025-06-01,Shipped,Wallet,Mobile App,Bengaluru,104.41
+1005,313,2026-05-27 09:09:00,2026-05-27,Delivered,Net Banking,Website,Mumbai,71.31
+1006,446,2024-09-25 16:55:00,2024-09-25,Processing,UPI,Mobile App,Pune,227.4
+1007,87,2024-08-28 10:04:00,2024-08-28,Delivered,Debit Card,Mobile App,Pune,35.57
+1008,364,2025-08-01 12:30:00,2025-08-01,Processing,Net Banking,Marketplace,Nashik,469.91
+1009,498,2026-03-10 15:02:00,2026-03-10,Delivered,Debit Card,Mobile App,Chennai,428.5
+1010,470,2026-10-25 10:28:00,2026-10-25,Delivered,Cash on Delivery,Mobile App,Delhi,41.75
+1011,212,2025-11-02 15:16:00,2025-11-02,Cancelled,Wallet,Website,Kolkata,488.72
+1012,30,2024-05-16 19:52:00,2024-05-16,Delivered,Credit Card,Website,Hyderabad,187.91
+1013,292,2025-03-28 21:04:00,2025-03-28,Delivered,Net Banking,Marketplace,Pune,174.47
+1014,240,2026-08-08 16:57:00,2026-08-08,Cancelled,UPI,Website,Nashik,365.89
+1015,470,2025-03-23 20:27:00,2025-03-23,Delivered,Debit Card,Website,Delhi,171.21
+1016,310,2025-09-22 11:44:00,2025-09-22,Shipped,UPI,Mobile App,Ahmedabad,19.14
+1017,80,2025-08-20 10:40:00,2025-08-20,Delivered,Cash on Delivery,Website,Kolkata,387.1
+1018,32,2025-01-10 20:27:00,2025-01-10,Processing,Credit Card,Website,Bengaluru,434.01
+1019,488,2026-11-01 14:17:00,2026-11-01,Delivered,Credit Card,Website,Nashik,34.63
+1020,208,2023-06-17 12:55:00,2023-06-17,Shipped,Net Banking,Marketplace,Bengaluru,334.82
+1021,133,2024-01-12 21:03:00,2024-01-12,Delivered,Net Banking,Mobile App,Hyderabad,82.27
+1022,179,2025-05-08 15:30:00,2025-05-08,Delivered,Credit Card,Marketplace,Chennai,177.35
+1023,355,2026-03-14 14:52:00,2026-03-14,Delivered,Cash on Delivery,Website,Pune,361.36
+1024,297,2026-06-16 10:20:00,2026-06-16,Shipped,Wallet,Marketplace,Delhi,7.09
+1025,460,2025-07-28 22:09:00,2025-07-28,Delivered,Debit Card,Website,Chennai,131.4
+1026,370,2023-01-08 15:53:00,2023-01-08,Cancelled,Wallet,Mobile App,Kolkata,48.72
+1027,112,2024-01-20 14:44:00,2024-01-20,Delivered,Credit Card,Marketplace,Chennai,108.07
+1028,108,2024-01-27 18:36:00,2024-01-27,Processing,Debit Card,Mobile App,Mumbai,150.97
+1029,158,2025-10-25 21:55:00,2025-10-25,Delivered,Net Banking,Marketplace,Ahmedabad,207.03
+1030,181,2024-12-22 21:34:00,2024-12-22,Delivered,Debit Card,Website,Nashik,229.41
+1031,192,2023-12-29 16:38:00,2023-12-29,Delivered,Net Banking,Mobile App,Hyderabad,422.55
+1032,353,2026-10-25 14:40:00,2026-10-25,Delivered,Cash on Delivery,Website,Pune,402.97
+1033,54,2023-07-03 18:01:00,2023-07-03,Delivered,Net Banking,Website,Ahmedabad,374.97
+1034,320,2026-01-20 09:40:00,2026-01-20,Delivered,Cash on Delivery,Website,Hyderabad,425.85
+1035,109,2024-04-01 20:29:00,2024-04-01,Delivered,UPI,Website,Ahmedabad,475.28
+1036,180,2025-08-08 14:58:00,2025-08-08,Cancelled,Wallet,Marketplace,Chennai,3.8
+1037,192,2024-04-03 16:18:00,2024-04-03,Delivered,Wallet,Mobile App,Hyderabad,419.24
+1038,408,2025-04-29 18:15:00,2025-04-29,Delivered,Net Banking,Website,Mumbai,13.12
+1039,405,2025-02-05 21:52:00,2025-02-05,Delivered,Wallet,Marketplace,Delhi,167.54
+1040,492,2026-03-17 14:15:00,2026-03-17,Delivered,Net Banking,Website,Kolkata,322.22
+1041,425,2023-04-16 20:59:00,2023-04-16,Delivered,Credit Card,Marketplace,Chennai,488.68
+1042,89,2025-04-05 22:20:00,2025-04-05,Delivered,Net Banking,Website,Pune,355.01
+1043,65,2025-10-29 09:40:00,2025-10-29,Delivered,Net Banking,Marketplace,Hyderabad,418.67
+1044,82,2024-10-22 11:05:00,2024-10-22,Delivered,Net Banking,Website,Kolkata,76.52
+1045,317,2026-01-18 22:05:00,2026-01-18,Delivered,UPI,Marketplace,Nashik,491.71
+1046,325,2026-07-17 20:22:00,2026-07-17,Delivered,Wallet,Website,Hyderabad,96.91
+1047,431,2024-05-17 19:49:00,2024-05-17,Cancelled,Net Banking,Mobile App,Mumbai,137.48
+1048,479,2023-10-22 18:01:00,2023-10-22,Delivered,Cash on Delivery,Website,Pune,229.56
+1049,306,2023-09-09 09:09:00,2023-09-09,Delivered,Credit Card,Website,Pune,247.12
+1050,186,2024-03-01 14:06:00,2024-03-01,Delivered,UPI,Mobile App,Pune,243.26
+1051,321,2023-06-06 11:43:00,2023-06-06,Delivered,Debit Card,Marketplace,Ahmedabad,404.27
+1052,93,2024-09-03 08:57:00,2024-09-03,Delivered,Cash on Delivery,Marketplace,Kolkata,427.4
+1053,61,2024-12-03 13:30:00,2024-12-03,Processing,Cash on Delivery,Marketplace,Mumbai,79.19
+1054,380,2024-06-05 22:07:00,2024-06-05,Delivered,UPI,Marketplace,Mumbai,259.0
+1055,390,2023-11-09 11:55:00,2023-11-09,Delivered,Credit Card,Website,Delhi,69.28
+1056,43,2026-11-17 10:17:00,2026-11-17,Delivered,Credit Card,Website,Delhi,354.04
+1057,334,2024-08-25 15:47:00,2024-08-25,Cancelled,Net Banking,Marketplace,Chennai,461.17
+1058,129,2023-12-21 11:43:00,2023-12-21,Cancelled,Wallet,Mobile App,Chennai,51.45
+1059,407,2026-04-18 12:10:00,2026-04-18,Cancelled,Wallet,Mobile App,Chennai,441.43
+1060,217,2026-05-06 19:17:00,2026-05-06,Cancelled,Cash on Delivery,Website,Kolkata,191.52
+1061,103,2026-03-07 13:23:00,2026-03-07,Returned,UPI,Mobile App,Nashik,444.72
+1062,491,2025-11-13 12:37:00,2025-11-13,Delivered,Cash on Delivery,Marketplace,Jaipur,176.13
+1063,16,2023-08-23 10:51:00,2023-08-23,Delivered,Credit Card,Mobile App,Bengaluru,36.32
+1064,337,2025-01-31 13:09:00,2025-01-31,Shipped,UPI,Website,Delhi,344.15
+1065,368,2024-11-04 11:29:00,2024-11-04,Delivered,Debit Card,Website,Jaipur,33.12
+1066,146,2026-05-17 11:33:00,2026-05-17,Delivered,Cash on Delivery,Mobile App,Kolkata,473.14
+1067,414,2026-10-06 09:36:00,2026-10-06,Returned,Net Banking,Marketplace,Chennai,158.89
+1068,164,2024-02-10 11:03:00,2024-02-10,Cancelled,Net Banking,Website,Hyderabad,210.62
+1069,64,2025-07-16 10:38:00,2025-07-16,Delivered,Net Banking,Website,Kolkata,10.63
+1070,10,2026-08-11 20:54:00,2026-08-11,Delivered,UPI,Mobile App,Hyderabad,65.53
+1071,496,2025-04-04 08:57:00,2025-04-04,Delivered,Cash on Delivery,Website,Delhi,322.39
+1072,36,2025-08-20 09:53:00,2025-08-20,Cancelled,Wallet,Mobile App,Hyderabad,158.59
+1073,178,2025-03-30 09:35:00,2025-03-30,Shipped,Net Banking,Marketplace,Mumbai,196.66
+1074,357,2025-07-19 15:54:00,2025-07-19,Delivered,UPI,Mobile App,Kolkata,51.37
+1075,115,2023-04-08 21:00:00,2023-04-08,Delivered,Debit Card,Marketplace,Chennai,113.17
+1076,46,2024-01-27 19:57:00,2024-01-27,Cancelled,Cash on Delivery,Website,Mumbai,129.84
+1077,402,2023-03-30 09:03:00,2023-03-30,Processing,UPI,Mobile App,Delhi,343.96
+1078,406,2025-02-16 12:44:00,2025-02-16,Delivered,Credit Card,Marketplace,Ahmedabad,59.95
+1079,164,2023-10-31 20:37:00,2023-10-31,Returned,Net Banking,Marketplace,Ahmedabad,334.12
+1080,268,2025-12-16 11:36:00,2025-12-16,Delivered,Net Banking,Mobile App,Delhi,386.32
+1081,248,2024-04-07 09:16:00,2024-04-07,Shipped,Wallet,Website,Delhi,279.26
+1082,447,2024-05-11 18:41:00,2024-05-11,Shipped,Credit Card,Marketplace,Pune,37.57
+1083,254,2023-05-04 11:00:00,2023-05-04,Shipped,Net Banking,Mobile App,Bengaluru,243.82
+1084,175,2024-03-03 21:37:00,2024-03-03,Shipped,Cash on Delivery,Mobile App,Hyderabad,354.26
+1085,336,2023-11-12 21:32:00,2023-11-12,Delivered,Credit Card,Website,Delhi,192.79
+1086,232,2026-06-24 16:12:00,2026-06-24,Shipped,Credit Card,Website,Hyderabad,211.55
+1087,352,2024-09-21 21:36:00,2024-09-21,Delivered,Credit Card,Mobile App,Pune,372.51
+1088,124,2023-02-03 22:29:00,2023-02-03,Delivered,UPI,Mobile App,Jaipur,226.32
+1089,136,2023-08-31 22:35:00,2023-08-31,Delivered,Net Banking,Website,Nashik,198.46
+1090,221,2025-11-06 13:03:00,2025-11-06,Delivered,Debit Card,Website,Mumbai,324.31
+1091,375,2025-05-15 11:18:00,2025-05-15,Delivered,Credit Card,Marketplace,Hyderabad,264.78
+1092,253,2025-11-28 14:06:00,2025-11-28,Shipped,Wallet,Website,Pune,109.79
+1093,28,2023-03-15 17:17:00,2023-03-15,Delivered,Cash on Delivery,Website,Hyderabad,113.23
+1094,318,2025-04-08 14:25:00,2025-04-08,Delivered,Wallet,Marketplace,Hyderabad,247.59
+1095,88,2024-02-21 13:40:00,2024-02-21,Delivered,Cash on Delivery,Mobile App,Mumbai,47.12
+1096,258,2026-06-28 15:47:00,2026-06-28,Delivered,Wallet,Website,Nashik,157.56
+1097,36,2023-12-08 10:21:00,2023-12-08,Returned,Credit Card,Website,Ahmedabad,213.96
+1098,11,2023-12-30 12:56:00,2023-12-30,Delivered,Wallet,Website,Kolkata,176.07
+1099,243,2026-04-09 08:31:00,2026-04-09,Cancelled,Net Banking,Website,Mumbai,409.46
+1100,291,2026-10-24 12:53:00,2026-10-24,Delivered,Cash on Delivery,Website,Nashik,387.63
+1101,52,2024-09-15 20:47:00,2024-09-15,Delivered,Net Banking,Marketplace,Delhi,494.9
+1102,132,2026-09-20 15:16:00,2026-09-20,Delivered,UPI,Mobile App,Hyderabad,355.08
+1103,457,2025-11-26 20:42:00,2025-11-26,Cancelled,Cash on Delivery,Mobile App,Pune,134.97
+1104,266,2026-08-03 08:09:00,2026-08-03,Processing,Credit Card,Marketplace,Nashik,178.6
+1105,16,2024-05-15 17:47:00,2024-05-15,Shipped,Net Banking,Mobile App,Bengaluru,372.18
+1106,100,2025-02-12 18:06:00,2025-02-12,Processing,Wallet,Marketplace,Jaipur,449.61
+1107,231,2025-12-15 10:16:00,2025-12-15,Returned,Debit Card,Mobile App,Chennai,294.57
+1108,484,2024-07-19 12:12:00,2024-07-19,Delivered,Cash on Delivery,Marketplace,Delhi,417.09
+1109,63,2025-06-06 20:29:00,2025-06-06,Delivered,Debit Card,Mobile App,Pune,484.73
+1110,256,2026-11-04 10:29:00,2026-11-04,Shipped,Cash on Delivery,Mobile App,Kolkata,279.07
+1111,84,2024-09-13 15:18:00,2024-09-13,Delivered,Debit Card,Website,Ahmedabad,20.48
+1112,145,2026-04-29 09:03:00,2026-04-29,Delivered,UPI,Mobile App,Delhi,330.13
+1113,1,2023-04-13 12:08:00,2023-04-13,Delivered,Debit Card,Marketplace,Jaipur,77.52
+1114,45,2024-07-08 10:46:00,2024-07-08,Delivered,Cash on Delivery,Website,Hyderabad,109.43
+1115,243,2024-12-27 11:51:00,2024-12-27,Shipped,Net Banking,Mobile App,Chennai,483.45
+1116,51,2024-06-19 22:19:00,2024-06-19,Delivered,Credit Card,Marketplace,Chennai,339.46
+1117,166,2026-03-30 10:43:00,2026-03-30,Shipped,Debit Card,Website,Chennai,277.14
+1118,155,2024-09-16 09:19:00,2024-09-16,Delivered,Wallet,Mobile App,Jaipur,91.69
+1119,401,2025-06-13 09:08:00,2025-06-13,Delivered,Wallet,Mobile App,Jaipur,467.44
+1120,365,2025-01-02 15:22:00,2025-01-02,Delivered,Net Banking,Mobile App,Ahmedabad,13.84
+1121,287,2023-02-24 20:26:00,2023-02-24,Delivered,Credit Card,Marketplace,Hyderabad,393.32
+1122,298,2025-11-14 13:08:00,2025-11-14,Delivered,Cash on Delivery,Mobile App,Mumbai,377.67
+1123,202,2023-09-15 14:42:00,2023-09-15,Delivered,Cash on Delivery,Mobile App,Mumbai,42.33
+1124,139,2026-08-23 09:21:00,2026-08-23,Delivered,Debit Card,Marketplace,Ahmedabad,345.3
+1125,443,2023-05-05 09:47:00,2023-05-05,Delivered,Cash on Delivery,Marketplace,Mumbai,350.79
+1126,265,2023-10-23 16:47:00,2023-10-23,Processing,Credit Card,Website,Nashik,150.45
+1127,160,2023-01-14 20:31:00,2023-01-14,Delivered,Credit Card,Website,Pune,0.02
+1128,310,2023-09-05 16:06:00,2023-09-05,Delivered,UPI,Mobile App,Mumbai,416.36
+1129,228,2025-03-11 08:59:00,2025-03-11,Delivered,Net Banking,Mobile App,Nashik,410.14
+1130,431,2026-01-24 12:52:00,2026-01-24,Delivered,Net Banking,Marketplace,Kolkata,61.6
+1131,75,2026-07-26 08:11:00,2026-07-26,Delivered,Wallet,Marketplace,Bengaluru,85.39
+1132,380,2026-01-24 11:30:00,2026-01-24,Delivered,Debit Card,Marketplace,Pune,479.55
+1133,253,2025-01-22 18:17:00,2025-01-22,Delivered,Wallet,Website,Ahmedabad,208.45
+1134,218,2023-10-31 08:18:00,2023-10-31,Delivered,Cash on Delivery,Mobile App,Mumbai,290.27
+1135,18,2026-08-14 18:57:00,2026-08-14,Delivered,Net Banking,Website,Delhi,481.4
+1136,240,2025-07-27 12:00:00,2025-07-27,Processing,Debit Card,Marketplace,Jaipur,105.39
+1137,463,2025-12-11 14:32:00,2025-12-11,Delivered,Wallet,Website,Delhi,327.97
+1138,289,2024-11-25 15:45:00,2024-11-25,Cancelled,Credit Card,Mobile App,Hyderabad,461.74
+1139,35,2026-08-14 15:24:00,2026-08-14,Processing,Cash on Delivery,Marketplace,Nashik,288.02
+1140,475,2025-11-04 20:42:00,2025-11-04,Delivered,Credit Card,Marketplace,Delhi,294.43
+1141,298,2024-12-13 17:39:00,2024-12-13,Cancelled,UPI,Website,Mumbai,426.02
+1142,82,2024-04-19 09:42:00,2024-04-19,Delivered,Wallet,Mobile App,Delhi,379.95
+1143,396,2024-04-29 09:57:00,2024-04-29,Returned,Wallet,Mobile App,Chennai,461.19
+1144,32,2026-06-07 12:07:00,2026-06-07,Delivered,Wallet,Website,Ahmedabad,381.68
+1145,311,2026-07-16 21:01:00,2026-07-16,Returned,Debit Card,Website,Ahmedabad,188.81
+1146,327,2026-03-21 16:12:00,2026-03-21,Delivered,Net Banking,Mobile App,Hyderabad,112.75
+1147,380,2023-11-28 14:52:00,2023-11-28,Delivered,Credit Card,Website,Kolkata,12.12
+1148,492,2026-10-01 09:13:00,2026-10-01,Delivered,Credit Card,Website,Delhi,387.19
+1149,291,2026-01-24 21:04:00,2026-01-24,Delivered,Wallet,Marketplace,Jaipur,248.09
+1150,427,2024-02-29 17:52:00,2024-02-29,Delivered,Debit Card,Mobile App,Kolkata,449.88
+1151,437,2023-10-10 20:04:00,2023-10-10,Delivered,Wallet,Mobile App,Pune,284.58
+1152,66,2025-11-25 12:06:00,2025-11-25,Delivered,Credit Card,Website,Kolkata,270.27
+1153,12,2024-04-03 21:18:00,2024-04-03,Returned,Debit Card,Mobile App,Delhi,33.98
+1154,447,2023-11-20 12:04:00,2023-11-20,Delivered,Credit Card,Marketplace,Kolkata,250.02
+1155,205,2026-06-20 08:34:00,2026-06-20,Shipped,UPI,Marketplace,Ahmedabad,468.46
+1156,135,2026-08-30 08:02:00,2026-08-30,Delivered,Debit Card,Website,Delhi,444.01
+1157,31,2023-10-13 11:35:00,2023-10-13,Cancelled,Debit Card,Marketplace,Mumbai,117.81
+1158,38,2026-02-28 22:39:00,2026-02-28,Shipped,UPI,Mobile App,Pune,474.95
+1159,307,2026-06-08 22:05:00,2026-06-08,Returned,Net Banking,Website,Hyderabad,361.66
+1160,54,2023-03-14 15:32:00,2023-03-14,Delivered,Debit Card,Mobile App,Ahmedabad,151.71
+1161,436,2024-04-11 08:59:00,2024-04-11,Delivered,Credit Card,Marketplace,Kolkata,430.15
+1162,350,2026-11-01 19:01:00,2026-11-01,Delivered,UPI,Mobile App,Chennai,347.72
+1163,221,2025-05-24 16:08:00,2025-05-24,Delivered,UPI,Marketplace,Delhi,175.89
+1164,176,2025-06-13 22:03:00,2025-06-13,Delivered,UPI,Marketplace,Mumbai,113.56
+1165,383,2026-01-03 17:02:00,2026-01-03,Processing,UPI,Marketplace,Bengaluru,406.31
+1166,40,2023-04-27 10:28:00,2023-04-27,Delivered,UPI,Mobile App,Delhi,301.21
+1167,456,2024-05-15 12:08:00,2024-05-15,Delivered,Net Banking,Marketplace,Pune,328.3
+1168,40,2024-05-27 16:13:00,2024-05-27,Delivered,Wallet,Mobile App,Bengaluru,221.77
+1169,155,2025-01-21 20:35:00,2025-01-21,Delivered,Wallet,Website,Jaipur,446.49
+1170,164,2026-11-30 16:32:00,2026-11-30,Delivered,Debit Card,Mobile App,Kolkata,243.1
+1171,41,2024-02-21 22:08:00,2024-02-21,Cancelled,Cash on Delivery,Website,Hyderabad,370.95
+1172,108,2023-09-09 13:46:00,2023-09-09,Cancelled,Credit Card,Website,Bengaluru,349.17
+1173,333,2025-07-18 09:01:00,2025-07-18,Delivered,UPI,Mobile App,Hyderabad,294.12
+1174,154,2023-06-23 08:17:00,2023-06-23,Cancelled,Net Banking,Mobile App,Mumbai,431.39
+1175,197,2025-06-28 08:14:00,2025-06-28,Delivered,Credit Card,Marketplace,Chennai,266.25
+1176,339,2024-09-16 08:34:00,2024-09-16,Shipped,UPI,Marketplace,Delhi,461.35
+1177,465,2024-06-21 20:48:00,2024-06-21,Delivered,UPI,Mobile App,Kolkata,217.04
+1178,219,2023-04-27 20:06:00,2023-04-27,Delivered,Wallet,Marketplace,Hyderabad,429.26
+1179,481,2025-12-31 15:27:00,2025-12-31,Delivered,Cash on Delivery,Marketplace,Hyderabad,81.27
+1180,196,2025-08-15 19:59:00,2025-08-15,Delivered,UPI,Mobile App,Hyderabad,42.77
+1181,128,2026-01-16 12:21:00,2026-01-16,Delivered,UPI,Marketplace,Hyderabad,180.85
+1182,338,2024-05-28 20:41:00,2024-05-28,Cancelled,Cash on Delivery,Website,Pune,153.45
+1183,339,2024-10-19 21:16:00,2024-10-19,Cancelled,Net Banking,Mobile App,Mumbai,219.95
+1184,239,2023-03-17 13:30:00,2023-03-17,Delivered,Cash on Delivery,Website,Chennai,29.29
+1185,481,2023-06-12 12:57:00,2023-06-12,Delivered,Debit Card,Website,Ahmedabad,89.9
+1186,393,2024-07-19 12:55:00,2024-07-19,Delivered,Credit Card,Marketplace,Nashik,73.45
+1187,317,2026-09-05 08:14:00,2026-09-05,Delivered,UPI,Website,Jaipur,430.29
+1188,297,2024-10-11 08:35:00,2024-10-11,Shipped,UPI,Marketplace,Hyderabad,487.64
+1189,9,2026-10-21 21:54:00,2026-10-21,Cancelled,Cash on Delivery,Marketplace,Mumbai,300.29
+1190,180,2023-08-12 09:32:00,2023-08-12,Delivered,Cash on Delivery,Website,Bengaluru,102.02
+1191,293,2025-01-30 21:52:00,2025-01-30,Shipped,UPI,Marketplace,Chennai,437.93
+1192,74,2023-02-20 13:38:00,2023-02-20,Shipped,Debit Card,Mobile App,Delhi,235.34
+1193,499,2024-08-25 17:01:00,2024-08-25,Delivered,UPI,Mobile App,Nashik,455.94
+1194,14,2023-08-06 17:13:00,2023-08-06,Cancelled,Cash on Delivery,Marketplace,Jaipur,391.73
+1195,365,2024-12-05 11:24:00,2024-12-05,Cancelled,UPI,Marketplace,Nashik,190.54
+1196,333,2023-06-10 09:59:00,2023-06-10,Processing,Cash on Delivery,Marketplace,Kolkata,315.16
+1197,376,2025-05-06 16:46:00,2025-05-06,Delivered,Cash on Delivery,Website,Kolkata,236.16
+1198,269,2025-12-01 15:20:00,2025-12-01,Delivered,Cash on Delivery,Mobile App,Bengaluru,164.34
+1199,410,2025-01-11 11:29:00,2025-01-11,Delivered,UPI,Marketplace,Bengaluru,222.5
+1200,491,2025-04-19 13:05:00,2025-04-19,Delivered,Cash on Delivery,Website,Delhi,326.66
+1201,310,2024-04-16 15:50:00,2024-04-16,Delivered,Cash on Delivery,Website,Jaipur,122.47
+1202,466,2025-04-14 18:37:00,2025-04-14,Shipped,Cash on Delivery,Mobile App,Hyderabad,170.79
+1203,61,2023-06-16 14:26:00,2023-06-16,Delivered,Credit Card,Marketplace,Ahmedabad,316.31
+1204,396,2024-02-10 22:11:00,2024-02-10,Cancelled,UPI,Website,Pune,209.31
+1205,392,2026-02-09 19:59:00,2026-02-09,Delivered,UPI,Website,Mumbai,416.93
+1206,13,2026-11-14 10:04:00,2026-11-14,Delivered,Cash on Delivery,Mobile App,Chennai,177.18
+1207,206,2026-11-28 16:15:00,2026-11-28,Shipped,UPI,Mobile App,Delhi,295.74
+1208,316,2023-08-09 19:02:00,2023-08-09,Delivered,Debit Card,Mobile App,Chennai,315.42
+1209,380,2025-06-11 12:48:00,2025-06-11,Delivered,Credit Card,Marketplace,Nashik,361.85
+1210,302,2025-11-09 09:09:00,2025-11-09,Returned,Cash on Delivery,Marketplace,Delhi,336.95
+1211,233,2025-02-15 13:28:00,2025-02-15,Delivered,Wallet,Marketplace,Hyderabad,472.38
+1212,50,2024-04-20 12:31:00,2024-04-20,Delivered,Cash on Delivery,Marketplace,Jaipur,289.91
+1213,433,2025-05-23 12:20:00,2025-05-23,Delivered,Credit Card,Website,Mumbai,406.99
+1214,377,2024-03-07 14:33:00,2024-03-07,Delivered,Cash on Delivery,Mobile App,Pune,173.67
+1215,85,2023-08-31 12:17:00,2023-08-31,Delivered,Credit Card,Website,Hyderabad,469.6
+1216,133,2026-05-26 20:06:00,2026-05-26,Returned,Wallet,Mobile App,Nashik,47.99
+1217,283,2025-11-07 20:10:00,2025-11-07,Delivered,UPI,Marketplace,Jaipur,399.5
+1218,4,2025-09-27 21:52:00,2025-09-27,Delivered,Credit Card,Mobile App,Kolkata,213.25
+1219,228,2025-12-02 10:53:00,2025-12-02,Delivered,UPI,Marketplace,Pune,222.2
+1220,222,2025-10-07 12:05:00,2025-10-07,Cancelled,Debit Card,Marketplace,Pune,484.22
+1221,412,2023-06-11 19:50:00,2023-06-11,Delivered,UPI,Mobile App,Nashik,253.53
+1222,142,2025-07-17 18:47:00,2025-07-17,Delivered,UPI,Marketplace,Delhi,446.14
+1223,20,2025-06-06 09:59:00,2025-06-06,Shipped,Cash on Delivery,Mobile App,Bengaluru,420.72
+1224,339,2026-07-06 08:40:00,2026-07-06,Delivered,Credit Card,Website,Kolkata,188.1
+1225,483,2024-03-26 18:12:00,2024-03-26,Delivered,Credit Card,Mobile App,Nashik,366.78
+1226,145,2023-09-27 11:40:00,2023-09-27,Cancelled,Cash on Delivery,Marketplace,Bengaluru,1.6
+1227,35,2025-10-01 16:39:00,2025-10-01,Delivered,Credit Card,Website,Chennai,343.99
+1228,315,2025-02-17 18:37:00,2025-02-17,Delivered,Debit Card,Mobile App,Jaipur,328.47
+1229,93,2024-09-06 21:14:00,2024-09-06,Cancelled,Wallet,Mobile App,Ahmedabad,398.37
+1230,201,2026-05-09 13:34:00,2026-05-09,Delivered,UPI,Website,Pune,481.46
+1231,460,2024-08-11 14:28:00,2024-08-11,Delivered,Wallet,Mobile App,Pune,88.1
+1232,490,2024-10-15 18:07:00,2024-10-15,Delivered,Net Banking,Marketplace,Nashik,386.84
+1233,248,2025-09-28 17:26:00,2025-09-28,Shipped,UPI,Mobile App,Hyderabad,253.74
+1234,456,2025-04-17 08:35:00,2025-04-17,Shipped,Debit Card,Marketplace,Delhi,205.61
+1235,415,2025-06-24 14:25:00,2025-06-24,Delivered,UPI,Mobile App,Ahmedabad,364.09
+1236,174,2026-07-27 21:02:00,2026-07-27,Delivered,Net Banking,Website,Kolkata,437.81
+1237,275,2024-02-27 20:40:00,2024-02-27,Delivered,Cash on Delivery,Marketplace,Delhi,64.61
+1238,277,2023-02-10 19:01:00,2023-02-10,Cancelled,UPI,Marketplace,Delhi,456.11
+1239,393,2026-02-06 09:41:00,2026-02-06,Delivered,Credit Card,Mobile App,Jaipur,99.22
+1240,81,2026-01-02 14:55:00,2026-01-02,Shipped,Debit Card,Website,Delhi,165.75
+1241,111,2026-02-06 19:15:00,2026-02-06,Processing,UPI,Website,Jaipur,51.26
+1242,204,2025-09-20 08:10:00,2025-09-20,Delivered,UPI,Website,Bengaluru,16.89
+1243,384,2023-09-11 21:50:00,2023-09-11,Delivered,Net Banking,Website,Hyderabad,430.99
+1244,40,2023-06-01 16:46:00,2023-06-01,Shipped,Wallet,Mobile App,Mumbai,7.37
+1245,426,2026-01-14 17:58:00,2026-01-14,Delivered,Wallet,Marketplace,Chennai,97.14
+1246,311,2024-10-01 20:20:00,2024-10-01,Delivered,Wallet,Website,Hyderabad,137.02
+1247,104,2023-07-24 12:41:00,2023-07-24,Delivered,Net Banking,Mobile App,Chennai,46.53
+1248,496,2025-04-12 16:17:00,2025-04-12,Delivered,Wallet,Marketplace,Jaipur,122.31
+1249,9,2025-10-14 19:25:00,2025-10-14,Processing,Cash on Delivery,Marketplace,Pune,226.14
+1250,296,2023-02-20 14:49:00,2023-02-20,Delivered,Debit Card,Mobile App,Kolkata,54.47
+1251,160,2024-11-11 10:51:00,2024-11-11,Delivered,UPI,Website,Jaipur,84.63
+1252,443,2025-09-30 17:15:00,2025-09-30,Delivered,Net Banking,Marketplace,Ahmedabad,261.7
+1253,430,2026-03-06 20:14:00,2026-03-06,Delivered,Net Banking,Mobile App,Chennai,155.73
+1254,173,2023-11-05 08:20:00,2023-11-05,Shipped,Cash on Delivery,Mobile App,Mumbai,134.07
+1255,108,2026-02-25 20:31:00,2026-02-25,Delivered,Debit Card,Marketplace,Bengaluru,160.92
+1256,363,2025-09-16 16:35:00,2025-09-16,Cancelled,Wallet,Website,Pune,212.85
+1257,40,2025-02-08 10:48:00,2025-02-08,Delivered,Cash on Delivery,Marketplace,Pune,83.1
+1258,225,2023-08-21 08:56:00,2023-08-21,Delivered,Credit Card,Marketplace,Jaipur,243.6
+1259,384,2026-01-25 14:25:00,2026-01-25,Delivered,UPI,Mobile App,Hyderabad,359.97
+1260,451,2026-10-17 12:33:00,2026-10-17,Delivered,Debit Card,Marketplace,Nashik,70.76
+1261,268,2026-11-03 11:51:00,2026-11-03,Delivered,Wallet,Mobile App,Jaipur,302.26
+1262,242,2025-08-05 11:59:00,2025-08-05,Delivered,Wallet,Marketplace,Nashik,82.12
+1263,367,2025-08-28 08:20:00,2025-08-28,Delivered,Credit Card,Mobile App,Pune,496.66
+1264,3,2024-09-30 19:12:00,2024-09-30,Delivered,UPI,Marketplace,Ahmedabad,165.52
+1265,32,2026-07-03 15:38:00,2026-07-03,Delivered,Debit Card,Marketplace,Jaipur,441.67
+1266,177,2026-07-11 08:59:00,2026-07-11,Delivered,Debit Card,Mobile App,Kolkata,364.66
+1267,189,2026-07-02 20:25:00,2026-07-02,Returned,Cash on Delivery,Marketplace,Bengaluru,38.74
+1268,79,2023-07-30 19:13:00,2023-07-30,Delivered,Debit Card,Marketplace,Pune,63.35
+1269,268,2026-04-17 18:49:00,2026-04-17,Delivered,Cash on Delivery,Marketplace,Kolkata,138.62
+1270,414,2026-06-15 18:58:00,2026-06-15,Delivered,Credit Card,Website,Bengaluru,494.54
+1271,47,2026-06-13 10:09:00,2026-06-13,Delivered,UPI,Mobile App,Pune,447.98
+1272,27,2023-10-08 16:51:00,2023-10-08,Delivered,Wallet,Mobile App,Delhi,151.28
+1273,390,2023-08-29 11:35:00,2023-08-29,Delivered,Net Banking,Marketplace,Ahmedabad,177.5
+1274,430,2025-12-05 13:33:00,2025-12-05,Delivered,Cash on Delivery,Website,Nashik,472.74
+1275,427,2024-07-22 19:09:00,2024-07-22,Cancelled,Cash on Delivery,Mobile App,Ahmedabad,347.55
+1276,129,2026-11-04 09:35:00,2026-11-04,Returned,Wallet,Mobile App,Nashik,12.65
+1277,188,2025-08-12 20:42:00,2025-08-12,Delivered,Net Banking,Website,Kolkata,279.9
+1278,472,2024-01-27 14:23:00,2024-01-27,Delivered,Wallet,Website,Bengaluru,221.04
+1279,270,2024-02-04 08:37:00,2024-02-04,Delivered,UPI,Mobile App,Hyderabad,251.4
+1280,7,2026-05-27 12:02:00,2026-05-27,Delivered,Wallet,Mobile App,Chennai,21.96
+1281,357,2024-06-02 12:40:00,2024-06-02,Delivered,Cash on Delivery,Website,Ahmedabad,498.62
+1282,324,2025-07-19 15:11:00,2025-07-19,Delivered,Wallet,Marketplace,Pune,19.1
+1283,15,2026-06-09 22:45:00,2026-06-09,Delivered,Wallet,Website,Nashik,41.41
+1284,428,2023-09-02 08:28:00,2023-09-02,Delivered,UPI,Mobile App,Pune,428.95
+1285,143,2024-02-02 18:39:00,2024-02-02,Shipped,Debit Card,Marketplace,Delhi,448.87
+1286,87,2026-04-16 19:23:00,2026-04-16,Delivered,Wallet,Mobile App,Chennai,418.86
+1287,343,2023-05-06 09:12:00,2023-05-06,Cancelled,Cash on Delivery,Website,Hyderabad,41.98
+1288,228,2023-04-02 12:38:00,2023-04-02,Delivered,Cash on Delivery,Mobile App,Nashik,317.65
+1289,432,2023-01-07 12:17:00,2023-01-07,Delivered,UPI,Mobile App,Ahmedabad,284.09
+1290,357,2023-06-26 17:59:00,2023-06-26,Delivered,UPI,Website,Nashik,364.78
+1291,96,2024-10-12 17:40:00,2024-10-12,Processing,Credit Card,Website,Bengaluru,318.97
+1292,236,2023-06-16 22:46:00,2023-06-16,Processing,Debit Card,Marketplace,Bengaluru,373.7
+1293,378,2023-09-29 12:03:00,2023-09-29,Delivered,Debit Card,Website,Hyderabad,70.21
+1294,162,2025-04-27 11:53:00,2025-04-27,Delivered,Credit Card,Website,Hyderabad,129.68
+1295,226,2024-06-25 09:31:00,2024-06-25,Delivered,Debit Card,Mobile App,Jaipur,224.84
+1296,324,2026-11-08 21:10:00,2026-11-08,Delivered,Cash on Delivery,Mobile App,Nashik,268.97
+1297,108,2025-06-07 13:41:00,2025-06-07,Cancelled,Debit Card,Website,Delhi,349.83
+1298,258,2026-02-03 21:47:00,2026-02-03,Cancelled,UPI,Marketplace,Bengaluru,129.11
+1299,240,2024-06-18 08:59:00,2024-06-18,Delivered,Wallet,Marketplace,Nashik,237.6
+1300,240,2026-04-16 13:23:00,2026-04-16,Delivered,Wallet,Marketplace,Mumbai,161.19
+1301,54,2026-07-13 13:55:00,2026-07-13,Returned,Credit Card,Mobile App,Ahmedabad,167.36
+1302,332,2023-07-25 10:58:00,2023-07-25,Delivered,Credit Card,Mobile App,Jaipur,93.08
+1303,12,2025-06-18 20:39:00,2025-06-18,Delivered,Cash on Delivery,Marketplace,Chennai,365.48
+1304,243,2024-05-13 12:46:00,2024-05-13,Delivered,Debit Card,Mobile App,Chennai,150.09
+1305,498,2024-04-24 20:59:00,2024-04-24,Returned,Cash on Delivery,Website,Chennai,212.95
+1306,138,2026-03-28 14:37:00,2026-03-28,Delivered,Cash on Delivery,Website,Hyderabad,443.3
+1307,495,2026-11-29 16:12:00,2026-11-29,Processing,Cash on Delivery,Website,Nashik,331.7
+1308,404,2023-04-21 09:19:00,2023-04-21,Cancelled,Credit Card,Mobile App,Ahmedabad,198.0
+1309,236,2023-01-02 18:09:00,2023-01-02,Delivered,Credit Card,Mobile App,Hyderabad,40.19
+1310,121,2024-02-21 14:05:00,2024-02-21,Shipped,Credit Card,Marketplace,Jaipur,422.83
+1311,192,2023-01-11 15:10:00,2023-01-11,Delivered,Net Banking,Marketplace,Chennai,349.39
+1312,468,2025-08-25 18:24:00,2025-08-25,Cancelled,Wallet,Website,Pune,193.79
+1313,163,2023-10-01 14:49:00,2023-10-01,Delivered,Debit Card,Marketplace,Chennai,298.47
+1314,274,2023-05-27 13:31:00,2023-05-27,Shipped,Cash on Delivery,Website,Bengaluru,442.79
+1315,92,2024-04-26 13:23:00,2024-04-26,Delivered,UPI,Marketplace,Kolkata,375.84
+1316,469,2023-06-08 18:14:00,2023-06-08,Delivered,Credit Card,Website,Bengaluru,150.97
+1317,48,2024-11-26 14:41:00,2024-11-26,Delivered,Credit Card,Mobile App,Hyderabad,193.41
+1318,421,2025-09-11 08:16:00,2025-09-11,Processing,Net Banking,Website,Nashik,199.11
+1319,265,2023-08-06 15:51:00,2023-08-06,Delivered,Wallet,Marketplace,Pune,327.93
+1320,208,2023-01-26 10:20:00,2023-01-26,Delivered,Cash on Delivery,Mobile App,Ahmedabad,5.79
+1321,335,2026-10-04 14:27:00,2026-10-04,Shipped,Debit Card,Mobile App,Hyderabad,371.03
+1322,60,2026-05-21 20:51:00,2026-05-21,Returned,Cash on Delivery,Mobile App,Ahmedabad,356.01
+1323,433,2025-12-31 13:07:00,2025-12-31,Shipped,Net Banking,Marketplace,Chennai,435.16
+1324,41,2023-11-04 08:21:00,2023-11-04,Processing,Wallet,Marketplace,Hyderabad,98.81
+1325,417,2026-06-12 19:55:00,2026-06-12,Delivered,UPI,Mobile App,Hyderabad,19.92
+1326,445,2025-09-29 15:23:00,2025-09-29,Delivered,Cash on Delivery,Marketplace,Delhi,126.16
+1327,173,2026-10-14 12:49:00,2026-10-14,Cancelled,Cash on Delivery,Mobile App,Nashik,146.62
+1328,214,2023-02-05 15:20:00,2023-02-05,Delivered,UPI,Marketplace,Pune,178.62
+1329,19,2025-12-24 19:25:00,2025-12-24,Delivered,UPI,Marketplace,Pune,63.03
+1330,75,2026-07-20 15:27:00,2026-07-20,Returned,Debit Card,Mobile App,Kolkata,122.05
+1331,423,2025-12-08 17:29:00,2025-12-08,Delivered,Debit Card,Mobile App,Mumbai,73.38
+1332,371,2026-07-30 20:56:00,2026-07-30,Delivered,Cash on Delivery,Marketplace,Pune,168.89
+1333,327,2024-09-10 14:25:00,2024-09-10,Delivered,Wallet,Mobile App,Pune,418.43
+1334,222,2023-08-27 20:12:00,2023-08-27,Delivered,Debit Card,Marketplace,Jaipur,269.58
+1335,407,2024-05-14 19:51:00,2024-05-14,Delivered,Cash on Delivery,Mobile App,Bengaluru,380.36
+1336,224,2024-07-16 19:44:00,2024-07-16,Shipped,Debit Card,Marketplace,Mumbai,302.31
+1337,466,2024-01-07 18:18:00,2024-01-07,Delivered,Net Banking,Website,Mumbai,391.03
+1338,337,2023-09-23 12:17:00,2023-09-23,Delivered,Wallet,Mobile App,Pune,110.66
+1339,10,2024-10-26 11:04:00,2024-10-26,Delivered,Wallet,Marketplace,Kolkata,413.49
+1340,302,2025-05-11 18:38:00,2025-05-11,Delivered,Net Banking,Mobile App,Jaipur,6.28
+1341,175,2024-10-16 13:52:00,2024-10-16,Delivered,Net Banking,Marketplace,Ahmedabad,105.32
+1342,358,2023-12-15 18:24:00,2023-12-15,Delivered,UPI,Marketplace,Kolkata,483.86
+1343,324,2025-09-23 16:22:00,2025-09-23,Delivered,Wallet,Marketplace,Delhi,152.02
+1344,385,2024-10-07 15:43:00,2024-10-07,Delivered,Credit Card,Marketplace,Kolkata,83.37
+1345,181,2026-03-02 14:26:00,2026-03-02,Processing,UPI,Mobile App,Jaipur,372.03
+1346,121,2025-02-07 22:34:00,2025-02-07,Delivered,Cash on Delivery,Website,Pune,197.87
+1347,109,2023-08-15 17:18:00,2023-08-15,Delivered,Credit Card,Marketplace,Chennai,275.04
+1348,181,2024-03-21 14:57:00,2024-03-21,Delivered,Debit Card,Mobile App,Pune,332.12
+1349,352,2026-07-20 20:40:00,2026-07-20,Delivered,Cash on Delivery,Marketplace,Chennai,112.55
+1350,207,2025-10-10 20:29:00,2025-10-10,Delivered,Net Banking,Website,Nashik,200.03
+1351,2,2025-12-26 21:21:00,2025-12-26,Shipped,Wallet,Website,Pune,191.68
+1352,335,2025-05-06 14:26:00,2025-05-06,Delivered,UPI,Marketplace,Bengaluru,69.29
+1353,318,2025-10-27 09:38:00,2025-10-27,Delivered,Net Banking,Website,Delhi,304.91
+1354,86,2026-03-11 18:30:00,2026-03-11,Shipped,Debit Card,Website,Kolkata,441.76
+1355,335,2025-03-08 16:32:00,2025-03-08,Cancelled,Credit Card,Mobile App,Delhi,361.53
+1356,123,2023-12-25 15:59:00,2023-12-25,Shipped,Credit Card,Mobile App,Nashik,146.49
+1357,458,2023-03-05 11:36:00,2023-03-05,Delivered,Credit Card,Marketplace,Kolkata,221.83
+1358,124,2023-12-29 15:32:00,2023-12-29,Delivered,Cash on Delivery,Mobile App,Nashik,122.43
+1359,370,2023-05-24 08:47:00,2023-05-24,Delivered,Wallet,Mobile App,Jaipur,497.77
+1360,442,2025-02-28 09:50:00,2025-02-28,Delivered,Debit Card,Marketplace,Jaipur,60.49
+1361,398,2026-05-28 18:34:00,2026-05-28,Shipped,Net Banking,Mobile App,Mumbai,146.48
+1362,204,2023-03-23 13:25:00,2023-03-23,Shipped,Cash on Delivery,Marketplace,Ahmedabad,214.29
+1363,64,2023-08-01 10:54:00,2023-08-01,Delivered,Cash on Delivery,Website,Nashik,183.23
+1364,337,2024-11-26 10:58:00,2024-11-26,Delivered,Net Banking,Website,Hyderabad,48.56
+1365,329,2026-11-21 09:29:00,2026-11-21,Returned,Net Banking,Website,Hyderabad,171.22
+1366,353,2025-06-29 13:50:00,2025-06-29,Delivered,Debit Card,Marketplace,Hyderabad,297.21
+1367,390,2023-10-14 10:33:00,2023-10-14,Delivered,Credit Card,Mobile App,Kolkata,181.36
+1368,150,2024-09-20 19:10:00,2024-09-20,Delivered,Debit Card,Mobile App,Ahmedabad,336.64
+1369,80,2026-11-24 10:09:00,2026-11-24,Delivered,Net Banking,Mobile App,Bengaluru,14.0
+1370,109,2026-04-09 12:09:00,2026-04-09,Delivered,Debit Card,Mobile App,Jaipur,372.73
+1371,265,2025-04-11 15:39:00,2025-04-11,Returned,Debit Card,Marketplace,Nashik,293.57
+1372,257,2024-10-05 16:23:00,2024-10-05,Delivered,Net Banking,Marketplace,Nashik,435.39
+1373,247,2023-12-26 15:57:00,2023-12-26,Delivered,Wallet,Website,Delhi,112.41
+1374,106,2024-04-04 10:17:00,2024-04-04,Delivered,Wallet,Website,Bengaluru,178.25
+1375,236,2026-03-12 22:40:00,2026-03-12,Returned,Wallet,Marketplace,Bengaluru,370.69
+1376,187,2026-09-22 08:25:00,2026-09-22,Delivered,Debit Card,Marketplace,Pune,135.74
+1377,493,2025-12-31 21:47:00,2025-12-31,Delivered,UPI,Website,Ahmedabad,283.35
+1378,127,2024-05-16 12:51:00,2024-05-16,Shipped,Wallet,Marketplace,Bengaluru,114.17
+1379,368,2025-07-23 10:02:00,2025-07-23,Processing,Debit Card,Marketplace,Hyderabad,45.68
+1380,98,2023-05-11 22:57:00,2023-05-11,Delivered,Debit Card,Website,Bengaluru,113.79
+1381,300,2026-04-05 15:29:00,2026-04-05,Delivered,UPI,Mobile App,Pune,98.21
+1382,60,2025-06-24 09:30:00,2025-06-24,Delivered,Cash on Delivery,Marketplace,Bengaluru,299.15
+1383,154,2026-03-11 08:37:00,2026-03-11,Delivered,UPI,Marketplace,Ahmedabad,388.7
+1384,100,2026-04-21 20:40:00,2026-04-21,Delivered,Net Banking,Website,Hyderabad,377.28
+1385,308,2024-07-08 15:40:00,2024-07-08,Delivered,Cash on Delivery,Mobile App,Jaipur,141.88
+1386,331,2024-09-05 12:55:00,2024-09-05,Delivered,Debit Card,Mobile App,Jaipur,251.53
+1387,321,2025-06-20 09:48:00,2025-06-20,Processing,Net Banking,Website,Delhi,446.68
+1388,261,2025-08-21 15:10:00,2025-08-21,Delivered,Net Banking,Marketplace,Hyderabad,47.28
+1389,442,2025-06-26 13:40:00,2025-06-26,Shipped,Credit Card,Website,Pune,381.43
+1390,110,2024-09-21 16:19:00,2024-09-21,Delivered,Cash on Delivery,Mobile App,Pune,342.37
+1391,475,2026-06-02 11:36:00,2026-06-02,Shipped,Debit Card,Website,Bengaluru,383.2
+1392,403,2023-12-18 21:10:00,2023-12-18,Delivered,Credit Card,Mobile App,Jaipur,490.58
+1393,335,2026-05-04 20:26:00,2026-05-04,Shipped,Debit Card,Website,Hyderabad,235.99
+1394,439,2024-09-13 13:09:00,2024-09-13,Delivered,Wallet,Mobile App,Delhi,224.85
+1395,218,2026-02-27 14:48:00,2026-02-27,Delivered,Net Banking,Website,Chennai,176.81
+1396,413,2023-10-14 15:49:00,2023-10-14,Delivered,Wallet,Website,Bengaluru,331.03
+1397,132,2024-08-26 21:23:00,2024-08-26,Delivered,Net Banking,Mobile App,Delhi,279.03
+1398,379,2024-02-13 20:13:00,2024-02-13,Delivered,Net Banking,Mobile App,Pune,37.21
+1399,83,2024-10-28 19:30:00,2024-10-28,Processing,Cash on Delivery,Mobile App,Mumbai,390.61
+1400,200,2026-11-09 22:45:00,2026-11-09,Delivered,Debit Card,Marketplace,Kolkata,187.51
+1401,52,2023-04-25 18:21:00,2023-04-25,Delivered,Debit Card,Mobile App,Hyderabad,55.52
+1402,69,2023-06-01 13:49:00,2023-06-01,Shipped,Credit Card,Website,Kolkata,149.43
+1403,103,2026-02-24 09:28:00,2026-02-24,Delivered,Cash on Delivery,Marketplace,Hyderabad,278.34
+1404,419,2024-08-19 19:01:00,2024-08-19,Delivered,UPI,Marketplace,Delhi,478.6
+1405,185,2025-07-02 19:56:00,2025-07-02,Delivered,Debit Card,Mobile App,Bengaluru,230.4
+1406,171,2024-02-12 18:45:00,2024-02-12,Delivered,Cash on Delivery,Marketplace,Mumbai,70.13
+1407,329,2025-04-21 14:25:00,2025-04-21,Cancelled,UPI,Marketplace,Mumbai,456.49
+1408,263,2025-02-03 08:36:00,2025-02-03,Delivered,UPI,Marketplace,Delhi,395.07
+1409,252,2024-08-01 17:21:00,2024-08-01,Delivered,Wallet,Website,Kolkata,46.07
+1410,286,2023-08-19 16:10:00,2023-08-19,Cancelled,UPI,Marketplace,Ahmedabad,305.02
+1411,98,2023-05-30 20:43:00,2023-05-30,Delivered,Debit Card,Mobile App,Ahmedabad,444.68
+1412,379,2023-11-08 18:21:00,2023-11-08,Delivered,Wallet,Marketplace,Delhi,227.02
+1413,400,2026-11-19 19:52:00,2026-11-19,Processing,UPI,Mobile App,Kolkata,146.91
+1414,320,2025-03-09 08:00:00,2025-03-09,Delivered,Net Banking,Website,Hyderabad,427.79
+1415,300,2026-10-13 20:20:00,2026-10-13,Delivered,Wallet,Marketplace,Bengaluru,384.96
+1416,295,2024-12-27 22:56:00,2024-12-27,Shipped,Cash on Delivery,Website,Bengaluru,386.5
+1417,106,2024-09-23 10:06:00,2024-09-23,Delivered,Cash on Delivery,Website,Nashik,270.04
+1418,489,2023-05-22 13:55:00,2023-05-22,Delivered,Credit Card,Marketplace,Bengaluru,100.85
+1419,84,2025-05-18 12:14:00,2025-05-18,Returned,Credit Card,Mobile App,Mumbai,68.66
+1420,461,2025-06-19 09:53:00,2025-06-19,Processing,UPI,Mobile App,Bengaluru,190.21
+1421,229,2025-06-17 14:12:00,2025-06-17,Delivered,Net Banking,Marketplace,Pune,46.43
+1422,90,2025-11-03 22:37:00,2025-11-03,Shipped,UPI,Website,Bengaluru,60.18
+1423,251,2026-05-23 13:47:00,2026-05-23,Processing,Net Banking,Website,Bengaluru,492.58
+1424,410,2025-11-04 13:30:00,2025-11-04,Delivered,UPI,Mobile App,Mumbai,3.63
+1425,412,2025-05-10 14:54:00,2025-05-10,Delivered,Debit Card,Mobile App,Pune,217.07
+1426,435,2026-08-28 12:14:00,2026-08-28,Processing,UPI,Marketplace,Chennai,437.97
+1427,9,2024-07-16 19:41:00,2024-07-16,Returned,UPI,Website,Bengaluru,88.68
+1428,5,2023-09-20 16:09:00,2023-09-20,Delivered,Net Banking,Website,Mumbai,298.1
+1429,108,2026-09-15 12:23:00,2026-09-15,Delivered,Credit Card,Mobile App,Nashik,87.32
+1430,266,2023-11-07 19:51:00,2023-11-07,Cancelled,Credit Card,Mobile App,Pune,393.28
+1431,16,2025-10-15 11:19:00,2025-10-15,Delivered,Debit Card,Mobile App,Kolkata,160.54
+1432,402,2023-02-22 13:01:00,2023-02-22,Returned,UPI,Marketplace,Nashik,456.79
+1433,24,2026-01-09 14:48:00,2026-01-09,Delivered,Cash on Delivery,Website,Nashik,50.06
+1434,179,2024-04-01 09:26:00,2024-04-01,Processing,UPI,Mobile App,Ahmedabad,491.68
+1435,439,2026-01-04 15:08:00,2026-01-04,Cancelled,Wallet,Website,Hyderabad,238.12
+1436,461,2024-06-10 10:20:00,2024-06-10,Delivered,Debit Card,Marketplace,Pune,238.89
+1437,384,2026-03-15 11:08:00,2026-03-15,Delivered,Credit Card,Website,Bengaluru,329.6
+1438,381,2023-07-14 19:25:00,2023-07-14,Delivered,Cash on Delivery,Website,Bengaluru,113.11
+1439,95,2026-09-12 12:21:00,2026-09-12,Shipped,Net Banking,Marketplace,Kolkata,259.96
+1440,296,2024-06-30 20:57:00,2024-06-30,Delivered,Net Banking,Mobile App,Nashik,289.68
+1441,479,2023-03-12 19:57:00,2023-03-12,Cancelled,Wallet,Website,Bengaluru,489.77
+1442,8,2023-10-20 18:02:00,2023-10-20,Cancelled,Credit Card,Website,Chennai,161.27
+1443,293,2025-09-11 15:54:00,2025-09-11,Delivered,Wallet,Marketplace,Chennai,226.05
+1444,110,2025-07-17 17:16:00,2025-07-17,Delivered,UPI,Marketplace,Hyderabad,327.73
+1445,264,2024-11-21 13:57:00,2024-11-21,Delivered,Debit Card,Mobile App,Jaipur,228.16
+1446,50,2026-09-30 21:21:00,2026-09-30,Shipped,Debit Card,Website,Delhi,213.26
+1447,14,2026-01-17 10:06:00,2026-01-17,Delivered,Net Banking,Website,Pune,275.23
+1448,152,2023-09-16 21:22:00,2023-09-16,Delivered,Net Banking,Marketplace,Pune,483.15
+1449,498,2025-10-30 10:25:00,2025-10-30,Cancelled,Cash on Delivery,Website,Nashik,420.01
+1450,114,2023-02-04 11:46:00,2023-02-04,Shipped,Cash on Delivery,Marketplace,Nashik,281.44
+1451,272,2025-12-11 08:51:00,2025-12-11,Delivered,Cash on Delivery,Website,Jaipur,83.38
+1452,82,2023-07-25 18:10:00,2023-07-25,Delivered,Cash on Delivery,Website,Nashik,270.41
+1453,490,2026-06-02 14:54:00,2026-06-02,Delivered,UPI,Mobile App,Hyderabad,194.89
+1454,268,2025-05-12 22:30:00,2025-05-12,Delivered,Credit Card,Marketplace,Hyderabad,0.18
+1455,129,2026-02-12 18:19:00,2026-02-12,Delivered,Wallet,Marketplace,Kolkata,479.64
+1456,31,2025-04-20 10:09:00,2025-04-20,Delivered,Credit Card,Website,Chennai,393.16
+1457,331,2025-05-08 14:37:00,2025-05-08,Delivered,Debit Card,Website,Bengaluru,481.68
+1458,142,2023-10-15 22:25:00,2023-10-15,Delivered,Wallet,Marketplace,Nashik,102.92
+1459,73,2026-10-08 12:48:00,2026-10-08,Delivered,Wallet,Website,Jaipur,155.58
+1460,53,2026-07-11 17:30:00,2026-07-11,Delivered,Net Banking,Mobile App,Pune,270.63
+1461,313,2025-07-19 10:04:00,2025-07-19,Returned,Wallet,Mobile App,Hyderabad,474.74
+1462,21,2025-02-20 21:57:00,2025-02-20,Delivered,Wallet,Mobile App,Chennai,292.49
+1463,449,2026-11-17 21:50:00,2026-11-17,Delivered,Debit Card,Website,Jaipur,51.53
+1464,375,2026-05-20 17:55:00,2026-05-20,Delivered,Wallet,Mobile App,Chennai,210.84
+1465,327,2023-08-04 21:49:00,2023-08-04,Delivered,Wallet,Marketplace,Hyderabad,452.37
+1466,328,2025-11-06 13:26:00,2025-11-06,Shipped,Debit Card,Mobile App,Pune,6.46
+1467,366,2025-09-21 11:37:00,2025-09-21,Delivered,Cash on Delivery,Mobile App,Hyderabad,51.98
+1468,400,2025-09-26 16:38:00,2025-09-26,Cancelled,Net Banking,Marketplace,Jaipur,435.2
+1469,342,2025-02-22 08:38:00,2025-02-22,Delivered,Wallet,Website,Kolkata,47.46
+1470,495,2024-05-03 13:37:00,2024-05-03,Shipped,Cash on Delivery,Mobile App,Chennai,359.14
+1471,21,2024-12-12 18:50:00,2024-12-12,Delivered,Net Banking,Marketplace,Jaipur,18.64
+1472,205,2026-07-10 19:49:00,2026-07-10,Delivered,UPI,Website,Kolkata,90.37
+1473,323,2024-11-04 09:18:00,2024-11-04,Returned,UPI,Marketplace,Ahmedabad,424.72
+1474,130,2025-01-04 21:43:00,2025-01-04,Delivered,Credit Card,Mobile App,Ahmedabad,391.85
+1475,167,2025-07-27 19:40:00,2025-07-27,Delivered,Credit Card,Website,Jaipur,385.4
+1476,281,2026-08-20 13:47:00,2026-08-20,Delivered,Debit Card,Website,Ahmedabad,428.32
+1477,171,2024-12-21 17:34:00,2024-12-21,Shipped,Credit Card,Mobile App,Hyderabad,50.65
+1478,370,2023-07-05 18:25:00,2023-07-05,Delivered,Net Banking,Marketplace,Nashik,378.28
+1479,104,2024-06-26 21:45:00,2024-06-26,Delivered,Debit Card,Mobile App,Delhi,377.39
+1480,492,2023-12-12 13:01:00,2023-12-12,Delivered,Cash on Delivery,Mobile App,Jaipur,350.11
+1481,287,2024-08-29 20:35:00,2024-08-29,Delivered,Net Banking,Marketplace,Pune,99.31
+1482,47,2026-05-09 22:56:00,2026-05-09,Shipped,Debit Card,Website,Delhi,266.41
+1483,204,2023-09-30 22:24:00,2023-09-30,Delivered,Wallet,Mobile App,Kolkata,285.05
+1484,43,2024-10-25 11:28:00,2024-10-25,Cancelled,Credit Card,Marketplace,Nashik,333.76
+1485,141,2023-02-23 15:14:00,2023-02-23,Cancelled,Credit Card,Website,Bengaluru,220.18
+1486,416,2024-03-18 10:00:00,2024-03-18,Delivered,UPI,Marketplace,Ahmedabad,418.97
+1487,213,2026-02-13 16:36:00,2026-02-13,Delivered,Credit Card,Marketplace,Kolkata,199.81
+1488,295,2025-03-03 19:16:00,2025-03-03,Shipped,Debit Card,Mobile App,Chennai,185.11
+1489,461,2024-04-25 13:34:00,2024-04-25,Delivered,Wallet,Website,Delhi,429.97
+1490,360,2024-05-20 20:34:00,2024-05-20,Delivered,UPI,Marketplace,Ahmedabad,267.68
+1491,54,2026-05-22 11:46:00,2026-05-22,Delivered,Wallet,Marketplace,Jaipur,410.54
+1492,115,2025-08-10 12:36:00,2025-08-10,Cancelled,Net Banking,Marketplace,Ahmedabad,248.57
+1493,224,2023-05-13 10:01:00,2023-05-13,Delivered,Cash on Delivery,Marketplace,Mumbai,447.92
+1494,245,2023-10-30 09:43:00,2023-10-30,Delivered,Wallet,Mobile App,Kolkata,126.01
+1495,460,2023-02-26 19:38:00,2023-02-26,Delivered,Wallet,Website,Chennai,107.6
+1496,232,2024-09-26 16:44:00,2024-09-26,Shipped,Debit Card,Website,Kolkata,399.21
+1497,261,2025-04-13 10:49:00,2025-04-13,Delivered,Wallet,Marketplace,Delhi,431.37
+1498,498,2026-06-02 08:45:00,2026-06-02,Shipped,Cash on Delivery,Website,Pune,306.93
+1499,272,2025-04-27 19:10:00,2025-04-27,Shipped,Credit Card,Marketplace,Nashik,417.87
+1500,16,2026-08-22 22:31:00,2026-08-22,Shipped,Debit Card,Website,Pune,473.07
+1501,294,2026-11-04 14:51:00,2026-11-04,Delivered,Wallet,Mobile App,Nashik,423.63
+1502,94,2023-07-16 12:22:00,2023-07-16,Delivered,Net Banking,Mobile App,Ahmedabad,45.37
+1503,134,2025-04-02 11:14:00,2025-04-02,Delivered,Wallet,Marketplace,Pune,169.86
+1504,385,2023-07-12 16:16:00,2023-07-12,Delivered,Cash on Delivery,Website,Jaipur,29.57
+1505,192,2023-07-15 10:00:00,2023-07-15,Processing,Cash on Delivery,Website,Mumbai,163.43
+1506,157,2023-02-26 20:57:00,2023-02-26,Delivered,Debit Card,Website,Nashik,94.24
+1507,318,2025-10-17 10:34:00,2025-10-17,Delivered,Debit Card,Website,Nashik,299.86
+1508,294,2023-12-29 22:28:00,2023-12-29,Shipped,Credit Card,Marketplace,Nashik,407.18
+1509,228,2023-03-04 17:02:00,2023-03-04,Returned,UPI,Mobile App,Hyderabad,53.89
+1510,350,2024-01-05 17:33:00,2024-01-05,Delivered,UPI,Mobile App,Bengaluru,301.75
+1511,314,2024-11-21 15:59:00,2024-11-21,Delivered,Net Banking,Mobile App,Pune,334.35
+1512,34,2024-11-23 11:23:00,2024-11-23,Delivered,Net Banking,Website,Chennai,20.8
+1513,31,2025-09-10 20:53:00,2025-09-10,Returned,Wallet,Marketplace,Pune,423.89
+1514,47,2026-09-20 18:20:00,2026-09-20,Returned,Cash on Delivery,Marketplace,Jaipur,260.84
+1515,388,2026-01-23 18:12:00,2026-01-23,Delivered,Credit Card,Mobile App,Bengaluru,146.48
+1516,321,2025-05-23 14:27:00,2025-05-23,Delivered,Net Banking,Website,Ahmedabad,52.16
+1517,288,2025-09-18 17:24:00,2025-09-18,Delivered,Debit Card,Marketplace,Mumbai,263.78
+1518,22,2024-01-21 09:19:00,2024-01-21,Returned,Wallet,Marketplace,Jaipur,86.68
+1519,161,2023-04-09 16:01:00,2023-04-09,Delivered,Debit Card,Mobile App,Bengaluru,175.88
+1520,276,2023-04-18 21:52:00,2023-04-18,Shipped,Net Banking,Marketplace,Jaipur,261.99
+1521,92,2025-11-07 13:43:00,2025-11-07,Shipped,Credit Card,Website,Ahmedabad,474.98
+1522,457,2024-03-29 19:20:00,2024-03-29,Delivered,Credit Card,Mobile App,Bengaluru,285.57
+1523,314,2023-02-01 08:59:00,2023-02-01,Delivered,Wallet,Website,Hyderabad,2.37
+1524,124,2026-09-12 21:58:00,2026-09-12,Cancelled,Credit Card,Mobile App,Bengaluru,185.89
+1525,429,2025-04-03 08:09:00,2025-04-03,Delivered,Credit Card,Marketplace,Hyderabad,440.97
+1526,217,2026-10-25 17:45:00,2026-10-25,Cancelled,Wallet,Mobile App,Bengaluru,470.14
+1527,335,2024-07-12 14:44:00,2024-07-12,Delivered,Net Banking,Mobile App,Hyderabad,421.32
+1528,98,2025-09-26 12:38:00,2025-09-26,Delivered,Wallet,Mobile App,Mumbai,348.0
+1529,230,2023-09-21 18:44:00,2023-09-21,Delivered,Wallet,Website,Pune,79.46
+1530,406,2025-09-27 09:11:00,2025-09-27,Delivered,Credit Card,Marketplace,Hyderabad,477.66
+1531,367,2026-11-24 14:18:00,2026-11-24,Delivered,Debit Card,Marketplace,Hyderabad,54.25
+1532,62,2025-03-19 21:56:00,2025-03-19,Returned,UPI,Marketplace,Ahmedabad,100.39
+1533,266,2023-03-15 15:30:00,2023-03-15,Delivered,Credit Card,Website,Chennai,92.24
+1534,391,2026-11-21 20:04:00,2026-11-21,Delivered,Cash on Delivery,Mobile App,Ahmedabad,369.17
+1535,227,2026-05-07 20:02:00,2026-05-07,Shipped,Cash on Delivery,Website,Bengaluru,362.46
+1536,23,2026-03-10 08:09:00,2026-03-10,Delivered,Debit Card,Website,Delhi,231.02
+1537,462,2026-08-12 08:25:00,2026-08-12,Delivered,Debit Card,Marketplace,Pune,112.62
+1538,322,2024-02-03 13:42:00,2024-02-03,Shipped,UPI,Mobile App,Pune,421.71
+1539,309,2025-12-18 12:35:00,2025-12-18,Delivered,Cash on Delivery,Mobile App,Mumbai,55.68
+1540,34,2025-04-19 16:34:00,2025-04-19,Delivered,Wallet,Website,Delhi,185.19
+1541,74,2023-08-01 18:14:00,2023-08-01,Delivered,UPI,Marketplace,Mumbai,406.85
+1542,394,2026-03-07 09:54:00,2026-03-07,Delivered,Wallet,Website,Kolkata,272.79
+1543,11,2026-08-21 21:58:00,2026-08-21,Delivered,Cash on Delivery,Marketplace,Chennai,141.23
+1544,316,2025-03-03 15:58:00,2025-03-03,Shipped,Wallet,Mobile App,Kolkata,125.02
+1545,326,2025-07-20 15:58:00,2025-07-20,Returned,Net Banking,Marketplace,Delhi,111.92
+1546,147,2026-07-28 19:11:00,2026-07-28,Processing,Net Banking,Mobile App,Nashik,184.04
+1547,11,2025-06-03 20:19:00,2025-06-03,Delivered,Net Banking,Mobile App,Jaipur,425.84
+1548,206,2023-09-14 21:40:00,2023-09-14,Delivered,Net Banking,Mobile App,Chennai,230.29
+1549,232,2025-06-28 14:29:00,2025-06-28,Delivered,Debit Card,Marketplace,Chennai,66.56
+1550,272,2024-02-26 11:13:00,2024-02-26,Shipped,Cash on Delivery,Website,Kolkata,181.71
+1551,238,2026-01-27 21:48:00,2026-01-27,Cancelled,Debit Card,Marketplace,Hyderabad,106.76
+1552,73,2025-08-21 09:34:00,2025-08-21,Delivered,Debit Card,Marketplace,Chennai,25.44
+1553,112,2024-11-22 16:56:00,2024-11-22,Delivered,Net Banking,Marketplace,Chennai,90.16
+1554,227,2023-02-18 19:13:00,2023-02-18,Delivered,Wallet,Website,Hyderabad,491.82
+1555,349,2026-02-27 20:09:00,2026-02-27,Delivered,Cash on Delivery,Website,Nashik,205.64
+1556,240,2024-05-18 21:47:00,2024-05-18,Delivered,Net Banking,Mobile App,Kolkata,466.51
+1557,314,2025-12-22 19:40:00,2025-12-22,Cancelled,Wallet,Website,Pune,42.88
+1558,5,2023-04-19 13:54:00,2023-04-19,Delivered,Debit Card,Website,Nashik,478.98
+1559,158,2023-05-16 13:39:00,2023-05-16,Returned,Cash on Delivery,Mobile App,Ahmedabad,169.31
+1560,90,2024-08-16 12:06:00,2024-08-16,Cancelled,Credit Card,Website,Nashik,207.59
+1561,273,2026-06-20 14:10:00,2026-06-20,Delivered,Wallet,Mobile App,Hyderabad,344.98
+1562,463,2024-05-25 09:42:00,2024-05-25,Processing,Net Banking,Website,Mumbai,67.8
+1563,196,2025-08-26 14:30:00,2025-08-26,Delivered,UPI,Marketplace,Delhi,465.47
+1564,300,2026-03-17 10:28:00,2026-03-17,Returned,Net Banking,Marketplace,Kolkata,171.91
+1565,174,2023-06-24 22:23:00,2023-06-24,Delivered,Credit Card,Marketplace,Hyderabad,338.69
+1566,470,2023-11-03 09:59:00,2023-11-03,Cancelled,Wallet,Website,Delhi,146.17
+1567,406,2023-06-20 13:38:00,2023-06-20,Processing,Net Banking,Website,Kolkata,445.52
+1568,214,2023-12-13 13:54:00,2023-12-13,Delivered,Cash on Delivery,Mobile App,Jaipur,452.14
+1569,13,2025-09-29 13:57:00,2025-09-29,Delivered,Wallet,Website,Hyderabad,131.56
+1570,222,2024-11-22 08:17:00,2024-11-22,Shipped,Wallet,Mobile App,Pune,166.46
+1571,17,2023-09-25 21:59:00,2023-09-25,Delivered,Wallet,Marketplace,Mumbai,151.36
+1572,103,2025-08-20 14:24:00,2025-08-20,Delivered,Wallet,Mobile App,Chennai,167.82
+1573,412,2025-11-15 21:50:00,2025-11-15,Delivered,Wallet,Mobile App,Nashik,471.45
+1574,369,2024-06-19 16:12:00,2024-06-19,Delivered,Debit Card,Website,Ahmedabad,459.39
+1575,44,2026-09-26 22:20:00,2026-09-26,Cancelled,UPI,Website,Nashik,403.11
+1576,55,2024-05-12 09:11:00,2024-05-12,Delivered,Credit Card,Marketplace,Bengaluru,389.44
+1577,443,2023-06-04 08:46:00,2023-06-04,Delivered,Debit Card,Marketplace,Pune,78.12
+1578,321,2025-08-01 18:55:00,2025-08-01,Delivered,Wallet,Website,Kolkata,60.99
+1579,361,2023-10-12 11:58:00,2023-10-12,Shipped,UPI,Website,Pune,359.13
+1580,47,2023-01-08 14:50:00,2023-01-08,Shipped,Credit Card,Website,Pune,193.45
+1581,321,2025-12-20 11:30:00,2025-12-20,Cancelled,Wallet,Mobile App,Kolkata,353.14
+1582,241,2024-08-12 19:43:00,2024-08-12,Delivered,UPI,Mobile App,Nashik,253.79
+1583,41,2023-12-27 11:16:00,2023-12-27,Delivered,Cash on Delivery,Marketplace,Bengaluru,349.98
+1584,360,2023-06-05 11:11:00,2023-06-05,Cancelled,Credit Card,Website,Chennai,317.65
+1585,304,2024-08-30 17:26:00,2024-08-30,Delivered,Debit Card,Website,Chennai,125.47
+1586,177,2024-05-08 16:00:00,2024-05-08,Delivered,Wallet,Mobile App,Hyderabad,377.15
+1587,34,2023-05-07 09:31:00,2023-05-07,Delivered,Wallet,Website,Kolkata,377.83
+1588,221,2023-06-13 18:48:00,2023-06-13,Returned,Net Banking,Website,Pune,159.2
+1589,395,2025-01-10 19:43:00,2025-01-10,Delivered,UPI,Marketplace,Hyderabad,363.57
+1590,164,2025-07-12 13:47:00,2025-07-12,Cancelled,Debit Card,Mobile App,Hyderabad,381.71
+1591,161,2026-01-23 19:12:00,2026-01-23,Delivered,Credit Card,Website,Delhi,204.87
+1592,451,2025-08-03 13:59:00,2025-08-03,Cancelled,Net Banking,Mobile App,Ahmedabad,226.09
+1593,73,2025-02-28 14:01:00,2025-02-28,Cancelled,Debit Card,Mobile App,Nashik,199.71
+1594,8,2025-06-08 20:52:00,2025-06-08,Shipped,Credit Card,Website,Kolkata,473.02
+1595,112,2023-07-14 08:25:00,2023-07-14,Delivered,Debit Card,Mobile App,Bengaluru,10.84
+1596,201,2023-11-21 12:53:00,2023-11-21,Processing,Cash on Delivery,Mobile App,Bengaluru,94.97
+1597,311,2025-10-19 14:27:00,2025-10-19,Processing,Credit Card,Mobile App,Mumbai,176.68
+1598,55,2023-05-18 13:45:00,2023-05-18,Delivered,Debit Card,Website,Bengaluru,259.38
+1599,254,2024-03-19 14:31:00,2024-03-19,Delivered,Debit Card,Marketplace,Nashik,169.29
+1600,160,2026-11-01 17:27:00,2026-11-01,Delivered,Cash on Delivery,Website,Jaipur,140.95
+1601,372,2025-02-03 20:44:00,2025-02-03,Cancelled,Debit Card,Marketplace,Ahmedabad,31.56
+1602,229,2025-01-27 14:15:00,2025-01-27,Delivered,Debit Card,Marketplace,Bengaluru,455.07
+1603,463,2024-10-02 18:58:00,2024-10-02,Returned,Net Banking,Mobile App,Jaipur,170.38
+1604,407,2024-11-09 19:12:00,2024-11-09,Returned,Debit Card,Marketplace,Kolkata,485.57
+1605,118,2026-04-29 17:15:00,2026-04-29,Cancelled,Credit Card,Mobile App,Kolkata,234.88
+1606,10,2024-10-03 16:56:00,2024-10-03,Delivered,Credit Card,Marketplace,Delhi,40.65
+1607,252,2025-08-05 17:57:00,2025-08-05,Returned,Wallet,Mobile App,Pune,224.74
+1608,399,2024-01-31 20:49:00,2024-01-31,Delivered,Credit Card,Mobile App,Mumbai,236.87
+1609,115,2026-07-20 08:20:00,2026-07-20,Delivered,Cash on Delivery,Mobile App,Jaipur,73.06
+1610,140,2024-10-17 15:20:00,2024-10-17,Delivered,Cash on Delivery,Website,Bengaluru,478.86
+1611,306,2026-05-24 09:18:00,2026-05-24,Shipped,Wallet,Website,Jaipur,399.42
+1612,145,2024-05-23 20:24:00,2024-05-23,Delivered,UPI,Mobile App,Hyderabad,102.12
+1613,152,2023-02-21 08:41:00,2023-02-21,Delivered,Net Banking,Website,Delhi,232.47
+1614,466,2023-10-30 15:40:00,2023-10-30,Delivered,Credit Card,Marketplace,Ahmedabad,379.23
+1615,56,2024-07-14 15:17:00,2024-07-14,Delivered,Cash on Delivery,Mobile App,Hyderabad,81.45
+1616,66,2024-10-23 08:07:00,2024-10-23,Delivered,Debit Card,Marketplace,Ahmedabad,184.41
+1617,162,2025-02-07 16:01:00,2025-02-07,Delivered,Wallet,Mobile App,Chennai,89.0
+1618,314,2023-03-12 18:18:00,2023-03-12,Delivered,Cash on Delivery,Website,Jaipur,27.93
+1619,368,2023-09-28 15:04:00,2023-09-28,Returned,Credit Card,Website,Pune,261.39
+1620,482,2024-04-26 09:48:00,2024-04-26,Delivered,Debit Card,Mobile App,Pune,206.32
+1621,385,2023-05-23 15:25:00,2023-05-23,Delivered,Cash on Delivery,Mobile App,Chennai,347.29
+1622,281,2023-07-03 21:13:00,2023-07-03,Delivered,UPI,Mobile App,Bengaluru,119.63
+1623,331,2026-10-31 16:01:00,2026-10-31,Delivered,Wallet,Website,Ahmedabad,21.2
+1624,113,2024-04-21 10:55:00,2024-04-21,Delivered,Debit Card,Mobile App,Chennai,377.98
+1625,344,2025-03-21 08:32:00,2025-03-21,Shipped,Net Banking,Website,Chennai,275.02
+1626,21,2024-02-14 17:02:00,2024-02-14,Delivered,Cash on Delivery,Mobile App,Mumbai,174.69
+1627,42,2026-04-06 22:23:00,2026-04-06,Delivered,Credit Card,Mobile App,Bengaluru,76.13
+1628,4,2026-07-09 19:39:00,2026-07-09,Delivered,Cash on Delivery,Mobile App,Jaipur,194.21
+1629,428,2024-02-17 20:38:00,2024-02-17,Delivered,Credit Card,Mobile App,Hyderabad,196.32
+1630,334,2024-08-07 15:01:00,2024-08-07,Delivered,Wallet,Marketplace,Jaipur,385.01
+1631,105,2024-01-14 09:02:00,2024-01-14,Delivered,UPI,Marketplace,Bengaluru,100.07
+1632,292,2024-09-03 21:44:00,2024-09-03,Shipped,Cash on Delivery,Mobile App,Delhi,231.89
+1633,332,2026-07-06 11:36:00,2026-07-06,Returned,Debit Card,Website,Jaipur,11.91
+1634,7,2024-03-19 21:11:00,2024-03-19,Cancelled,Credit Card,Mobile App,Chennai,359.98
+1635,235,2025-03-11 17:48:00,2025-03-11,Delivered,Net Banking,Mobile App,Jaipur,298.37
+1636,408,2026-09-28 21:15:00,2026-09-28,Delivered,UPI,Website,Mumbai,309.64
+1637,439,2023-01-23 12:59:00,2023-01-23,Delivered,Net Banking,Mobile App,Kolkata,480.6
+1638,50,2023-04-20 13:13:00,2023-04-20,Delivered,Net Banking,Marketplace,Delhi,38.05
+1639,214,2026-08-31 08:19:00,2026-08-31,Shipped,UPI,Mobile App,Nashik,131.36
+1640,477,2024-02-24 09:58:00,2024-02-24,Delivered,Wallet,Website,Ahmedabad,87.29
+1641,58,2023-06-26 19:15:00,2023-06-26,Delivered,Cash on Delivery,Marketplace,Jaipur,136.57
+1642,12,2026-02-27 15:04:00,2026-02-27,Shipped,Credit Card,Website,Pune,198.77
+1643,194,2023-03-03 08:31:00,2023-03-03,Delivered,Net Banking,Mobile App,Nashik,486.45
+1644,296,2023-04-01 18:04:00,2023-04-01,Processing,Debit Card,Marketplace,Hyderabad,359.44
+1645,104,2024-07-01 08:42:00,2024-07-01,Delivered,Credit Card,Website,Ahmedabad,405.18
+1646,333,2023-04-01 21:36:00,2023-04-01,Cancelled,Net Banking,Marketplace,Ahmedabad,395.98
+1647,367,2023-04-07 12:23:00,2023-04-07,Delivered,Debit Card,Mobile App,Ahmedabad,272.3
+1648,192,2026-09-10 22:23:00,2026-09-10,Shipped,Cash on Delivery,Website,Delhi,367.6
+1649,178,2025-04-13 10:37:00,2025-04-13,Delivered,Net Banking,Mobile App,Hyderabad,73.82
+1650,345,2025-10-09 18:34:00,2025-10-09,Delivered,Net Banking,Website,Kolkata,126.6
+1651,71,2024-11-12 22:22:00,2024-11-12,Delivered,Net Banking,Marketplace,Nashik,444.87
+1652,176,2025-11-03 22:55:00,2025-11-03,Processing,Credit Card,Marketplace,Delhi,270.11
+1653,426,2023-11-23 21:51:00,2023-11-23,Delivered,Credit Card,Marketplace,Chennai,40.87
+1654,215,2023-08-18 16:34:00,2023-08-18,Delivered,UPI,Marketplace,Mumbai,127.36
+1655,282,2026-09-23 10:47:00,2026-09-23,Delivered,Wallet,Mobile App,Ahmedabad,58.46
+1656,375,2025-02-03 16:59:00,2025-02-03,Delivered,Wallet,Mobile App,Bengaluru,288.51
+1657,384,2025-04-15 19:48:00,2025-04-15,Processing,Credit Card,Marketplace,Ahmedabad,77.85
+1658,356,2024-01-21 19:00:00,2024-01-21,Returned,Cash on Delivery,Website,Ahmedabad,72.18
+1659,37,2026-11-24 12:15:00,2026-11-24,Shipped,Debit Card,Website,Jaipur,319.12
+1660,488,2024-01-27 08:01:00,2024-01-27,Delivered,UPI,Website,Nashik,413.83
+1661,349,2023-05-27 09:16:00,2023-05-27,Delivered,UPI,Mobile App,Delhi,330.79
+1662,6,2026-11-30 17:19:00,2026-11-30,Delivered,Debit Card,Website,Hyderabad,214.26
+1663,302,2025-09-06 18:39:00,2025-09-06,Delivered,Wallet,Mobile App,Mumbai,250.0
+1664,180,2023-03-05 12:44:00,2023-03-05,Delivered,Net Banking,Marketplace,Pune,211.35
+1665,301,2026-06-24 22:22:00,2026-06-24,Processing,Wallet,Mobile App,Mumbai,189.98
+1666,493,2025-09-25 20:57:00,2025-09-25,Delivered,Debit Card,Marketplace,Pune,41.48
+1667,371,2026-07-16 22:06:00,2026-07-16,Delivered,Wallet,Mobile App,Bengaluru,301.8
+1668,241,2023-03-12 13:19:00,2023-03-12,Delivered,Wallet,Mobile App,Bengaluru,306.86
+1669,49,2023-01-22 18:08:00,2023-01-22,Delivered,Wallet,Website,Jaipur,222.21
+1670,258,2024-01-07 15:17:00,2024-01-07,Shipped,Net Banking,Marketplace,Mumbai,126.6
+1671,61,2026-11-30 16:31:00,2026-11-30,Delivered,Net Banking,Mobile App,Nashik,19.91
+1672,308,2024-11-09 14:07:00,2024-11-09,Shipped,UPI,Website,Ahmedabad,243.12
+1673,3,2025-03-04 20:47:00,2025-03-04,Cancelled,Credit Card,Mobile App,Mumbai,151.14
+1674,115,2024-11-27 21:43:00,2024-11-27,Delivered,Net Banking,Website,Ahmedabad,404.21
+1675,486,2023-08-26 09:10:00,2023-08-26,Delivered,Wallet,Marketplace,Kolkata,11.84
+1676,255,2025-01-20 20:44:00,2025-01-20,Delivered,Wallet,Marketplace,Delhi,317.42
+1677,55,2025-05-07 15:02:00,2025-05-07,Delivered,Cash on Delivery,Marketplace,Chennai,33.47
+1678,45,2024-06-22 22:42:00,2024-06-22,Delivered,Net Banking,Marketplace,Bengaluru,453.31
+1679,449,2023-10-09 09:01:00,2023-10-09,Delivered,Cash on Delivery,Website,Bengaluru,223.05
+1680,280,2025-02-03 16:16:00,2025-02-03,Delivered,Wallet,Website,Kolkata,206.63
+1681,287,2023-03-23 11:12:00,2023-03-23,Delivered,Credit Card,Marketplace,Chennai,5.6
+1682,31,2025-11-10 20:00:00,2025-11-10,Delivered,Wallet,Mobile App,Kolkata,265.26
+1683,156,2023-10-08 13:58:00,2023-10-08,Delivered,Net Banking,Website,Bengaluru,332.02
+1684,245,2025-09-07 11:06:00,2025-09-07,Delivered,Cash on Delivery,Marketplace,Jaipur,429.35
+1685,37,2023-10-27 18:08:00,2023-10-27,Cancelled,Credit Card,Website,Ahmedabad,256.69
+1686,38,2026-03-05 10:15:00,2026-03-05,Delivered,Net Banking,Marketplace,Delhi,468.8
+1687,424,2024-06-21 14:03:00,2024-06-21,Shipped,UPI,Mobile App,Chennai,13.83
+1688,344,2025-02-04 14:28:00,2025-02-04,Delivered,Credit Card,Marketplace,Nashik,239.68
+1689,487,2025-11-09 22:26:00,2025-11-09,Delivered,Wallet,Website,Bengaluru,299.49
+1690,148,2025-10-15 20:04:00,2025-10-15,Delivered,UPI,Mobile App,Pune,280.84
+1691,361,2023-10-26 20:41:00,2023-10-26,Delivered,Debit Card,Mobile App,Hyderabad,232.25
+1692,414,2024-11-30 12:53:00,2024-11-30,Delivered,Debit Card,Mobile App,Ahmedabad,255.72
+1693,198,2026-11-10 17:44:00,2026-11-10,Delivered,Wallet,Marketplace,Kolkata,330.5
+1694,294,2023-10-09 15:21:00,2023-10-09,Delivered,Net Banking,Mobile App,Jaipur,258.5
+1695,324,2023-05-09 12:40:00,2023-05-09,Delivered,Debit Card,Mobile App,Kolkata,256.76
+1696,161,2024-10-25 22:15:00,2024-10-25,Delivered,Debit Card,Mobile App,Bengaluru,412.87
+1697,266,2026-10-16 14:17:00,2026-10-16,Delivered,Net Banking,Marketplace,Bengaluru,384.16
+1698,456,2023-10-13 20:49:00,2023-10-13,Shipped,Credit Card,Marketplace,Delhi,356.31
+1699,284,2024-10-19 11:51:00,2024-10-19,Delivered,Cash on Delivery,Website,Pune,362.3
+1700,449,2024-08-19 18:15:00,2024-08-19,Delivered,Wallet,Mobile App,Nashik,443.64
+1701,415,2025-10-14 13:15:00,2025-10-14,Delivered,Wallet,Mobile App,Kolkata,229.54
+1702,175,2023-10-27 12:38:00,2023-10-27,Delivered,UPI,Mobile App,Jaipur,491.93
+1703,2,2023-05-17 11:51:00,2023-05-17,Returned,Net Banking,Mobile App,Jaipur,291.79
+1704,142,2025-11-12 17:26:00,2025-11-12,Delivered,UPI,Mobile App,Ahmedabad,297.64
+1705,244,2025-06-14 14:20:00,2025-06-14,Delivered,Credit Card,Website,Delhi,380.06
+1706,28,2023-03-26 21:04:00,2023-03-26,Delivered,Cash on Delivery,Marketplace,Hyderabad,63.71
+1707,50,2026-11-07 14:13:00,2026-11-07,Delivered,Wallet,Marketplace,Mumbai,4.93
+1708,173,2026-07-02 19:17:00,2026-07-02,Delivered,Credit Card,Website,Bengaluru,309.16
+1709,293,2024-06-30 22:35:00,2024-06-30,Delivered,Credit Card,Website,Mumbai,276.86
+1710,163,2024-03-26 10:51:00,2024-03-26,Processing,Net Banking,Website,Jaipur,308.15
+1711,489,2023-11-25 09:36:00,2023-11-25,Shipped,Debit Card,Mobile App,Pune,47.84
+1712,433,2025-04-12 11:15:00,2025-04-12,Delivered,Credit Card,Website,Bengaluru,139.74
+1713,2,2024-05-04 18:19:00,2024-05-04,Delivered,Cash on Delivery,Mobile App,Ahmedabad,106.69
+1714,52,2023-06-17 14:45:00,2023-06-17,Delivered,Credit Card,Marketplace,Chennai,425.29
+1715,385,2025-02-17 08:34:00,2025-02-17,Shipped,Credit Card,Marketplace,Ahmedabad,218.33
+1716,449,2025-12-09 13:20:00,2025-12-09,Delivered,Cash on Delivery,Marketplace,Chennai,419.11
+1717,311,2024-02-25 13:09:00,2024-02-25,Shipped,Cash on Delivery,Marketplace,Chennai,84.19
+1718,207,2024-02-29 11:20:00,2024-02-29,Delivered,Debit Card,Website,Hyderabad,449.23
+1719,195,2026-05-14 22:30:00,2026-05-14,Processing,Wallet,Marketplace,Bengaluru,322.74
+1720,34,2025-07-15 19:51:00,2025-07-15,Delivered,Cash on Delivery,Mobile App,Delhi,190.49
+1721,252,2025-06-12 19:28:00,2025-06-12,Returned,UPI,Mobile App,Hyderabad,174.12
+1722,138,2025-01-20 22:16:00,2025-01-20,Delivered,Credit Card,Website,Kolkata,322.5
+1723,307,2025-12-23 20:12:00,2025-12-23,Cancelled,Net Banking,Mobile App,Mumbai,380.36
+1724,47,2023-11-22 09:39:00,2023-11-22,Shipped,UPI,Mobile App,Pune,262.63
+1725,131,2025-07-16 10:18:00,2025-07-16,Delivered,Net Banking,Mobile App,Nashik,114.54
+1726,160,2023-12-08 16:04:00,2023-12-08,Delivered,UPI,Marketplace,Mumbai,286.3
+1727,401,2023-12-27 12:35:00,2023-12-27,Delivered,Net Banking,Website,Bengaluru,8.59
+1728,493,2024-02-05 17:45:00,2024-02-05,Delivered,UPI,Mobile App,Nashik,266.98
+1729,399,2025-08-05 16:48:00,2025-08-05,Delivered,Credit Card,Website,Jaipur,466.08
+1730,126,2023-01-18 13:54:00,2023-01-18,Delivered,Debit Card,Marketplace,Mumbai,250.46
+1731,459,2023-04-27 14:08:00,2023-04-27,Delivered,Net Banking,Website,Nashik,120.96
+1732,312,2025-01-22 17:50:00,2025-01-22,Delivered,Credit Card,Mobile App,Nashik,355.1
+1733,366,2024-05-23 10:40:00,2024-05-23,Delivered,UPI,Website,Chennai,67.95
+1734,148,2025-08-01 16:51:00,2025-08-01,Delivered,Net Banking,Marketplace,Jaipur,363.12
+1735,456,2025-12-11 15:41:00,2025-12-11,Processing,Debit Card,Marketplace,Kolkata,359.18
+1736,384,2025-04-09 20:16:00,2025-04-09,Delivered,Net Banking,Website,Jaipur,428.96
+1737,65,2023-03-16 11:04:00,2023-03-16,Delivered,Debit Card,Mobile App,Pune,302.2
+1738,212,2025-02-22 14:19:00,2025-02-22,Delivered,Debit Card,Mobile App,Bengaluru,375.16
+1739,111,2025-06-10 20:40:00,2025-06-10,Shipped,Net Banking,Marketplace,Nashik,324.54
+1740,155,2025-03-22 11:09:00,2025-03-22,Delivered,Credit Card,Mobile App,Hyderabad,243.39
+1741,239,2025-08-10 13:56:00,2025-08-10,Delivered,Credit Card,Mobile App,Mumbai,122.68
+1742,75,2026-08-03 22:06:00,2026-08-03,Delivered,UPI,Mobile App,Ahmedabad,454.7
+1743,455,2026-08-31 21:27:00,2026-08-31,Delivered,Debit Card,Mobile App,Jaipur,275.8
+1744,21,2025-09-08 09:22:00,2025-09-08,Delivered,Debit Card,Marketplace,Nashik,5.53
+1745,52,2023-10-26 19:45:00,2023-10-26,Delivered,UPI,Website,Jaipur,109.35
+1746,267,2025-01-30 08:28:00,2025-01-30,Delivered,Cash on Delivery,Mobile App,Delhi,310.89
+1747,146,2025-01-23 08:51:00,2025-01-23,Delivered,UPI,Mobile App,Ahmedabad,216.7
+1748,264,2023-03-16 18:49:00,2023-03-16,Delivered,Wallet,Marketplace,Jaipur,33.64
+1749,496,2023-11-11 22:52:00,2023-11-11,Delivered,Wallet,Marketplace,Ahmedabad,365.72
+1750,326,2024-07-01 10:09:00,2024-07-01,Shipped,Credit Card,Website,Kolkata,191.94
+1751,202,2024-03-27 08:02:00,2024-03-27,Delivered,Credit Card,Website,Chennai,284.65
+1752,214,2023-11-07 14:35:00,2023-11-07,Delivered,Credit Card,Website,Pune,81.7
+1753,20,2024-06-27 19:30:00,2024-06-27,Shipped,Credit Card,Mobile App,Nashik,462.41
+1754,253,2023-08-22 09:42:00,2023-08-22,Delivered,Debit Card,Marketplace,Delhi,425.3
+1755,490,2024-06-12 17:35:00,2024-06-12,Delivered,Wallet,Mobile App,Delhi,263.35
+1756,342,2026-10-28 21:45:00,2026-10-28,Delivered,Wallet,Mobile App,Kolkata,389.15
+1757,126,2024-04-08 21:01:00,2024-04-08,Delivered,Debit Card,Mobile App,Jaipur,150.28
+1758,499,2025-04-08 08:37:00,2025-04-08,Delivered,Debit Card,Website,Nashik,277.51
+1759,433,2024-03-24 22:15:00,2024-03-24,Delivered,Credit Card,Website,Jaipur,252.92
+1760,212,2025-03-29 14:36:00,2025-03-29,Delivered,UPI,Website,Nashik,311.53
+1761,486,2026-09-19 09:49:00,2026-09-19,Delivered,UPI,Mobile App,Chennai,407.53
+1762,79,2025-04-28 15:01:00,2025-04-28,Delivered,Debit Card,Website,Hyderabad,117.84
+1763,451,2025-10-04 22:25:00,2025-10-04,Delivered,Net Banking,Mobile App,Bengaluru,143.23
+1764,313,2023-12-04 13:10:00,2023-12-04,Delivered,Cash on Delivery,Mobile App,Pune,50.33
+1765,43,2023-01-18 10:34:00,2023-01-18,Delivered,UPI,Marketplace,Nashik,495.92
+1766,2,2025-08-23 10:02:00,2025-08-23,Delivered,Debit Card,Marketplace,Delhi,333.03
+1767,45,2023-03-24 10:57:00,2023-03-24,Delivered,UPI,Website,Kolkata,41.17
+1768,21,2026-06-12 08:52:00,2026-06-12,Returned,Credit Card,Mobile App,Ahmedabad,53.77
+1769,304,2024-08-19 17:53:00,2024-08-19,Delivered,Cash on Delivery,Mobile App,Nashik,32.47
+1770,311,2024-06-16 10:41:00,2024-06-16,Shipped,Cash on Delivery,Website,Ahmedabad,303.24
+1771,353,2024-08-04 08:25:00,2024-08-04,Cancelled,Wallet,Website,Ahmedabad,405.14
+1772,184,2025-11-08 12:18:00,2025-11-08,Delivered,Net Banking,Mobile App,Bengaluru,397.13
+1773,434,2024-09-25 18:20:00,2024-09-25,Delivered,Net Banking,Website,Nashik,18.4
+1774,31,2026-04-18 22:07:00,2026-04-18,Delivered,Net Banking,Website,Nashik,361.38
+1775,145,2024-11-12 19:20:00,2024-11-12,Delivered,Wallet,Mobile App,Chennai,204.94
+1776,477,2026-08-12 18:42:00,2026-08-12,Delivered,Cash on Delivery,Mobile App,Bengaluru,447.79
+1777,336,2023-03-11 13:10:00,2023-03-11,Delivered,Debit Card,Website,Mumbai,15.69
+1778,437,2024-05-31 14:11:00,2024-05-31,Cancelled,Net Banking,Marketplace,Chennai,391.86
+1779,442,2024-10-24 15:08:00,2024-10-24,Cancelled,Wallet,Marketplace,Chennai,329.2
+1780,491,2026-03-06 21:44:00,2026-03-06,Delivered,Credit Card,Mobile App,Chennai,46.61
+1781,449,2024-11-16 10:02:00,2024-11-16,Returned,Credit Card,Marketplace,Kolkata,247.68
+1782,143,2024-02-19 19:11:00,2024-02-19,Delivered,UPI,Marketplace,Delhi,355.68
+1783,410,2026-06-13 13:21:00,2026-06-13,Delivered,Net Banking,Marketplace,Bengaluru,105.53
+1784,171,2026-10-25 18:54:00,2026-10-25,Shipped,Cash on Delivery,Mobile App,Jaipur,195.35
+1785,271,2026-04-24 17:59:00,2026-04-24,Delivered,Net Banking,Marketplace,Mumbai,227.48
+1786,369,2026-04-25 16:18:00,2026-04-25,Delivered,Net Banking,Website,Hyderabad,166.3
+1787,209,2026-04-21 18:50:00,2026-04-21,Delivered,Net Banking,Mobile App,Kolkata,285.95
+1788,473,2024-10-07 21:37:00,2024-10-07,Delivered,Debit Card,Mobile App,Mumbai,408.37
+1789,343,2026-04-01 12:25:00,2026-04-01,Delivered,Cash on Delivery,Website,Mumbai,110.9
+1790,421,2025-07-09 11:25:00,2025-07-09,Delivered,UPI,Website,Hyderabad,267.63
+1791,461,2026-01-24 14:01:00,2026-01-24,Delivered,Wallet,Marketplace,Hyderabad,384.45
+1792,340,2023-04-15 15:37:00,2023-04-15,Delivered,Wallet,Marketplace,Hyderabad,389.84
+1793,438,2024-04-25 22:24:00,2024-04-25,Delivered,Debit Card,Website,Jaipur,328.05
+1794,8,2026-11-04 14:05:00,2026-11-04,Delivered,Credit Card,Mobile App,Mumbai,49.73
+1795,477,2024-06-12 10:42:00,2024-06-12,Delivered,Debit Card,Mobile App,Nashik,452.98
+1796,105,2023-12-02 13:06:00,2023-12-02,Shipped,Debit Card,Mobile App,Jaipur,345.78
+1797,328,2023-05-21 09:09:00,2023-05-21,Cancelled,UPI,Website,Pune,389.33
+1798,407,2024-07-07 10:07:00,2024-07-07,Shipped,Debit Card,Website,Jaipur,383.0
+1799,400,2025-12-30 15:32:00,2025-12-30,Delivered,Wallet,Marketplace,Hyderabad,392.75
+1800,183,2023-07-08 13:11:00,2023-07-08,Delivered,Credit Card,Marketplace,Hyderabad,362.66
+1801,467,2026-06-24 20:50:00,2026-06-24,Shipped,UPI,Website,Nashik,171.05
+1802,268,2026-11-13 16:12:00,2026-11-13,Delivered,Wallet,Mobile App,Mumbai,170.09
+1803,200,2025-06-04 09:51:00,2025-06-04,Delivered,Net Banking,Website,Nashik,95.07
+1804,327,2025-09-17 20:37:00,2025-09-17,Shipped,UPI,Marketplace,Bengaluru,417.26
+1805,479,2025-10-09 16:49:00,2025-10-09,Delivered,Debit Card,Marketplace,Delhi,99.56
+1806,22,2023-03-16 15:12:00,2023-03-16,Delivered,Debit Card,Website,Delhi,324.36
+1807,213,2023-01-16 13:55:00,2023-01-16,Delivered,Credit Card,Website,Kolkata,260.26
+1808,393,2023-08-27 17:08:00,2023-08-27,Delivered,Cash on Delivery,Marketplace,Delhi,59.88
+1809,416,2023-03-08 20:53:00,2023-03-08,Delivered,Credit Card,Mobile App,Jaipur,411.08
+1810,151,2023-03-21 21:06:00,2023-03-21,Delivered,Debit Card,Marketplace,Nashik,347.95
+1811,418,2025-02-16 10:17:00,2025-02-16,Delivered,Net Banking,Website,Jaipur,181.89
+1812,256,2024-09-23 19:19:00,2024-09-23,Delivered,UPI,Mobile App,Delhi,92.39
+1813,48,2023-10-09 22:33:00,2023-10-09,Delivered,UPI,Mobile App,Pune,47.58
+1814,136,2024-11-14 13:56:00,2024-11-14,Delivered,Cash on Delivery,Website,Kolkata,400.19
+1815,119,2023-04-11 12:19:00,2023-04-11,Cancelled,Cash on Delivery,Marketplace,Pune,405.79
+1816,282,2026-03-28 21:44:00,2026-03-28,Delivered,Cash on Delivery,Marketplace,Hyderabad,50.22
+1817,207,2023-03-25 12:58:00,2023-03-25,Cancelled,UPI,Marketplace,Delhi,134.52
+1818,27,2023-10-08 09:06:00,2023-10-08,Processing,Cash on Delivery,Website,Pune,445.7
+1819,22,2025-08-18 20:23:00,2025-08-18,Delivered,UPI,Mobile App,Nashik,295.43
+1820,288,2024-05-22 09:21:00,2024-05-22,Delivered,Wallet,Marketplace,Pune,315.42
+1821,9,2025-08-21 11:46:00,2025-08-21,Shipped,Credit Card,Marketplace,Jaipur,119.29
+1822,209,2023-01-11 18:33:00,2023-01-11,Cancelled,Cash on Delivery,Marketplace,Bengaluru,246.33
+1823,122,2023-05-02 14:13:00,2023-05-02,Delivered,Net Banking,Website,Jaipur,146.35
+1824,70,2025-04-08 17:26:00,2025-04-08,Returned,Debit Card,Mobile App,Bengaluru,308.19
+1825,456,2023-09-13 19:26:00,2023-09-13,Delivered,Cash on Delivery,Mobile App,Mumbai,488.91
+1826,208,2026-04-24 11:47:00,2026-04-24,Delivered,Credit Card,Marketplace,Nashik,407.22
+1827,298,2023-09-03 18:15:00,2023-09-03,Delivered,UPI,Website,Bengaluru,372.44
+1828,375,2023-05-28 18:25:00,2023-05-28,Delivered,Credit Card,Mobile App,Pune,287.29
+1829,334,2024-03-06 19:07:00,2024-03-06,Cancelled,UPI,Mobile App,Pune,170.68
+1830,229,2023-10-23 10:46:00,2023-10-23,Delivered,UPI,Mobile App,Delhi,488.63
+1831,194,2026-09-12 16:43:00,2026-09-12,Delivered,Wallet,Website,Nashik,103.39
+1832,181,2024-01-21 21:42:00,2024-01-21,Cancelled,Wallet,Website,Ahmedabad,244.46
+1833,141,2025-06-14 08:16:00,2025-06-14,Delivered,Net Banking,Website,Mumbai,390.7
+1834,427,2023-05-03 19:29:00,2023-05-03,Delivered,Credit Card,Mobile App,Pune,440.65
+1835,73,2024-08-03 12:11:00,2024-08-03,Delivered,UPI,Mobile App,Jaipur,32.65
+1836,233,2024-12-13 12:41:00,2024-12-13,Delivered,Credit Card,Marketplace,Hyderabad,419.73
+1837,494,2025-03-10 12:10:00,2025-03-10,Delivered,Net Banking,Website,Mumbai,390.5
+1838,331,2025-09-22 14:14:00,2025-09-22,Processing,Cash on Delivery,Marketplace,Nashik,54.91
+1839,370,2025-01-29 16:16:00,2025-01-29,Shipped,Debit Card,Marketplace,Jaipur,399.73
+1840,383,2025-04-06 08:04:00,2025-04-06,Delivered,UPI,Website,Hyderabad,126.05
+1841,126,2026-09-30 22:35:00,2026-09-30,Cancelled,Cash on Delivery,Marketplace,Nashik,313.76
+1842,271,2023-01-07 10:01:00,2023-01-07,Delivered,Wallet,Marketplace,Chennai,283.98
+1843,1,2025-09-12 11:11:00,2025-09-12,Delivered,Debit Card,Marketplace,Chennai,125.58
+1844,412,2024-07-10 17:12:00,2024-07-10,Delivered,Wallet,Marketplace,Kolkata,282.01
+1845,50,2025-02-17 15:39:00,2025-02-17,Delivered,Credit Card,Mobile App,Mumbai,428.9
+1846,183,2025-08-23 20:15:00,2025-08-23,Delivered,Net Banking,Website,Chennai,478.75
+1847,9,2026-11-13 09:06:00,2026-11-13,Delivered,Credit Card,Website,Chennai,433.28
+1848,105,2025-08-14 14:34:00,2025-08-14,Processing,UPI,Website,Jaipur,220.64
+1849,70,2024-03-28 19:13:00,2024-03-28,Delivered,UPI,Website,Hyderabad,5.85
+1850,301,2025-04-17 09:17:00,2025-04-17,Delivered,Net Banking,Website,Pune,170.41
+1851,122,2026-06-06 09:05:00,2026-06-06,Cancelled,Cash on Delivery,Marketplace,Bengaluru,22.09
+1852,353,2024-07-21 16:10:00,2024-07-21,Delivered,Wallet,Marketplace,Mumbai,463.11
+1853,251,2024-03-19 20:26:00,2024-03-19,Returned,UPI,Website,Jaipur,291.44
+1854,474,2026-03-24 12:00:00,2026-03-24,Delivered,Debit Card,Mobile App,Ahmedabad,278.14
+1855,85,2023-02-25 19:06:00,2023-02-25,Processing,Cash on Delivery,Website,Hyderabad,96.27
+1856,422,2023-11-18 11:47:00,2023-11-18,Delivered,Credit Card,Website,Bengaluru,98.82
+1857,152,2025-08-01 08:42:00,2025-08-01,Delivered,Cash on Delivery,Website,Mumbai,58.94
+1858,468,2024-02-23 13:40:00,2024-02-23,Shipped,Debit Card,Marketplace,Chennai,76.96
+1859,33,2023-11-22 15:24:00,2023-11-22,Delivered,Debit Card,Website,Jaipur,87.55
+1860,432,2025-05-10 09:05:00,2025-05-10,Shipped,Credit Card,Website,Nashik,207.53
+1861,223,2024-04-14 19:52:00,2024-04-14,Delivered,Wallet,Marketplace,Jaipur,441.91
+1862,272,2026-04-26 22:58:00,2026-04-26,Delivered,Debit Card,Mobile App,Nashik,414.39
+1863,305,2025-12-27 18:36:00,2025-12-27,Delivered,Net Banking,Mobile App,Nashik,305.47
+1864,407,2025-06-30 12:20:00,2025-06-30,Delivered,Credit Card,Marketplace,Mumbai,98.13
+1865,152,2025-02-08 20:34:00,2025-02-08,Delivered,UPI,Marketplace,Pune,398.3
+1866,65,2023-04-21 11:47:00,2023-04-21,Shipped,UPI,Marketplace,Ahmedabad,197.3
+1867,333,2026-04-04 19:47:00,2026-04-04,Cancelled,UPI,Marketplace,Nashik,269.51
+1868,119,2023-09-16 11:58:00,2023-09-16,Delivered,Cash on Delivery,Marketplace,Pune,120.75
+1869,283,2023-06-21 13:33:00,2023-06-21,Delivered,Debit Card,Mobile App,Delhi,274.45
+1870,424,2024-01-01 08:27:00,2024-01-01,Delivered,Credit Card,Website,Bengaluru,349.39
+1871,46,2025-11-26 10:39:00,2025-11-26,Delivered,Net Banking,Marketplace,Jaipur,40.08
+1872,390,2024-10-21 15:10:00,2024-10-21,Shipped,Debit Card,Website,Mumbai,382.74
+1873,400,2023-02-25 20:42:00,2023-02-25,Shipped,Wallet,Website,Pune,161.25
+1874,388,2026-07-28 17:05:00,2026-07-28,Delivered,Credit Card,Mobile App,Pune,219.49
+1875,458,2026-01-08 18:23:00,2026-01-08,Delivered,Wallet,Marketplace,Kolkata,12.92
+1876,77,2024-12-24 13:24:00,2024-12-24,Shipped,Cash on Delivery,Marketplace,Hyderabad,376.26
+1877,134,2023-11-23 09:34:00,2023-11-23,Cancelled,Cash on Delivery,Marketplace,Kolkata,270.01
+1878,148,2025-10-02 16:58:00,2025-10-02,Shipped,Credit Card,Website,Hyderabad,250.71
+1879,404,2023-03-28 13:24:00,2023-03-28,Delivered,Cash on Delivery,Mobile App,Ahmedabad,13.13
+1880,307,2023-04-11 08:42:00,2023-04-11,Delivered,Credit Card,Mobile App,Delhi,318.33
+1881,46,2025-01-10 19:33:00,2025-01-10,Delivered,Credit Card,Mobile App,Chennai,281.5
+1882,121,2025-04-25 10:51:00,2025-04-25,Delivered,Credit Card,Mobile App,Delhi,330.66
+1883,188,2024-09-27 21:10:00,2024-09-27,Shipped,Net Banking,Marketplace,Mumbai,276.27
+1884,21,2026-07-04 15:03:00,2026-07-04,Delivered,Credit Card,Mobile App,Kolkata,428.01
+1885,286,2025-07-31 17:22:00,2025-07-31,Shipped,UPI,Marketplace,Jaipur,92.38
+1886,34,2023-05-05 12:51:00,2023-05-05,Delivered,UPI,Mobile App,Hyderabad,417.45
+1887,64,2026-02-12 22:33:00,2026-02-12,Shipped,Debit Card,Marketplace,Hyderabad,481.08
+1888,330,2023-12-30 16:30:00,2023-12-30,Delivered,Credit Card,Marketplace,Bengaluru,189.04
+1889,392,2024-01-20 16:41:00,2024-01-20,Delivered,Debit Card,Website,Nashik,336.5
+1890,73,2026-11-27 14:39:00,2026-11-27,Shipped,Wallet,Website,Jaipur,285.71
+1891,343,2026-09-27 19:19:00,2026-09-27,Delivered,Credit Card,Website,Bengaluru,439.72
+1892,388,2023-09-25 13:46:00,2023-09-25,Shipped,Cash on Delivery,Mobile App,Bengaluru,52.05
+1893,492,2024-05-30 09:29:00,2024-05-30,Cancelled,Net Banking,Mobile App,Chennai,78.34
+1894,485,2025-02-04 20:18:00,2025-02-04,Cancelled,UPI,Website,Chennai,394.33
+1895,370,2026-10-15 13:21:00,2026-10-15,Delivered,Credit Card,Mobile App,Bengaluru,479.61
+1896,467,2023-02-17 18:05:00,2023-02-17,Delivered,Debit Card,Mobile App,Hyderabad,431.54
+1897,263,2026-03-25 21:33:00,2026-03-25,Delivered,UPI,Website,Pune,184.19
+1898,285,2026-11-29 16:33:00,2026-11-29,Delivered,Debit Card,Mobile App,Nashik,232.84
+1899,426,2026-11-28 08:43:00,2026-11-28,Shipped,UPI,Mobile App,Mumbai,496.56
+1900,150,2024-05-04 11:58:00,2024-05-04,Delivered,Debit Card,Website,Jaipur,128.86
+1901,162,2023-09-08 14:46:00,2023-09-08,Delivered,Credit Card,Website,Pune,47.29
+1902,308,2025-07-20 16:29:00,2025-07-20,Shipped,UPI,Marketplace,Mumbai,303.23
+1903,102,2024-05-08 17:05:00,2024-05-08,Delivered,Credit Card,Mobile App,Bengaluru,67.35
+1904,330,2024-10-23 11:02:00,2024-10-23,Returned,UPI,Marketplace,Pune,478.11
+1905,471,2026-06-07 20:32:00,2026-06-07,Delivered,Debit Card,Mobile App,Pune,230.86
+1906,257,2025-04-13 20:35:00,2025-04-13,Shipped,Cash on Delivery,Website,Mumbai,455.76
+1907,107,2023-02-24 20:01:00,2023-02-24,Delivered,Debit Card,Mobile App,Pune,274.87
+1908,429,2026-05-08 16:59:00,2026-05-08,Delivered,Wallet,Mobile App,Delhi,236.14
+1909,360,2025-10-15 12:46:00,2025-10-15,Delivered,Cash on Delivery,Website,Chennai,458.34
+1910,452,2026-06-25 18:13:00,2026-06-25,Delivered,Cash on Delivery,Mobile App,Nashik,442.94
+1911,40,2024-09-29 17:04:00,2024-09-29,Cancelled,Cash on Delivery,Marketplace,Kolkata,143.42
+1912,277,2024-08-21 11:14:00,2024-08-21,Delivered,Net Banking,Mobile App,Mumbai,293.28
+1913,388,2025-04-14 11:10:00,2025-04-14,Cancelled,Credit Card,Website,Kolkata,300.98
+1914,76,2023-05-31 11:28:00,2023-05-31,Delivered,Debit Card,Mobile App,Pune,46.11
+1915,479,2023-03-16 19:47:00,2023-03-16,Cancelled,Debit Card,Website,Jaipur,268.05
+1916,482,2023-03-29 21:23:00,2023-03-29,Delivered,Debit Card,Website,Ahmedabad,467.8
+1917,220,2025-06-10 20:47:00,2025-06-10,Delivered,Wallet,Website,Pune,373.17
+1918,219,2023-02-06 08:12:00,2023-02-06,Cancelled,UPI,Marketplace,Bengaluru,180.66
+1919,204,2026-05-29 09:52:00,2026-05-29,Cancelled,UPI,Mobile App,Nashik,342.45
+1920,38,2024-10-18 19:13:00,2024-10-18,Delivered,Credit Card,Website,Hyderabad,448.75
+1921,183,2023-04-17 21:27:00,2023-04-17,Delivered,Credit Card,Mobile App,Kolkata,54.39
+1922,321,2025-09-20 14:48:00,2025-09-20,Delivered,Credit Card,Marketplace,Bengaluru,491.96
+1923,426,2024-06-24 12:47:00,2024-06-24,Processing,UPI,Website,Hyderabad,448.18
+1924,3,2025-12-16 15:49:00,2025-12-16,Delivered,Debit Card,Website,Ahmedabad,431.42
+1925,468,2026-01-31 19:57:00,2026-01-31,Delivered,Net Banking,Website,Bengaluru,116.87
+1926,192,2026-06-12 19:07:00,2026-06-12,Delivered,Wallet,Mobile App,Ahmedabad,345.55
+1927,10,2026-05-25 21:03:00,2026-05-25,Delivered,Cash on Delivery,Marketplace,Pune,401.64
+1928,147,2026-03-21 10:59:00,2026-03-21,Delivered,Net Banking,Mobile App,Kolkata,403.66
+1929,207,2026-05-09 19:36:00,2026-05-09,Delivered,Wallet,Mobile App,Kolkata,286.36
+1930,193,2026-09-07 12:53:00,2026-09-07,Delivered,Cash on Delivery,Marketplace,Ahmedabad,44.83
+1931,268,2024-08-28 10:34:00,2024-08-28,Shipped,Cash on Delivery,Mobile App,Kolkata,124.1
+1932,170,2026-03-03 09:18:00,2026-03-03,Delivered,Cash on Delivery,Mobile App,Kolkata,309.39
+1933,500,2024-02-03 10:56:00,2024-02-03,Delivered,Credit Card,Website,Hyderabad,390.26
+1934,398,2025-05-30 14:36:00,2025-05-30,Delivered,UPI,Mobile App,Kolkata,349.84
+1935,286,2025-08-26 10:25:00,2025-08-26,Delivered,Net Banking,Mobile App,Mumbai,320.97
+1936,90,2024-03-18 12:35:00,2024-03-18,Processing,Wallet,Website,Jaipur,303.37
+1937,167,2026-10-04 18:38:00,2026-10-04,Returned,Wallet,Website,Jaipur,69.26
+1938,460,2026-02-23 20:01:00,2026-02-23,Cancelled,Debit Card,Website,Delhi,480.01
+1939,455,2026-09-21 09:09:00,2026-09-21,Returned,Cash on Delivery,Marketplace,Chennai,170.67
+1940,282,2023-10-29 14:37:00,2023-10-29,Shipped,Cash on Delivery,Marketplace,Nashik,217.07
+1941,137,2023-07-11 20:35:00,2023-07-11,Delivered,Net Banking,Mobile App,Chennai,315.18
+1942,473,2024-03-19 08:35:00,2024-03-19,Delivered,Net Banking,Website,Nashik,383.25
+1943,414,2025-12-18 13:36:00,2025-12-18,Delivered,UPI,Mobile App,Bengaluru,388.61
+1944,205,2026-01-13 10:15:00,2026-01-13,Delivered,Debit Card,Marketplace,Hyderabad,313.02
+1945,21,2023-03-02 21:10:00,2023-03-02,Delivered,Credit Card,Website,Mumbai,333.86
+1946,264,2025-06-08 17:25:00,2025-06-08,Returned,Net Banking,Website,Mumbai,58.39
+1947,391,2025-03-03 16:12:00,2025-03-03,Delivered,Wallet,Website,Kolkata,167.42
+1948,497,2023-02-22 08:04:00,2023-02-22,Delivered,UPI,Marketplace,Hyderabad,40.05
+1949,323,2026-05-27 09:54:00,2026-05-27,Shipped,UPI,Mobile App,Chennai,386.83
+1950,442,2026-07-13 16:12:00,2026-07-13,Cancelled,Net Banking,Marketplace,Chennai,313.49
+1951,26,2025-01-24 11:40:00,2025-01-24,Delivered,UPI,Mobile App,Ahmedabad,221.35
+1952,145,2025-03-11 10:03:00,2025-03-11,Shipped,Net Banking,Website,Chennai,381.48
+1953,211,2026-10-07 10:38:00,2026-10-07,Delivered,UPI,Marketplace,Pune,372.93
+1954,252,2026-07-04 21:30:00,2026-07-04,Returned,UPI,Website,Kolkata,349.64
+1955,309,2023-05-17 20:49:00,2023-05-17,Delivered,Net Banking,Marketplace,Jaipur,131.4
+1956,497,2024-02-04 11:12:00,2024-02-04,Delivered,UPI,Website,Delhi,178.94
+1957,477,2023-12-17 11:22:00,2023-12-17,Returned,Net Banking,Website,Ahmedabad,272.34
+1958,41,2025-08-08 08:13:00,2025-08-08,Cancelled,Credit Card,Marketplace,Pune,39.3
+1959,84,2023-01-01 14:07:00,2023-01-01,Delivered,Net Banking,Website,Jaipur,489.77
+1960,163,2023-09-29 15:31:00,2023-09-29,Delivered,Debit Card,Mobile App,Pune,95.19
+1961,230,2023-06-02 22:42:00,2023-06-02,Delivered,Debit Card,Mobile App,Kolkata,24.59
+1962,493,2023-12-12 21:37:00,2023-12-12,Delivered,Credit Card,Mobile App,Hyderabad,255.13
+1963,499,2023-07-13 14:17:00,2023-07-13,Delivered,UPI,Website,Ahmedabad,102.45
+1964,129,2023-07-28 14:30:00,2023-07-28,Delivered,Credit Card,Mobile App,Ahmedabad,333.64
+1965,88,2024-01-18 09:00:00,2024-01-18,Cancelled,Wallet,Website,Ahmedabad,447.13
+1966,302,2026-01-03 21:11:00,2026-01-03,Delivered,Credit Card,Mobile App,Jaipur,465.29
+1967,215,2023-12-18 17:34:00,2023-12-18,Delivered,Net Banking,Marketplace,Kolkata,218.97
+1968,389,2025-05-22 21:52:00,2025-05-22,Delivered,Cash on Delivery,Website,Pune,424.04
+1969,91,2026-01-18 18:20:00,2026-01-18,Delivered,Debit Card,Website,Kolkata,375.14
+1970,492,2023-02-16 15:50:00,2023-02-16,Shipped,Cash on Delivery,Marketplace,Chennai,201.39
+1971,475,2023-09-01 15:30:00,2023-09-01,Shipped,Net Banking,Mobile App,Bengaluru,450.16
+1972,266,2023-10-28 21:50:00,2023-10-28,Delivered,UPI,Mobile App,Jaipur,71.81
+1973,338,2023-12-17 10:14:00,2023-12-17,Delivered,Debit Card,Marketplace,Nashik,43.09
+1974,202,2026-10-22 21:42:00,2026-10-22,Delivered,Debit Card,Marketplace,Ahmedabad,468.53
+1975,352,2024-06-26 14:36:00,2024-06-26,Delivered,UPI,Marketplace,Nashik,36.38
+1976,293,2023-10-12 13:36:00,2023-10-12,Delivered,Net Banking,Marketplace,Mumbai,278.76
+1977,274,2026-10-28 12:15:00,2026-10-28,Delivered,Cash on Delivery,Marketplace,Hyderabad,391.67
+1978,445,2023-02-03 10:08:00,2023-02-03,Returned,UPI,Mobile App,Mumbai,475.7
+1979,355,2024-04-15 18:53:00,2024-04-15,Delivered,Wallet,Marketplace,Hyderabad,253.68
+1980,150,2026-08-20 10:19:00,2026-08-20,Returned,Debit Card,Marketplace,Kolkata,256.1
+1981,323,2023-05-16 18:05:00,2023-05-16,Delivered,Net Banking,Marketplace,Jaipur,253.77
+1982,493,2023-03-15 19:41:00,2023-03-15,Delivered,Debit Card,Website,Bengaluru,447.6
+1983,206,2025-07-05 14:30:00,2025-07-05,Delivered,Wallet,Website,Mumbai,466.95
+1984,232,2024-07-16 14:49:00,2024-07-16,Delivered,Cash on Delivery,Website,Ahmedabad,247.45
+1985,273,2025-10-05 14:34:00,2025-10-05,Delivered,Cash on Delivery,Marketplace,Chennai,252.9
+1986,368,2023-11-12 21:53:00,2023-11-12,Delivered,Cash on Delivery,Marketplace,Bengaluru,246.95
+1987,384,2023-03-20 20:41:00,2023-03-20,Delivered,Wallet,Marketplace,Mumbai,199.3
+1988,96,2026-10-29 18:50:00,2026-10-29,Delivered,UPI,Marketplace,Hyderabad,441.51
+1989,340,2025-01-08 20:24:00,2025-01-08,Delivered,Cash on Delivery,Mobile App,Ahmedabad,284.6
+1990,16,2026-10-10 09:10:00,2026-10-10,Delivered,Cash on Delivery,Website,Delhi,426.24
+1991,138,2024-05-29 10:59:00,2024-05-29,Delivered,Net Banking,Marketplace,Chennai,98.05
+1992,181,2026-06-06 12:11:00,2026-06-06,Delivered,Wallet,Website,Jaipur,369.68
+1993,434,2024-07-05 20:25:00,2024-07-05,Cancelled,Credit Card,Website,Jaipur,480.24
+1994,473,2026-03-18 22:06:00,2026-03-18,Delivered,Credit Card,Mobile App,Pune,342.23
+1995,469,2024-11-02 10:34:00,2024-11-02,Shipped,Wallet,Mobile App,Nashik,456.98
+1996,176,2025-03-07 10:36:00,2025-03-07,Delivered,Cash on Delivery,Website,Bengaluru,171.66
+1997,312,2026-11-06 13:06:00,2026-11-06,Delivered,Cash on Delivery,Website,Jaipur,355.31
+1998,190,2025-01-19 08:41:00,2025-01-19,Delivered,Debit Card,Mobile App,Jaipur,162.19
+1999,313,2024-10-18 20:31:00,2024-10-18,Shipped,Debit Card,Mobile App,Bengaluru,3.8
+2000,157,2026-07-10 17:07:00,2026-07-10,Cancelled,Cash on Delivery,Marketplace,Pune,463.16
+2001,58,2025-09-12 17:30:00,2025-09-12,Delivered,Credit Card,Marketplace,Delhi,290.99
+2002,138,2023-03-19 09:53:00,2023-03-19,Delivered,Net Banking,Mobile App,Pune,162.62
+2003,233,2023-08-09 13:52:00,2023-08-09,Delivered,UPI,Website,Nashik,183.06
+2004,454,2024-03-15 21:26:00,2024-03-15,Delivered,Cash on Delivery,Website,Bengaluru,399.4
+2005,230,2024-10-11 08:01:00,2024-10-11,Processing,Debit Card,Website,Pune,141.74
+2006,395,2023-06-28 08:49:00,2023-06-28,Delivered,Net Banking,Mobile App,Kolkata,264.61
+2007,63,2026-11-26 17:33:00,2026-11-26,Delivered,UPI,Marketplace,Nashik,378.88
+2008,4,2024-07-10 13:08:00,2024-07-10,Delivered,Cash on Delivery,Marketplace,Jaipur,428.23
+2009,179,2025-04-03 10:56:00,2025-04-03,Delivered,Debit Card,Marketplace,Chennai,208.04
+2010,490,2024-10-26 21:49:00,2024-10-26,Delivered,Net Banking,Mobile App,Jaipur,221.1
+2011,153,2023-12-10 10:31:00,2023-12-10,Shipped,Cash on Delivery,Mobile App,Hyderabad,270.67
+2012,174,2026-04-19 14:23:00,2026-04-19,Cancelled,Debit Card,Marketplace,Kolkata,144.02
+2013,258,2023-09-21 12:39:00,2023-09-21,Returned,UPI,Marketplace,Chennai,492.69
+2014,14,2023-10-06 22:54:00,2023-10-06,Delivered,UPI,Website,Nashik,400.81
+2015,191,2026-08-02 11:37:00,2026-08-02,Delivered,Credit Card,Website,Bengaluru,65.56
+2016,450,2023-08-26 20:20:00,2023-08-26,Cancelled,UPI,Website,Mumbai,161.99
+2017,247,2023-03-11 16:13:00,2023-03-11,Delivered,Net Banking,Marketplace,Nashik,341.0
+2018,146,2024-09-13 12:54:00,2024-09-13,Delivered,Cash on Delivery,Mobile App,Chennai,293.22
+2019,367,2025-10-01 10:31:00,2025-10-01,Processing,Wallet,Website,Chennai,224.5
+2020,327,2025-06-22 19:18:00,2025-06-22,Delivered,Credit Card,Marketplace,Mumbai,64.87
+2021,434,2025-11-21 19:45:00,2025-11-21,Delivered,Debit Card,Mobile App,Bengaluru,474.85
+2022,36,2025-12-12 11:51:00,2025-12-12,Cancelled,Wallet,Marketplace,Pune,368.52
+2023,98,2023-05-09 10:12:00,2023-05-09,Delivered,Wallet,Website,Hyderabad,312.03
+2024,31,2025-02-11 19:00:00,2025-02-11,Returned,Cash on Delivery,Website,Chennai,131.2
+2025,82,2024-02-22 19:35:00,2024-02-22,Delivered,UPI,Marketplace,Nashik,383.47
+2026,207,2025-11-28 19:05:00,2025-11-28,Shipped,Credit Card,Website,Delhi,240.04
+2027,165,2024-06-17 19:23:00,2024-06-17,Delivered,Debit Card,Mobile App,Nashik,189.45
+2028,442,2026-03-15 08:20:00,2026-03-15,Delivered,UPI,Marketplace,Ahmedabad,191.21
+2029,337,2026-02-08 11:46:00,2026-02-08,Delivered,UPI,Marketplace,Nashik,359.14
+2030,492,2023-09-05 18:30:00,2023-09-05,Delivered,Net Banking,Marketplace,Bengaluru,99.16
+2031,404,2024-03-20 22:36:00,2024-03-20,Delivered,Credit Card,Website,Delhi,90.89
+2032,80,2026-03-26 17:58:00,2026-03-26,Delivered,Wallet,Mobile App,Nashik,477.67
+2033,376,2025-05-24 20:20:00,2025-05-24,Delivered,Cash on Delivery,Website,Hyderabad,118.14
+2034,282,2023-10-22 11:57:00,2023-10-22,Delivered,Wallet,Mobile App,Bengaluru,394.68
+2035,439,2026-01-11 11:20:00,2026-01-11,Delivered,Debit Card,Mobile App,Chennai,61.08
+2036,372,2026-08-13 15:47:00,2026-08-13,Shipped,Net Banking,Website,Nashik,404.12
+2037,149,2024-05-21 08:36:00,2024-05-21,Delivered,Debit Card,Marketplace,Ahmedabad,305.61
+2038,372,2023-08-27 10:57:00,2023-08-27,Delivered,Cash on Delivery,Mobile App,Mumbai,93.4
+2039,90,2025-06-20 09:10:00,2025-06-20,Delivered,Credit Card,Marketplace,Kolkata,234.26
+2040,270,2025-10-16 19:07:00,2025-10-16,Delivered,Wallet,Mobile App,Nashik,289.79
+2041,286,2025-11-28 11:08:00,2025-11-28,Delivered,Wallet,Website,Nashik,396.62
+2042,204,2023-04-22 16:12:00,2023-04-22,Delivered,UPI,Mobile App,Jaipur,244.47
+2043,416,2026-11-05 22:29:00,2026-11-05,Delivered,Cash on Delivery,Marketplace,Ahmedabad,174.66
+2044,108,2026-11-20 19:46:00,2026-11-20,Shipped,Debit Card,Marketplace,Jaipur,178.68
+2045,122,2026-07-29 16:25:00,2026-07-29,Returned,UPI,Website,Mumbai,139.07
+2046,155,2024-04-28 22:24:00,2024-04-28,Delivered,Cash on Delivery,Marketplace,Delhi,54.74
+2047,35,2024-12-11 21:55:00,2024-12-11,Delivered,Credit Card,Marketplace,Kolkata,449.27
+2048,445,2023-07-11 08:49:00,2023-07-11,Delivered,Cash on Delivery,Website,Kolkata,374.64
+2049,340,2023-02-19 09:19:00,2023-02-19,Delivered,Debit Card,Marketplace,Jaipur,96.43
+2050,314,2024-02-07 22:00:00,2024-02-07,Delivered,Net Banking,Website,Bengaluru,343.39
+2051,256,2023-07-10 17:07:00,2023-07-10,Delivered,UPI,Marketplace,Nashik,365.88
+2052,60,2024-02-29 10:07:00,2024-02-29,Cancelled,Wallet,Mobile App,Chennai,233.28
+2053,339,2023-10-13 08:07:00,2023-10-13,Delivered,Wallet,Marketplace,Pune,57.97
+2054,196,2025-04-04 09:08:00,2025-04-04,Returned,UPI,Website,Kolkata,360.84
+2055,229,2023-10-06 19:21:00,2023-10-06,Shipped,Cash on Delivery,Mobile App,Bengaluru,98.98
+2056,319,2024-03-14 08:18:00,2024-03-14,Delivered,Net Banking,Mobile App,Delhi,104.2
+2057,7,2026-09-14 10:29:00,2026-09-14,Delivered,Wallet,Mobile App,Jaipur,51.81
+2058,392,2024-07-31 10:06:00,2024-07-31,Delivered,UPI,Marketplace,Chennai,312.67
+2059,72,2024-11-21 21:00:00,2024-11-21,Delivered,Debit Card,Website,Nashik,298.16
+2060,193,2023-09-21 08:53:00,2023-09-21,Cancelled,Credit Card,Marketplace,Delhi,497.28
+2061,180,2025-02-18 21:50:00,2025-02-18,Delivered,Wallet,Marketplace,Mumbai,402.68
+2062,110,2026-09-27 17:38:00,2026-09-27,Delivered,Wallet,Marketplace,Ahmedabad,411.75
+2063,398,2023-07-19 11:29:00,2023-07-19,Delivered,Debit Card,Website,Chennai,467.58
+2064,282,2024-10-30 16:23:00,2024-10-30,Delivered,Credit Card,Website,Mumbai,129.68
+2065,39,2023-11-16 08:09:00,2023-11-16,Processing,UPI,Mobile App,Pune,180.91
+2066,83,2025-09-08 11:35:00,2025-09-08,Delivered,UPI,Website,Kolkata,309.71
+2067,227,2023-06-24 14:27:00,2023-06-24,Cancelled,UPI,Mobile App,Bengaluru,64.99
+2068,441,2024-07-30 16:41:00,2024-07-30,Processing,UPI,Mobile App,Delhi,130.53
+2069,443,2023-11-21 21:56:00,2023-11-21,Shipped,Wallet,Website,Bengaluru,350.6
+2070,444,2024-08-07 08:15:00,2024-08-07,Delivered,UPI,Marketplace,Delhi,453.99
+2071,208,2025-10-13 17:58:00,2025-10-13,Shipped,Net Banking,Mobile App,Chennai,446.52
+2072,158,2026-06-29 09:23:00,2026-06-29,Delivered,Wallet,Mobile App,Delhi,142.52
+2073,432,2023-12-20 11:16:00,2023-12-20,Delivered,UPI,Website,Hyderabad,230.87
+2074,2,2023-08-15 08:35:00,2023-08-15,Delivered,UPI,Marketplace,Pune,19.37
+2075,14,2025-04-24 16:14:00,2025-04-24,Delivered,Net Banking,Mobile App,Pune,244.49
+2076,217,2025-11-23 08:34:00,2025-11-23,Delivered,UPI,Marketplace,Delhi,223.88
+2077,76,2026-04-28 08:55:00,2026-04-28,Shipped,Debit Card,Marketplace,Mumbai,231.73
+2078,101,2025-11-07 08:26:00,2025-11-07,Delivered,Credit Card,Website,Ahmedabad,356.31
+2079,171,2023-06-13 08:52:00,2023-06-13,Cancelled,Debit Card,Marketplace,Hyderabad,246.02
+2080,103,2025-03-31 10:07:00,2025-03-31,Shipped,UPI,Website,Kolkata,217.55
+2081,179,2025-12-24 21:33:00,2025-12-24,Shipped,Net Banking,Mobile App,Chennai,298.08
+2082,255,2023-03-02 11:07:00,2023-03-02,Delivered,Debit Card,Website,Bengaluru,303.48
+2083,81,2025-06-19 22:16:00,2025-06-19,Cancelled,Net Banking,Mobile App,Nashik,39.47
+2084,300,2023-05-12 16:15:00,2023-05-12,Cancelled,Wallet,Mobile App,Mumbai,16.04
+2085,137,2025-04-05 14:27:00,2025-04-05,Delivered,Debit Card,Marketplace,Kolkata,12.47
+2086,35,2023-08-27 08:28:00,2023-08-27,Delivered,Wallet,Mobile App,Pune,456.96
+2087,20,2023-02-10 19:41:00,2023-02-10,Delivered,Credit Card,Marketplace,Jaipur,33.97
+2088,367,2026-02-26 20:44:00,2026-02-26,Cancelled,Wallet,Marketplace,Hyderabad,287.08
+2089,162,2024-05-25 18:45:00,2024-05-25,Delivered,Credit Card,Website,Hyderabad,305.28
+2090,257,2023-03-19 20:37:00,2023-03-19,Delivered,Cash on Delivery,Mobile App,Chennai,391.66
+2091,271,2025-10-06 18:14:00,2025-10-06,Delivered,Credit Card,Mobile App,Kolkata,219.51
+2092,62,2025-04-29 14:38:00,2025-04-29,Delivered,Debit Card,Website,Chennai,454.04
+2093,490,2023-07-23 10:13:00,2023-07-23,Delivered,UPI,Mobile App,Ahmedabad,285.51
+2094,128,2024-04-22 21:11:00,2024-04-22,Shipped,Net Banking,Website,Bengaluru,368.48
+2095,496,2025-11-21 18:37:00,2025-11-21,Delivered,Cash on Delivery,Marketplace,Pune,497.84
+2096,229,2023-01-31 09:45:00,2023-01-31,Cancelled,Debit Card,Website,Chennai,424.06
+2097,490,2026-09-14 10:01:00,2026-09-14,Delivered,UPI,Marketplace,Ahmedabad,409.91
+2098,277,2023-12-18 09:05:00,2023-12-18,Delivered,Credit Card,Marketplace,Mumbai,315.41
+2099,339,2026-07-09 12:06:00,2026-07-09,Cancelled,Cash on Delivery,Website,Bengaluru,184.69
+2100,360,2026-06-13 17:32:00,2026-06-13,Delivered,Cash on Delivery,Mobile App,Nashik,448.72
+2101,43,2025-06-29 08:46:00,2025-06-29,Cancelled,Cash on Delivery,Marketplace,Kolkata,482.29
+2102,476,2026-09-16 16:01:00,2026-09-16,Cancelled,UPI,Marketplace,Chennai,447.08
+2103,156,2025-12-31 10:10:00,2025-12-31,Shipped,Net Banking,Mobile App,Jaipur,256.57
+2104,475,2024-04-22 17:28:00,2024-04-22,Processing,Debit Card,Mobile App,Mumbai,269.55
+2105,32,2023-02-22 12:34:00,2023-02-22,Delivered,Net Banking,Mobile App,Ahmedabad,333.29
+2106,425,2024-01-04 21:12:00,2024-01-04,Delivered,UPI,Mobile App,Kolkata,201.61
+2107,392,2026-08-20 18:05:00,2026-08-20,Returned,Cash on Delivery,Mobile App,Kolkata,135.21
+2108,85,2026-05-13 18:27:00,2026-05-13,Delivered,Cash on Delivery,Website,Ahmedabad,363.1
+2109,201,2026-03-30 18:59:00,2026-03-30,Cancelled,Wallet,Marketplace,Mumbai,133.57
+2110,302,2024-12-27 11:45:00,2024-12-27,Delivered,UPI,Marketplace,Chennai,56.25
+2111,219,2023-04-01 15:57:00,2023-04-01,Delivered,Credit Card,Website,Ahmedabad,142.06
+2112,458,2026-11-16 16:35:00,2026-11-16,Delivered,Wallet,Mobile App,Delhi,53.5
+2113,477,2025-07-31 17:51:00,2025-07-31,Cancelled,Wallet,Marketplace,Chennai,90.86
+2114,328,2023-04-03 22:38:00,2023-04-03,Returned,Wallet,Marketplace,Hyderabad,417.54
+2115,193,2025-02-24 16:15:00,2025-02-24,Shipped,Cash on Delivery,Mobile App,Mumbai,132.82
+2116,262,2024-10-01 10:04:00,2024-10-01,Delivered,Credit Card,Marketplace,Delhi,51.1
+2117,73,2023-11-24 22:22:00,2023-11-24,Delivered,Credit Card,Marketplace,Chennai,137.61
+2118,280,2023-09-14 08:32:00,2023-09-14,Processing,Credit Card,Mobile App,Jaipur,200.07
+2119,357,2025-10-24 11:39:00,2025-10-24,Delivered,Net Banking,Website,Hyderabad,197.59
+2120,78,2025-12-15 15:38:00,2025-12-15,Delivered,Net Banking,Website,Kolkata,416.51
+2121,46,2024-09-06 09:13:00,2024-09-06,Processing,UPI,Marketplace,Bengaluru,178.87
+2122,387,2026-05-13 18:52:00,2026-05-13,Delivered,Credit Card,Marketplace,Chennai,53.98
+2123,110,2025-08-31 19:26:00,2025-08-31,Returned,Debit Card,Website,Bengaluru,21.9
+2124,131,2024-10-19 16:32:00,2024-10-19,Delivered,Debit Card,Marketplace,Mumbai,455.0
+2125,185,2024-07-24 20:19:00,2024-07-24,Delivered,Debit Card,Website,Kolkata,48.68
+2126,163,2026-08-24 08:55:00,2026-08-24,Delivered,Debit Card,Mobile App,Mumbai,393.85
+2127,214,2025-04-03 21:04:00,2025-04-03,Delivered,Wallet,Mobile App,Pune,386.2
+2128,65,2024-06-13 17:34:00,2024-06-13,Delivered,Cash on Delivery,Marketplace,Mumbai,273.35
+2129,490,2023-01-06 21:25:00,2023-01-06,Delivered,Cash on Delivery,Website,Pune,135.75
+2130,227,2024-07-08 14:33:00,2024-07-08,Cancelled,UPI,Website,Delhi,311.27
+2131,471,2025-03-18 18:24:00,2025-03-18,Processing,Cash on Delivery,Mobile App,Kolkata,331.58
+2132,317,2024-05-24 19:37:00,2024-05-24,Delivered,Cash on Delivery,Marketplace,Ahmedabad,155.81
+2133,260,2025-02-19 17:19:00,2025-02-19,Shipped,UPI,Mobile App,Delhi,294.18
+2134,161,2026-09-13 08:07:00,2026-09-13,Delivered,Credit Card,Marketplace,Kolkata,339.76
+2135,30,2026-11-08 20:30:00,2026-11-08,Processing,Credit Card,Marketplace,Chennai,444.58
+2136,23,2024-12-20 09:04:00,2024-12-20,Delivered,Net Banking,Marketplace,Mumbai,113.53
+2137,306,2026-01-06 20:49:00,2026-01-06,Delivered,Net Banking,Website,Chennai,157.19
+2138,211,2026-08-19 10:06:00,2026-08-19,Delivered,Debit Card,Mobile App,Delhi,299.75
+2139,195,2025-09-21 08:03:00,2025-09-21,Delivered,Wallet,Marketplace,Kolkata,150.57
+2140,70,2024-09-03 16:37:00,2024-09-03,Delivered,UPI,Mobile App,Chennai,499.32
+2141,350,2024-07-15 20:57:00,2024-07-15,Shipped,Cash on Delivery,Marketplace,Chennai,215.67
+2142,211,2023-04-13 13:50:00,2023-04-13,Delivered,Credit Card,Website,Hyderabad,157.37
+2143,443,2025-01-15 15:48:00,2025-01-15,Delivered,Cash on Delivery,Website,Kolkata,225.31
+2144,488,2024-09-23 20:20:00,2024-09-23,Processing,Credit Card,Marketplace,Kolkata,14.45
+2145,67,2024-05-11 21:50:00,2024-05-11,Delivered,Net Banking,Mobile App,Nashik,427.14
+2146,95,2025-05-07 13:44:00,2025-05-07,Delivered,UPI,Mobile App,Delhi,301.83
+2147,178,2024-04-13 22:03:00,2024-04-13,Delivered,Wallet,Mobile App,Nashik,427.79
+2148,61,2023-12-25 10:18:00,2023-12-25,Delivered,Net Banking,Mobile App,Ahmedabad,346.97
+2149,243,2024-09-28 14:08:00,2024-09-28,Shipped,Cash on Delivery,Website,Chennai,13.87
+2150,41,2023-12-29 12:45:00,2023-12-29,Processing,UPI,Mobile App,Jaipur,407.64
+2151,129,2025-12-28 20:33:00,2025-12-28,Delivered,UPI,Website,Jaipur,7.51
+2152,243,2026-04-20 16:25:00,2026-04-20,Delivered,Net Banking,Marketplace,Nashik,97.94
+2153,41,2023-12-21 17:38:00,2023-12-21,Returned,Debit Card,Mobile App,Mumbai,465.49
+2154,140,2025-07-02 10:45:00,2025-07-02,Delivered,Debit Card,Website,Chennai,38.07
+2155,374,2023-08-16 22:10:00,2023-08-16,Delivered,Cash on Delivery,Mobile App,Bengaluru,367.71
+2156,453,2025-09-07 13:14:00,2025-09-07,Delivered,Wallet,Marketplace,Chennai,433.2
+2157,273,2023-04-09 15:35:00,2023-04-09,Delivered,Wallet,Website,Delhi,491.7
+2158,486,2025-11-18 10:19:00,2025-11-18,Delivered,Wallet,Marketplace,Bengaluru,251.73
+2159,450,2024-06-02 13:51:00,2024-06-02,Shipped,Debit Card,Website,Mumbai,337.91
+2160,220,2024-06-05 12:41:00,2024-06-05,Delivered,Wallet,Mobile App,Delhi,369.88
+2161,446,2024-02-08 21:56:00,2024-02-08,Delivered,Credit Card,Website,Nashik,467.33
+2162,230,2024-08-07 20:34:00,2024-08-07,Delivered,Wallet,Marketplace,Ahmedabad,341.09
+2163,318,2023-06-23 15:28:00,2023-06-23,Returned,Net Banking,Website,Bengaluru,332.25
+2164,331,2026-08-06 18:47:00,2026-08-06,Delivered,Credit Card,Website,Bengaluru,433.8
+2165,285,2026-01-08 14:43:00,2026-01-08,Delivered,UPI,Mobile App,Delhi,357.11
+2166,336,2026-01-16 08:51:00,2026-01-16,Cancelled,Cash on Delivery,Mobile App,Bengaluru,413.35
+2167,131,2024-11-04 19:40:00,2024-11-04,Delivered,Net Banking,Marketplace,Bengaluru,162.5
+2168,280,2025-10-27 21:09:00,2025-10-27,Delivered,Credit Card,Mobile App,Bengaluru,440.55
+2169,7,2023-03-15 21:58:00,2023-03-15,Cancelled,Wallet,Marketplace,Pune,257.35
+2170,367,2025-03-22 15:30:00,2025-03-22,Delivered,Cash on Delivery,Website,Chennai,172.67
+2171,89,2024-07-25 12:16:00,2024-07-25,Returned,Debit Card,Mobile App,Hyderabad,213.75
+2172,423,2025-12-24 11:52:00,2025-12-24,Delivered,Debit Card,Marketplace,Pune,237.56
+2173,318,2024-03-21 15:45:00,2024-03-21,Shipped,UPI,Website,Delhi,120.46
+2174,306,2023-09-10 10:34:00,2023-09-10,Delivered,Cash on Delivery,Marketplace,Hyderabad,437.07
+2175,377,2025-03-01 20:39:00,2025-03-01,Delivered,Net Banking,Marketplace,Jaipur,257.25
+2176,80,2026-11-15 17:03:00,2026-11-15,Delivered,Debit Card,Mobile App,Kolkata,351.54
+2177,429,2025-09-08 09:17:00,2025-09-08,Cancelled,Wallet,Website,Hyderabad,188.42
+2178,19,2023-07-03 21:46:00,2023-07-03,Processing,Cash on Delivery,Marketplace,Chennai,355.24
+2179,90,2024-07-02 10:57:00,2024-07-02,Delivered,Cash on Delivery,Marketplace,Bengaluru,296.2
+2180,84,2025-12-03 11:15:00,2025-12-03,Delivered,UPI,Website,Pune,492.67
+2181,338,2026-01-30 15:01:00,2026-01-30,Delivered,Credit Card,Marketplace,Bengaluru,491.7
+2182,265,2025-11-20 22:03:00,2025-11-20,Shipped,Cash on Delivery,Website,Nashik,72.85
+2183,23,2023-08-28 08:11:00,2023-08-28,Delivered,UPI,Website,Pune,345.83
+2184,198,2025-08-02 14:24:00,2025-08-02,Delivered,UPI,Marketplace,Kolkata,335.74
+2185,286,2026-10-17 15:45:00,2026-10-17,Delivered,UPI,Marketplace,Pune,408.91
+2186,97,2025-02-02 14:50:00,2025-02-02,Delivered,UPI,Marketplace,Bengaluru,448.87
+2187,149,2024-10-15 18:15:00,2024-10-15,Delivered,UPI,Marketplace,Jaipur,377.56
+2188,403,2025-09-15 12:26:00,2025-09-15,Shipped,Cash on Delivery,Marketplace,Nashik,97.49
+2189,159,2025-04-16 21:37:00,2025-04-16,Delivered,Wallet,Website,Mumbai,1.82
+2190,376,2023-02-04 15:53:00,2023-02-04,Shipped,Credit Card,Website,Delhi,408.68
+2191,143,2024-11-05 19:37:00,2024-11-05,Delivered,UPI,Mobile App,Mumbai,451.47
+2192,24,2025-06-11 14:57:00,2025-06-11,Shipped,Net Banking,Mobile App,Pune,36.91
+2193,464,2026-08-18 14:58:00,2026-08-18,Delivered,UPI,Marketplace,Pune,352.04
+2194,457,2024-04-05 12:00:00,2024-04-05,Cancelled,Cash on Delivery,Mobile App,Pune,199.41
+2195,419,2026-04-26 12:49:00,2026-04-26,Delivered,UPI,Marketplace,Kolkata,7.52
+2196,396,2026-02-24 20:12:00,2026-02-24,Delivered,Cash on Delivery,Website,Hyderabad,276.98
+2197,194,2025-12-30 19:36:00,2025-12-30,Delivered,Net Banking,Website,Chennai,303.47
+2198,402,2023-02-01 16:14:00,2023-02-01,Delivered,Cash on Delivery,Marketplace,Jaipur,448.85
+2199,290,2023-08-31 15:33:00,2023-08-31,Processing,Wallet,Marketplace,Ahmedabad,390.79
+2200,38,2025-01-15 08:23:00,2025-01-15,Cancelled,Net Banking,Website,Delhi,226.77
