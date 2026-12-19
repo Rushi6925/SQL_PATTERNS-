@@ -1,0 +1,5 @@
+1 Find duplicate email addresses.
+2 Count how many times each customer name appears.
+3 Find duplicate records based on customer_name and email.
+4 Use ROW_NUMBER() to keep the earliest imported record for each email.
+5 Identify duplicate customer records and keep only the latest imported record for each customer_id.
