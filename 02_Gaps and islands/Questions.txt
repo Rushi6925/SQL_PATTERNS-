@@ -1,0 +1,13 @@
+-- Gaps and Islands
+
+Table: events
+
+Find the first activity date for each customer.
+
+Count distinct activity dates for each customer.
+
+Identify consecutive activity days for each customer.
+
+Find gaps between consecutive activity dates.
+
+Find the longest consecutive daily activity streak for every customer.
